@@ -88,6 +88,10 @@ The tracker is here: <https://github.com/phpmyadmin/phpmyadmin-security/issues>
 
 Preparation takes place in the [[Git_Security|Git_Security]] repository, and is internally communicated via the security mailinglist.
 
+### Preparing a PMASA
+
+See the template guide in [[PMASA|PMASA]] for details. The PMASA should be drafted and reviewed by several security team members for accuracy, then published when a new phpMyAdmin release occurs.
+
 ### Obtaining CVE ID
 
 If the issue has not yet assigned CVE ID, ask for one by sending mail to cve-assign@mitre.org (CC security@phpmyadmin.net), with subject "CVE id requests: phpMyAdmin" and shortly describe issues there. The description should include type of vulnerability (eg. XSS), list affected version and point to future URL of PMASA as vendor confirmation.
