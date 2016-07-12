@@ -36,4 +36,23 @@ How did go team presence at DebConf?
 ### Meeting
 
 
+CI for security repo
+--------------------
+
+### Agenda
+
+With current amount of patches going into security repo, we really need CI on
+it. Currently we're using trial of travis-ci.com, but that is going to expire
+soon.
+
+They do not offer any free plans for private builds, cheapest plan is $69/month
+or $759/year, it covers only one parallel build. It can be increased temporarily 
+to higher plans to get bigger build power.
+
+The question is if we want to pay such amount for CI or do we see some other
+options?
+
+### Meeting
+
+
 [[Category:Meetings|Category:Meetings]]
