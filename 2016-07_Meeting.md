@@ -27,5 +27,13 @@ See https://github.com/phpmyadmin/phpmyadmin/issues/12374 and https://github.com
 
 ### Meeting
 
+DebConf
+-------
+
+### Agenda
+How did go team presence at DebConf?
+
+### Meeting
+
 
 [[Category:Meetings|Category:Meetings]]
