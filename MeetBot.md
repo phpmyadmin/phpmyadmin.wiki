@@ -11,7 +11,7 @@ See https://irc.phpmyadmin.net/meetbot/manual.html for detailed manual.
 
 One person who will run meeting will start it:
 
-    #startmeeting Montly meeting 2016-07
+    #startmeeting Monthly meeting 2016-07
 
 Once this is done, the starting person is chair and controls the meeting.
 
