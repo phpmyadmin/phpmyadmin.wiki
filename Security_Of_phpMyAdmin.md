@@ -73,6 +73,13 @@ Process
 -   prepares and test fixes
 -   discusses the target version for fixes
 
+### PGP handling
+
+- every security member has access to shared PGP key
+- reporters can encrypt reports to make them secret
+- the PGP key is sent to every member encrypted
+- every member of security team is expected to sign this key and publish the signature on keyservers
+
 ### Tracking issues
 
 Tracking of security issues happens in the phpmyadmin-security repository:
