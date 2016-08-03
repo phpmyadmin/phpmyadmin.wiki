@@ -1,3 +1,4 @@
+```
 08:06 < ibennetch> Welcome to the monthly phpMyAdmin developer meeting. This meeting is logged and will be posted to the developer wiki.
 08:06 < ibennetch> The first issue is the libraries we use.
 08:07 < ibennetch> In the past, we've discussed some donation towards these libraries, but haven't actually followed through with it.
@@ -81,3 +82,4 @@
 08:51 < DevenB> Thank you everyone. :)
 08:51 < DevenB> See you next month
 08:51 < nijel> see you
+```
