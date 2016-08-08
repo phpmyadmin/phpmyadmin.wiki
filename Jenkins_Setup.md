@@ -5,7 +5,7 @@ You can install Jenkins using their Debian repository for automatic installation
 
 -   Add repository key to your system
 
-`wget -q -O - `[`http://pkg.jenkins-ci.org/debian/jenkins-ci.org.key`](http://pkg.jenkins-ci.org/debian/jenkins-ci.org.key)` | sudo apt-key add -`
+`wget -q -O - `[`https://jenkins-ci.org/debian/jenkins-ci.org.key`](https://jenkins-ci.org/debian/jenkins-ci.org.key)` | sudo apt-key add -`
 
 -   Add these lines at the end of your /etc/apt/sources.list
 
