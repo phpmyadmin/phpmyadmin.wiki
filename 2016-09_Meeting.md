@@ -9,4 +9,21 @@ phpMyAdmin 4.4.x is only supported for security updates through October 1, 2016.
 
 ### Meeting
 
+Real life meeting in 2017
+-------------------------
+
+### Agenda
+
+Most of us didn't make it to team meeting in 2016, so lets schedule better for 2017.
+
+What comes to my mind:
+
+* FOSDEM, Brussels, Belgium, on 4 and 5 February
+* DebConf, Montreal, Canada, from 6 to 12 August
+
+Another option is to ignore conferences, just meet at some nice place at
+convenient time.
+
+### Meeting
+
 [[Category:Meetings|Category:Meetings]]
