@@ -9,10 +9,13 @@ They are scheduled on second Wednesday in a month at 12:00 UTC.
 
 * [[2017-03_Meeting]]
 * [[2016-09_Meeting]]
-* [[2016-07_Meeting]]
+
 
 # Past meetings 2016
 
+* [[2016-08_Meeting]]
+* [[2016-07_Meeting_IRC_Log]]
+* [[2016-07_Meeting]]
 * [[2016-06_Meeting_IRC_Log]]
 * [[2016-06_Meeting]]
 * [[2016-05_Meeting_IRC_Log]]
