@@ -1,0 +1,1 @@
+There was no August meeting due to there being no topics for discussion. 
