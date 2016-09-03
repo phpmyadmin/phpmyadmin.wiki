@@ -24,7 +24,7 @@ Student: **Dan Ungureanu**
 
 Mentor: [[User:Lem9|User:Lem9]]
 
-Blog: <http://dan.ungureanu.tk/gsoc-2015/>
+Blog: <http://dan.ungureanu.me/gsoc-2015/>
 
 Git: <https://github.com/udan11/phpmyadmin>
 
