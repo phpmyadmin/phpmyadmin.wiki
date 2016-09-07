@@ -32,6 +32,7 @@ Developer documentation
 -   [[Drizzle for developers|Drizzle_for_developers]]
 -   [[BBcode markup|BBcode_markup]]
 -   [[Short links|Short_links]]
+-   [[phpMyAdmin libraries|Libraries]]
 -   [[English styleguide|English_styleguide]] for written text presented to the user rather than code
 -   [[User interface|User_interface]] — expectations about how we interact with the user
 -   [[Team meetings|:Category:Meetings]]
