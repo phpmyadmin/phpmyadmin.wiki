@@ -2,7 +2,7 @@ phpMyAdmin libraries
 --------------------
 
 phpMyAdmin has recently split several libraries to separate codebase. This
-allows to reuse the code in other web application and also easies maintenance
+allows reuse of the code in other web application and also eases maintenance
 and testing of such code.
 
 Currently there are following:
