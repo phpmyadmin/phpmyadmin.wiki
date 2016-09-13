@@ -1,5 +1,14 @@
 See also [[2016-09 Meeting IRC Log|2016-09_Meeting_IRC_Log]]
 
+Meeting logs
+------------
+
+### Agenda
+
+We will try using [[MeetBot]] for handling meeting agenda and logs. Hopefully it will save us from some manual work.
+
+### Meeting
+
 PMA 4.4.x EOL
 -------------
 
