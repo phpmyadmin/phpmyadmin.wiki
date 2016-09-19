@@ -86,7 +86,10 @@ Tracking of security issues happens in the phpmyadmin-security repository:
 
 -   Every issue is created once the report is received
 -   Anybody working on that can assign it to himself
+-   The issue is assigned labels according to release which need fixes (eg. ```4.6.x```)
+-   Once it is clear we need PMASA for this issue, it gets ```pmasa needed``` label
 -   Once the issue is fixed in the security repos (all branches), it gets ```resolved``` label
+-   Once PMASA is written, it's number is written at the end of summary, linked from the issue comment and label ```pmasa needed``` is removed
 -   Once the security release is out, the issue is closed
 
 The tracker is here: <https://github.com/phpmyadmin/phpmyadmin-security/issues>
