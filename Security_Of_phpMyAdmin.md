@@ -61,9 +61,6 @@ Process
     -   acknowledges issues with the reporters
     -   requests CVE ids
     -   communicates the outcome to the reporters when fixes are released
-
-<!-- -->
-
 -   ensures that all issues have been answered
 
 ### The security team
