@@ -95,6 +95,9 @@ The tracker is here: <https://github.com/phpmyadmin/phpmyadmin-security/issues>
 
 Preparation takes place in the [[Git_Security|Git_Security]] repository, and is internally communicated via the security mailinglist.
 
+- Add separate commit to every affected (and supported) branch (usually bunch of older ```MAINT_*-security``` and last ```QA_*-security```).
+- Merge the latest ```QA_*-security``` branch with fix to ```master-security``` (this is especially needed with intrusive fixes or things which have meanwhile changed in master to ensure we have master branch ready with all the fixes at time of release).
+
 ### Preparing a PMASA
 
 See the template guide in [[PMASA|PMASA]] for details. The PMASA should be drafted and reviewed by several security team members for accuracy, then published when a new phpMyAdmin release occurs.
