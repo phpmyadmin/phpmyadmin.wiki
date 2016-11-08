@@ -20,3 +20,15 @@ See mails from Bradley and Tony on the team list, in short:
 * Probably we should setup some policy on which links we accept.
 
 ### Meeting
+
+Release schedule
+----------------
+
+### Agenda
+
+Recently we've started doing releases way less frequent than before. To some
+extend this was requested by our users to avoid need to update too often. Is
+current timing of releases working well? Should we switch back to time based
+releases (though on less frequent schedule than before)?
+
+### Meeting
