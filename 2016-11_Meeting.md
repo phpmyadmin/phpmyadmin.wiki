@@ -32,3 +32,13 @@ current timing of releases working well? Should we switch back to time based
 releases (though on less frequent schedule than before)?
 
 ### Meeting
+
+Trademark policy
+----------------
+
+### Agenda
+
+We should have trademark policy, see team list and
+https://github.com/phpmyadmin/private/issues/37 for drafts.
+
+### Meeting
