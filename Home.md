@@ -7,6 +7,7 @@ The wiki is mostly focused on developers, if you are looking for user documentat
 * [[Team meetings|Meetings]]
 * [[GSoC home|GSoC_home]]
 * [[Developer guidelines|Developer_guidelines]]
+* [[Design documents|Design_documents]] — planning documents about future features
 
 ## User resources
 
