@@ -51,3 +51,5 @@ We should have trademark policy, see team list and
 https://github.com/phpmyadmin/private/issues/37 for drafts.
 
 ### Meeting
+
+* Policy comments will be sent to Tony for further processing
