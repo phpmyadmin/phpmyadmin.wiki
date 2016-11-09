@@ -1,3 +1,5 @@
+See also [IRC Log](https://irc.phpmyadmin.net/meetbot/phpmyadmin/2016/phpmyadmin.2016-11-09-12.16.log.html) and [Minutes](https://irc.phpmyadmin.net/meetbot/phpmyadmin/2016/phpmyadmin.2016-11-09-12.16.html).
+
 New contractor?
 ---------------
 
