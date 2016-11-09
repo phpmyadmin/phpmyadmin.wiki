@@ -44,4 +44,4 @@ CSS, MySQL) and excellent communication skills.
 
 Candidates should submit their proposal (including their CV,
 availability, and financial terms) to: pmadeveloper@sfconservancy.org.
-The deadline for this initial round of proposals is 2016-06-30.
+The deadline for this initial round of proposals is 2016-12-31.
