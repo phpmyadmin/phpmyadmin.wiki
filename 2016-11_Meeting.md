@@ -7,6 +7,8 @@ As Deven is ending, will we open the position again?
 
 ### Meeting
 
+Agreed to do that.
+
 Sponsorship changes
 -------------------
 
@@ -20,6 +22,9 @@ See mails from Bradley and Tony on the team list, in short:
 * Probably we should setup some policy on which links we accept.
 
 ### Meeting
+
+* Gold level will increase to 7500
+* We will reject Adult content, gambling-related, and binary options sites
 
 Release schedule
 ----------------
