@@ -40,6 +40,8 @@ releases (though on less frequent schedule than before)?
 
 ### Meeting
 
+* Let's try 2 months release cycle
+
 Trademark policy
 ----------------
 
