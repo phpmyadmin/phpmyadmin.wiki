@@ -104,7 +104,15 @@ See the template guide in [[PMASA|PMASA]] for details. The PMASA should be draft
 
 ### Obtaining CVE ID
 
-If the issue has not yet assigned CVE ID, ask for one by sending mail to cve-assign@mitre.org (CC security@phpmyadmin.net), with subject "CVE id requests: phpMyAdmin" and shortly describe issues there. The description should include type of vulnerability (eg. XSS), list affected version and point to future URL of PMASA as vendor confirmation.
+If the issue has not yet assigned CVE ID, the security coordinator will ask for one by submitting through the CVE web form at http://iwantacve.org/
+
+The web form has several questions that we should attempt to answer consistently.
+
+* Contact email address: the security submission email list
+* Product name: phpMyAdmin
+* Vendor name: phpMyAdmin
+* Version affected: example: "4.0.10.17 and older, 4.4.15.8 and older, 4.6.4 and older"
+* Version fixed: example: 4.0.10.18, 4.4.15.9, 4.6.5
 
 ### Preparing for release
 
