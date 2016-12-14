@@ -1,3 +1,5 @@
+See also [IRC Log](https://irc.phpmyadmin.net/meetbot/phpmyadmin/2016/phpmyadmin.2016-12-14-12.04.log.html) and [Minutes](https://irc.phpmyadmin.net/meetbot/phpmyadmin/2016/phpmyadmin.2016-12-14-12.04.html).
+
 The 4.7.0 release
 -----------------
 
@@ -9,6 +11,8 @@ schedule.
 
 ### Meeting
 
+4.7.0 beta in January around 4.6.6, what will be last regular release in 4.6 series and final 4.7.0 in March (to follow two months release cycle)
+
 GSoC 2017
 ----------
 
@@ -18,3 +22,5 @@ GSoC 2017
 We should decide soon and if we are indeed participating, prepare a probable project ideas list since the organisation application starts on 19th January and ends on 9th February.
 
 ### Meeting
+
+We will apply for participation in GSoC 2017
