@@ -88,7 +88,7 @@ Join mailing list
 -----------------
 
 -   Join the phpmyadmin-git mailinglist if you are interested in every single commit.
--   When you have commit access, make sure you join this list with your sourceforce emailalias, otherwise every commit message email is placed in the moderation queue.
+-   When you have commit access, make sure you join this list with your sourceforge emailalias, otherwise every commit message email is placed in the moderation queue.
 
 Document the code
 -----------------
