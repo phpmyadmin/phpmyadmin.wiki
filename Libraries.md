@@ -11,7 +11,7 @@ Currently there are following:
 * [ShapeFile](https://github.com/phpmyadmin/shapefile)
 * [SQL parser](https://github.com/phpmyadmin/sql-parser)
 
-All these are maintained as [Composer](https://getcomposer.org/) packages:
+All these are maintained as [[Composer]] packages:
 
 * [motranslator](https://packagist.org/packages/phpmyadmin/motranslator)
 * [ShapeFile](https://packagist.org/packages/phpmyadmin/shapefile)
