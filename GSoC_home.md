@@ -1,5 +1,15 @@
 * [[GSoC_Mentor_Summit_Topics]]
 
+# 2017
+* [[GSoC_2017_student_guide]]
+* [[GSoC_2017_student_application_template]]
+* [[GSoC_2017_mentoring_organization_profile]]
+* [[GSoC_2017_mentoring_organization_application]]
+* [[GSoC_2017_ideas_list]]
+* [[GSoC_2017_applicant_guide]]
+* [[GSoC_student_letters]]
+* [[GSoC_after_the_summer]]
+
 # 2016
 * [[GSoC_2016_Student_Guide]]
 * [[GSoC_2016_Student_Application_Template]]
