@@ -38,7 +38,7 @@ More detailed information could be found in [PHPUnit official documentation](htt
 You can run PHPUnit test from command line for whole suite.
 
 ```
-$ cd `pma_dir>
+$ cd <pma_dir>
 $ ./vendor/bin/phpunit -c phpunit.xml.nocoverage 
 
 PHPUnit 3.5.13 by Sebastian Bergmann.
