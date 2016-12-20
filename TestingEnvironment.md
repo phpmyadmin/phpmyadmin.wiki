@@ -55,6 +55,6 @@ $ cd $PHPMYADMIN_SOURCES`
 $ ./vendor/bin/phpunit -c phpunit.xml.dist
 ```
 
-Currently Unit Tests under heavy development. Details can be found on the [[Unit Testing]] page.
+Currently Unit Tests under heavy development. Details can be found on the [[Unit_Testing]] page.
 
 [[Testing environment|Category:Devel]]
