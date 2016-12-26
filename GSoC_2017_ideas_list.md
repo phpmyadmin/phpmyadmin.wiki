@@ -6,6 +6,8 @@ Possible mentors are listed for each idea; however, *mentors generally do not wi
 
 For a general reference about Refactoring, see <http://en.wikipedia.org/wiki/Refactoring>.
 
+***
+
 Enhancements collection A
 -------------------------
 
@@ -47,6 +49,8 @@ In the current visual builder, there is a gear icon that call an options dialog 
 
 Mentor: [[User:Ibennetch|User:Ibennetch]]?
 
+***
+
 Enhancements collection B
 -------------------------
 
@@ -74,11 +78,13 @@ Enhancements collection B
 
 -   <https://github.com/phpmyadmin/phpmyadmin/issues/11816>
 
-=== No UI to relog when using auth_type = config ===
+### No UI to relog when using auth_type = config
 
 -   <https://github.com/phpmyadmin/phpmyadmin/issues/11565>
 
 Mentor: [[User:Ibennetch|User:Ibennetch]]
+
+***
 
 Error reporting server
 ----------------------
@@ -98,6 +104,8 @@ Requirements: PHP and MySQL knowledge, CakePHP experience welcome.
 
 Mentor: [[User:Nijel|User:Nijel]]
 
+***
+
 Selenium testsuite
 ------------------
 
@@ -115,6 +123,8 @@ The goal is to make the testsuite reliable so that it can be run on every commit
 
 Mentor: [[User:Nijel|User:Nijel]]
 
+***
+
 Download customization
 ----------------------
 
@@ -128,6 +138,8 @@ There are already some parts of phpMyAdmin which can be safely removed: <http://
 
 Mentor: [[User:Nijel|User:Nijel]]
 
+***
+
 Theme generator
 ---------------
 
@@ -136,6 +148,8 @@ This would be a tool that automates and/or makes easier the task of creating the
 Note that actually creating themes is not generally approved by Google as part of GSoC, so if you have a great idea for a standalone theme it probably will not make a good GSoC project.
 
 Possible mentors: [[User:Ibennetch|User:Ibennetch]]
+
+***
 
 Codebase refactoring towards MVC
 --------------------------------
