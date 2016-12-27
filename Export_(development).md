@@ -4,7 +4,10 @@ The major difference from the [[import plugins|Import_(development)]] is that th
 
 The following is a skeleton of an export plug-in:
 
-```
+
+
+
+```php
 <?php
 /* vim: set expandtab sw=4 ts=4 sts=4: */
 /**
