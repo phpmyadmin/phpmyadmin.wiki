@@ -61,8 +61,7 @@ Example Templates
 
 This template shows how to create a normal import module (as opposed to one with type-detection/auto-structure-creation).
 
-```
-
+```php
 /* vim: set expandtab sw=4 ts=4 sts=4: */
 /**
  * [Name] import plugin for phpMyAdmin
@@ -219,7 +218,7 @@ class Import[Name] extends ImportPlugin
 
 This template shows how to create an import module with type-detection/auto-structure-creation.
 
-```
+```php
 <?php
 /* vim: set expandtab sw=4 ts=4 sts=4: */
 /**
