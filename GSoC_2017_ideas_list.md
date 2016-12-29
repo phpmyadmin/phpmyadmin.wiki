@@ -171,7 +171,7 @@ This project is open-ended, so, you are welcome to approach things differently. 
 
 \[1\] <https://wiki.phpmyadmin.net/pma/Feasibility_assessment_for_MVC_architecture>
 
-Mentor: [[User:Zixtor|User:Zixtor]]
+Mentor: TBD
 
 Your idea
 ---------
