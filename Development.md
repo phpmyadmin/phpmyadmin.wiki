@@ -6,7 +6,7 @@ Developer documentation
     -   [[Gettext for developers|Gettext_for_developers]]
     -   [[Gettext for translators|Gettext_for_translators]]
     -   [[Translation server|Translation_server]]
--   [Tasks for new developers](https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Aopen+is%3Aissue+label%3Anewbie
+-   [Tasks for new developers](https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Aopen+is%3Aissue+label%3Anewbie)
 -   [[Developer guidelines|Developer_guidelines]]
     -   [[ChangeLog format|ChangeLog]]
     -   [[Documentation|Documentation]]
