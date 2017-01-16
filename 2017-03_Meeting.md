@@ -5,3 +5,9 @@ In [[March 2015|2015-03_Meeting]], we decided to support Conservancy by donating
 
 ### Location/Participation Options
 Please change to give details of the meeting location or in-person, phone, or Hangouts participation.
+
+Paul, the meeting details are at [[Meetings]]; they happen on IRC in the #phpmyadmin channel.
+If you have a subject you'd like to propose, it would be helpful for you to edit the agenda page in advance of the meeting.
+Also, the email address used in your wiki edit  bounced a message I tried to send to you;
+it may be just the way Github works or may be a configuration problem, I'm not really sure.
+
