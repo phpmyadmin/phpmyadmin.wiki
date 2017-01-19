@@ -8,7 +8,7 @@ We got great contributions through GSoC in previous years and we want to continu
 How many potential mentors have agreed to mentor this year?
 -----------------------------------------------------------
 
-3
+2
 
 How will you keep mentors engaged with their students?
 ------------------------------------------------------
@@ -51,10 +51,13 @@ What is your success/fail rate per year?
 
 Note that 2008 and 2009 were both under the MySQL program as we were not directly a mentoring organization.
 
-Lifetime as a GSoC mentoring organization: 95/98.
+Lifetime as a GSoC mentoring organization: 95/98. *note this doesn't seem to add up*
 
 If your org has applied for GSoC before but not been accepted, select the years:
 --------------------------------------------------------------------------------
+- 2016
+- 2009
+- 2008
 
 Are you part of a foundation/umbrella organization?
 ---------------------------------------------------
