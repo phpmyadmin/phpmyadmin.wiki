@@ -98,7 +98,7 @@ However the server would need quite some improvements (see it's [issue tracker](
 -   Public read only interface
 -   Persistent settings
 
-See it's code at <https://github.com/phpmyadmin/error-reporting-server/>
+See its code at <https://github.com/phpmyadmin/error-reporting-server/>
 
 Requirements: PHP and MySQL knowledge, CakePHP experience welcome.
 
