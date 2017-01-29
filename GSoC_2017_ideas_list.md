@@ -47,7 +47,7 @@ In the current visual builder, there is a gear icon that call an options dialog 
 
 -   <https://github.com/phpmyadmin/phpmyadmin/issues/6317>
 
-Mentor: [[User:Ibennetch|User:Ibennetch]]?
+Mentor: [[User:Ibennetch|User:Ibennetch]]
 
 ***
 
@@ -66,21 +66,21 @@ Enhancements collection B
 
 -   <https://github.com/phpmyadmin/phpmyadmin/issues/5553>
 
-### Improve or remove PmaAbsoluteUri
+### Configuration storage - try default database and table names
 
--   <https://github.com/phpmyadmin/phpmyadmin/issues/11412>
+-   <https://github.com/phpmyadmin/phpmyadmin/issues/12887>
 
-### Print comments in print view
+### Password No shown for user not in user table
 
--   <https://github.com/phpmyadmin/phpmyadmin/issues/11730>
+-   <https://github.com/phpmyadmin/phpmyadmin/issues/12718>
 
-### Fix broken behavior when `lower_case_table_names` is 2
+### Export progress bar
 
--   <https://github.com/phpmyadmin/phpmyadmin/issues/11816>
+-   <https://github.com/phpmyadmin/phpmyadmin/issues/6311>
 
-### No UI to relog when using auth_type = config
+### Upgrade deletes non-phpMyAdmin cookies
 
--   <https://github.com/phpmyadmin/phpmyadmin/issues/11565>
+-   <https://github.com/phpmyadmin/phpmyadmin/issues/12660>
 
 Mentor: [[User:Ibennetch|User:Ibennetch]]
 
