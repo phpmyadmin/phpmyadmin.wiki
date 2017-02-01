@@ -82,6 +82,10 @@ Enhancements collection B
 
 -   <https://github.com/phpmyadmin/phpmyadmin/issues/12660>
 
+### Nicer JSON editor
+
+-   <https://github.com/phpmyadmin/phpmyadmin/issues/12944>
+
 Mentor: [[User:Ibennetch|User:Ibennetch]]
 
 ***
