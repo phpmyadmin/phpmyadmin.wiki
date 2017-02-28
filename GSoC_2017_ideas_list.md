@@ -6,6 +6,16 @@ Possible mentors are listed for each idea; however, *mentors generally do not wi
 
 For a general reference about Refactoring, see <http://en.wikipedia.org/wiki/Refactoring>.
 
+On this page:
+* [Enhancements collection A](#enhancements-collection-a)
+* [Enhancements collection B](#enhancements-collection-b)
+* [Error reporting server](#error-reporting-server)
+* [Selenium testsuite](#selenium-testsuite)
+* [Download customization](#download-customization)
+* [Theme generator](#theme-generator)
+* [Codebase refactoring towards MVC](#codebase-refactoring-towards-mvc)
+* [Your idea](#your-idea)
+
 ***
 
 Enhancements collection A
