@@ -48,9 +48,9 @@ In the current visual builder, there is a gear icon that call an options dialog 
 
 -   <https://github.com/phpmyadmin/phpmyadmin/issues/6197>
 
-### Filling random test data in database
+### Consolidate table sorter libraries
 
--   <https://github.com/phpmyadmin/phpmyadmin/issues/6267>
+-   <https://github.com/phpmyadmin/phpmyadmin/issues/12845>
 
 ### Facilitate drag and drop of columns between tables
 
