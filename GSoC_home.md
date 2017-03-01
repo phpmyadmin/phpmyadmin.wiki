@@ -1,4 +1,3 @@
-* [[GSoC_Mentor_Summit_Topics]]
 
 # 2017
 * [[GSoC_2017_applicant_guide]]
@@ -79,3 +78,6 @@
 # 2008
 * [[GSoC_2008_Mentoring_Organization_Application]]
 * [[GSoC_2008_IdeasList]]
+
+# General
+* [[GSoC_Mentor_Summit_Topics]]
