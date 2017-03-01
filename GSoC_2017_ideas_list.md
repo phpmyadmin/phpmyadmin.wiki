@@ -56,7 +56,7 @@ In the current visual builder, there is a gear icon that call an options dialog 
 
 -   <https://github.com/phpmyadmin/phpmyadmin/issues/6317>
 
-Mentor: [[User:Ibennetch|User:Ibennetch]]
+Possible mentors: [[User:Ibennetch|User:Ibennetch]]
 
 ***
 
@@ -95,7 +95,7 @@ Enhancements collection B
 
 -   <https://github.com/phpmyadmin/phpmyadmin/issues/12944>
 
-Mentor: [[User:Ibennetch|User:Ibennetch]]
+Possible mentors: [[User:Ibennetch|User:Ibennetch]]
 
 ***
 
@@ -115,7 +115,7 @@ See its code at <https://github.com/phpmyadmin/error-reporting-server/>
 
 Requirements: PHP and MySQL knowledge, CakePHP experience welcome.
 
-Mentor: [Michal Čihař](https://github.com/nijel/)
+Possible mentors: [Michal Čihař](https://github.com/nijel/)
 
 ***
 
@@ -134,7 +134,7 @@ phpMyAdmin already has quite good testsuite, but we really lack in browser based
 
 The goal is to make the testsuite reliable so that it can be run on every commit.
 
-Mentor: [Michal Čihař](https://github.com/nijel/)
+Possible mentors: [Michal Čihař](https://github.com/nijel/)
 
 ***
 
@@ -169,7 +169,7 @@ This project is open-ended, so, you are welcome to approach things differently. 
 
 \[1\] <https://wiki.phpmyadmin.net/pma/Feasibility_assessment_for_MVC_architecture>
 
-Mentor: [Michal Čihař](https://github.com/nijel/)
+Possible mentors: [Michal Čihař](https://github.com/nijel/)
 
 Your idea
 ---------
