@@ -20,6 +20,8 @@ On this page:
 Enhancements collection A
 -------------------------
 
+For both enhancement collection projects, students are welcome to modify this list in order to swap out for other enhancements that are interesting; this list is simply a suggestion.
+
 ### New UI for Multi-table query generator
 
 When we open a database and click on Query, a multi-table query generator is presented. The user currently has the option of using this UI or switching to "visual builder".
@@ -62,6 +64,8 @@ Possible mentors: [[User:Ibennetch|User:Ibennetch]]
 
 Enhancements collection B
 -------------------------
+
+For both enhancement collection projects, students are welcome to modify this list in order to swap out for other enhancements that are interesting; this list is simply a suggestion.
 
 ### Improve responsive/mobile interface
 
