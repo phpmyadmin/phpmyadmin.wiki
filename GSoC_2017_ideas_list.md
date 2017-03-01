@@ -116,7 +116,7 @@ See its code at <https://github.com/phpmyadmin/error-reporting-server/>
 
 Requirements: PHP and MySQL knowledge, CakePHP experience welcome.
 
-Mentor: [[User:Nijel|User:Nijel]]
+Mentor: [Michal Čihař](https://github.com/nijel/)
 
 ***
 
@@ -135,22 +135,7 @@ phpMyAdmin already has quite good testsuite, but we really lack in browser based
 
 The goal is to make the testsuite reliable so that it can be run on every commit.
 
-Mentor: [[User:Nijel|User:Nijel]]
-
-***
-
-Download customization
-----------------------
-
-Currently we offer two download sets - English or all languages. However there might be more options to customize the download. This idea is about creating tool, which will allow users to build zip/tarball which fits their needs. In the end it should be something like <http://getbootstrap.com/customize/>.
-
--   Allow users to choose which parts they want to include (with extending list of selectable features)
--   Allow to customize the theme (this needs changes in the theme as well)
--   Effectively use CDN to cache the results (to avoid need to generate every combination multiple times)
-
-There are already some parts of phpMyAdmin which can be safely removed: <http://docs.phpmyadmin.net/en/latest/faq.html#how-can-i-reduce-the-installed-size-of-phpmyadmin-on-disk>
-
-Mentor: [[User:Nijel|User:Nijel]]
+Mentor: [Michal Čihař](https://github.com/nijel/)
 
 ***
 
@@ -185,7 +170,7 @@ This project is open-ended, so, you are welcome to approach things differently. 
 
 \[1\] <https://wiki.phpmyadmin.net/pma/Feasibility_assessment_for_MVC_architecture>
 
-Mentor: TBD
+Mentor: [Michal Čihař](https://github.com/nijel/)
 
 Your idea
 ---------
