@@ -21,3 +21,13 @@ The questions:
 --nijel
 
 ### Meeting
+
+## GSoC
+### Agenda
+
+We've been accepted to GSoC, this opens up some questions:
+
+- Do we have more mentors than Michal and Isaac?
+- Will we distribute the mentorship money to mentors as in past years?
+
+### Meeting
