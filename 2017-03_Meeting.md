@@ -39,4 +39,23 @@ Isaac is looking for developer input about the "Proposed ideas" and "Needs decis
 
 ### Meeting
 
+## Roadmap to 4.7
+### Agenda
 
+Let's hear from Isaac about the path towards 4.7. Will we release an -rc1? Are there any blocking issues?
+
+### Meeting
+
+## Issue discussion
+### Agenda
+
+Isaac is initiating discussion about these issues:
+* [OpenSSL error](https://github.com/phpmyadmin/phpmyadmin/issues/12924) - can we handle this in-application?
+* [Export SQL uses \r\n](https://github.com/phpmyadmin/phpmyadmin/issues/12930) - This seems like the desired behavior to me, any disagreement?
+* [Phalanger/peachpie compatibility](https://github.com/phpmyadmin/phpmyadmin/issues/12773) - propose to close
+* [Field names in Excel exporter](https://github.com/phpmyadmin/phpmyadmin/issues/12951) - propose to close without implementing
+* [Remove lines to free up space](https://github.com/phpmyadmin/phpmyadmin/issues/12833) (_not_ with tree view) - discussion about whether this is possible to do well.
+
+### Meeting
+
+[[Category:Meetings|Category:Meetings]]
