@@ -71,22 +71,24 @@ With this we also get a single place to manipulate all dependencies when making 
 
 An example from tbl_gis_visualization.php on how things in \*.php files will broadly look, once Controllers and DI is achieved:-
 
-`/* contents from from tbl_gis_visualization.php */`
-`namespace PMA;`
-`$container = DI\Container::getDefaultContainer();`
-`$container->factory('PMA\Controllers\Table\TableGisVisualizationController');`
-`$container->alias('TableGisVisualizationController', 'PMA\Controllers\Table\TableGisVisualizationController');`
-`/* Define dependencies for the concerned controller */`
-`$dependency_definitions = array(`
-`   "sql_query" => &$GLOBALS['sql_query'],`
-`   "url_params" => &$GLOBALS['url_params'],`
-`   "goto" => PMA_Util::getScriptNameForOption($GLOBALS['cfg']['DefaultTabDatabase'], 'database'),`
-`   "back" => 'sql.php',`
-`   "visualizationSettings" => array()`
-`);`
-`/** @var Controllers\Table\TableGisVisualizationController $controller */`
-`$controller = $container->get('TableGisVisualizationController', $dependency_definitions);`
-`$controller->indexAction();`
+```php
+/* contents from from tbl_gis_visualization.php */
+namespace PMA;
+$container = DI\Container::getDefaultContainer();
+$container->factory('PMA\Controllers\Table\TableGisVisualizationController');
+$container->alias('TableGisVisualizationController', 'PMA\Controllers\Table\TableGisVisualizationController');
+/* Define dependencies for the concerned controller */
+$dependency_definitions = array(
+   "sql_query" => &$GLOBALS['sql_query'],
+   "url_params" => &$GLOBALS['url_params'],
+   "goto" => PMA_Util::getScriptNameForOption($GLOBALS['cfg']['DefaultTabDatabase'], 'database'),
+   "back" => 'sql.php',
+   "visualizationSettings" => array()
+);
+/** @var Controllers\Table\TableGisVisualizationController $controller */
+$controller = $container->get('TableGisVisualizationController', $dependency_definitions);
+$controller->indexAction();
+```
 
 More examples of how it is being done right now, are:-
 
