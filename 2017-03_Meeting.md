@@ -31,3 +31,12 @@ We've been accepted to GSoC, this opens up some questions:
 - Will we distribute the mentorship money to mentors as in past years?
 
 ### Meeting
+
+## Improve table structure tab
+### Agenda
+
+Isaac is looking for developer input about the "Proposed ideas" and "Needs decision" sections of the [proposal to improve the table structure tab](https://github.com/phpmyadmin/phpmyadmin/projects/1)?
+
+### Meeting
+
+
