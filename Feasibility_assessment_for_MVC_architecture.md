@@ -27,7 +27,10 @@ Templates can be used as described in <https://wiki.phpmyadmin.net/pma/Templates
 
 To look for the examples of how it is being done, we have good number of PRs:-
 
-Refactoring tbl_view.lib and add PMA\\Template: <https://github.com/phpmyadmin/phpmyadmin/pull/1642> Updating PMA\\Template class: <https://github.com/phpmyadmin/phpmyadmin/pull/1671> Complete templates for table related scripts: <https://github.com/phpmyadmin/phpmyadmin/pull/1700> Manage logo display in navigation panel, with a template: <https://github.com/phpmyadmin/phpmyadmin/pull/1733>
+* Refactoring tbl_view.lib and add PMA\\Template: <https://github.com/phpmyadmin/phpmyadmin/pull/1642> 
+* Updating PMA\\Template class: <https://github.com/phpmyadmin/phpmyadmin/pull/1671> 
+* Complete templates for table related scripts: <https://github.com/phpmyadmin/phpmyadmin/pull/1700> 
+* Manage logo display in navigation panel, with a template: <https://github.com/phpmyadmin/phpmyadmin/pull/1733>
 
 OOP and Controllers (Second step)
 ---------------------------------
