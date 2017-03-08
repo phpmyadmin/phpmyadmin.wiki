@@ -46,6 +46,8 @@ Isaac is looking for developer input about the "Proposed ideas" and "Needs decis
 
 ### Meeting
 
+This seems to be good direction to improve look of the page.
+
 ## Roadmap to 4.7
 ### Agenda
 
