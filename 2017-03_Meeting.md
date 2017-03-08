@@ -55,6 +55,8 @@ Let's hear from Isaac about the path towards 4.7. Will we release an -rc1? Are t
 
 ### Meeting
 
+There will be rc1 released today and we don't see any blockers right now.
+
 ## Issue discussion
 ### Agenda
 
@@ -67,5 +69,7 @@ Isaac and Michal are initiating discussion about these issues:
 * [Theme selection for future releases](https://github.com/phpmyadmin/phpmyadmin/issues/12373) - we should really decide
 
 ### Meeting
+
+The decision will be marked in each issue.
 
 [[Category:Meetings|Category:Meetings]]
