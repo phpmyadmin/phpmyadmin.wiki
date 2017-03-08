@@ -1,3 +1,7 @@
+See also [IRC Log](https://irc.phpmyadmin.net/meetbot/phpmyadmin/2017/phpmyadmin.2017-03-08-12.01.log.html)
+and
+[Minutes](https://irc.phpmyadmin.net/meetbot/phpmyadmin/2017/phpmyadmin.2017-03-08-12.01.html).
+
 ## Supporting Conservancy
 ### Agenda
 In [[March 2015|2015-03_Meeting]], we decided to support Conservancy by donating "Supporter" status for each team member; which we did in two phases (April and November). In [[April 2016|2016-04_Meeting]], we elected to do this again. Do we wish to continue? --ibennetch
