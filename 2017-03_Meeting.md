@@ -3,6 +3,8 @@
 In [[March 2015|2015-03_Meeting]], we decided to support Conservancy by donating "Supporter" status for each team member; which we did in two phases (April and November). In [[April 2016|2016-04_Meeting]], we elected to do this again. Do we wish to continue? --ibennetch
 ### Meeting
 
+We will get supported status for each team member.
+
 ## Using Gitter/Slack/whatever instead of IRC
 ### Agenda
 
@@ -22,6 +24,8 @@ The questions:
 
 ### Meeting
 
+We don't see compelling reasons to switch, so let's stick with existing tools for now.
+
 ## GSoC
 ### Agenda
 
@@ -31,6 +35,9 @@ We've been accepted to GSoC, this opens up some questions:
 - Will we distribute the mentorship money to mentors as in past years?
 
 ### Meeting
+
+- No more mentors as of now.
+- Mentorship money will go directly to mentors.
 
 ## Improve table structure tab
 ### Agenda
