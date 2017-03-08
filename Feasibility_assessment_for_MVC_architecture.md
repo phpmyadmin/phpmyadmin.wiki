@@ -3,7 +3,7 @@ Let us begin putting things into perspective, assess and discuss in concrete ter
 Introduction
 ------------
 
-For the philosophy behind the MVC architecture and basic tenets of it, there are ample resources available on web. Still for sake of continuity, let's mention the basic tenets we should aim to achieve, not strictly same as some ideal water tight MVC architecture, but something like following:-
+For the philosophy behind the MVC architecture and basic tenets of it, there are ample resources available on web. Still for sake of continuity, let's mention the basic tenets we should aim to achieve, not strictly same as some ideal water tight MVC architecture, but something like following:
 
 -   A user request goes to a Controller, naming some specific Action for it to perform (which may involve some manipulation of data via the Model, resulting in some result data), then Controller will send the data to the View (for rendering of presentation) and will get presentable data in return, which is then returned to the user.
 -   So ultimately Controller will act as the middleman, interfacing with Model and View.
@@ -25,7 +25,7 @@ Although looking at the history of discussions on templates, we have been ambiva
 
 Templates can be used as described in <https://wiki.phpmyadmin.net/pma/Templates>
 
-To look for the examples of how it is being done, we have good number of PRs:-
+To look for the examples of how it is being done, we have good number of PRs:
 
 * Refactoring tbl_view.lib and add PMA\\Template: <https://github.com/phpmyadmin/phpmyadmin/pull/1642> 
 * Updating PMA\\Template class: <https://github.com/phpmyadmin/phpmyadmin/pull/1671> 
@@ -62,7 +62,7 @@ As for \*.php files, they will now only contain logic to instantiate the require
 Dependency Injection Container
 ------------------------------
 
-In our codebase right now, we define dependencies whereever we need them in a script. But as we move to OOP and particularly Controllers, things begin to appear cleaner and then we have an opportunity to make it appear ultra clean, to achieve an MVC edge ;), the basic aim is to achieve loose coupling of objects. In concrete terms, when instantiating a requested controller in a \*.php file, it should not be done with a 'new Controller()', but by just asking the DI Container for an object of particular controller, like Container.get('Controller'), such that Container handles plugging of dependencies and building of Controller, so basically:-
+In our codebase right now, we define dependencies whereever we need them in a script. But as we move to OOP and particularly Controllers, things begin to appear cleaner and then we have an opportunity to make it appear ultra clean, to achieve an MVC edge ;), the basic aim is to achieve loose coupling of objects. In concrete terms, when instantiating a requested controller in a \*.php file, it should not be done with a 'new Controller()', but by just asking the DI Container for an object of particular controller, like Container.get('Controller'), such that Container handles plugging of dependencies and building of Controller, so basically:
 
 -   the Controller gets all its dependencies as parameters of its constructor.
 
@@ -72,7 +72,7 @@ In our codebase right now, we define dependencies whereever we need them in a sc
 
 With this we also get a single place to manipulate all dependencies when making changes to code.
 
-An example from tbl_gis_visualization.php on how things in \*.php files will broadly look, once Controllers and DI is achieved:-
+An example from tbl_gis_visualization.php on how things in \*.php files will broadly look, once Controllers and DI is achieved:
 
 ```php
 /* contents from from tbl_gis_visualization.php */
@@ -93,9 +93,10 @@ $controller = $container->get('TableGisVisualizationController', $dependency_def
 $controller->indexAction();
 ```
 
-More examples of how it is being done right now, are:-
+More examples of how it is being done right now, are:
 
-<https://github.com/phpmyadmin/phpmyadmin/pull/1758> <https://github.com/phpmyadmin/phpmyadmin/commit/ca61c3ace83942195b40a49b25c8dfa0f71adaf6>
+* <https://github.com/phpmyadmin/phpmyadmin/pull/1758> 
+* <https://github.com/phpmyadmin/phpmyadmin/commit/ca61c3ace83942195b40a49b25c8dfa0f71adaf6>
 
 Moving forward when we reach an evolved stage, this existing DI Container will find more space to evolve into a true mechanism for building objects plugging in dependencies dynamically, which may be defined in separate XML files.
 
