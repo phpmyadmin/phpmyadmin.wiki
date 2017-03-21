@@ -1,39 +1,12 @@
 A web application like phpMyAdmin can be vulnerable to a number of attacks. Even though the team does it's best to code securely things happen...we're human.
 
+Please see our documentation for more details on security policy and usual types of vulnerabilities:
+
+<https://docs.phpmyadmin.net/en/latest/security.html>
+
 On this page we try to differentiate between the different threats. And explain how phpMyAdmin sees these.
 
 Think you have found an issue, please contact the security team via <security@phpmyadmin.net>
-
-Technical kinds of vulnerability
---------------------------------
-
-### XSS - Cross Site Scripting
-
-The most common threat is [[XSS|XSS]]
-
-General description: [[Cross-site_scripting|https://en.wikipedia.org/wiki/Cross-site_scripting]]
-
-When phpMyAdmin shows a piece of user data, e.g. something inside a user's database, all html special chars have to be escaped. When this escaping is missing somewhere a malicious user might fill a database with specially crafted content to trick an other user of that database into executing something. This could for example be a piece of JavaScript code that would do any number of nasty things.
-
-phpMyAdmin tries to escape all userdata before it is rendered into html for the browser.
-
-### SQL injection
-
-General description: [[SQL injection|https://en.wikipedia.org/wiki/Sql_injection]]
-
-As the whole purpose of phpMyAdmin is to preform sql queries, this is not our first concern. SQL injection is sensitive to us though when it concerns the mysql control connection. This controlconnection can have additional privileges which the logged in user does not poses. E.g. access the [[Configuration storage|Configuration_storage]].
-
-User data that is included in (administrative) queries should always be run through PMA_Util::backquote()
-
-### CSRF - Cross site request forgery
-
-General description: [[Cross-site request forgery|https://en.wikipedia.org/wiki/Cross-site_request_forgery]]
-
-An attacker would trick a phpMyAdmin user into clicking on a link to provoke some action in phpMyAdmin. This link could either be sent via email or some random website. If successful this the attacker would be able to perform some action with the users privileges.
-
-To mitigate this phpMyAdmin requires a token to be sent on sensitive requests. The idea is that an attacker does not poses the currently valid token to include in the presented link.
-
-The token is regenerated for every login, so it's generally valid only for limited time, what makes it harder for attacker to obtain valid one.
 
 When are security updates released?
 -----------------------------------
