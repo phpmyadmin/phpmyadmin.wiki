@@ -1,54 +1,50 @@
-Please keep the titles, the text is there just for description and you can delete it from your application. You can find more detailed information in our [[applicant guide|GSoC_2017_applicant_guide]].
-
 Name
-----
-
-What's your name?
+M Saad ur Rehman
 
 Location
 --------
 
-Where do you live? Which time zone?
+Pakistan/Asia
 
 Education
 ---------
 
-What are you studying?
+Bachelor Of Compmuter Science
 
 Email / IRC / Jabber
 --------------------
 
-Where can we contact you?
+saadmirza009@gmail.com
 
 WWW / Blog
-----------
 
-Do you have a home page or a blog?
+
+www.codefixsolutions.com/saadmirza
 
 Synopsis
 --------
 
-A short description of your project.
+Web Applications
 
 Benefits to the users
 ---------------------
 
-What does your project bring to the users?
+Easy To Manage their Products.
 
 Project Details
 ---------------
 
-A more detailed description.
+I have Developed Many Web Applications Regarding to Management Systems.
 
 Deliverables
 ------------
 
-What will be the final output from your project?
+Web Application
 
 Project Schedule
 ----------------
 
-Include a weekly timeline for your project. What do you expect to have ready for the mid-term and final evaluations?
+Yeah Sure
 
 Time
 ----
@@ -58,26 +54,26 @@ How much time can you spend weekly on the project?
 Bio
 ---
 
-Tell us about yourself, what you did in the past.
+14 Hours/Per Week
 
 Open source contributions
 -------------------------
 
-Have you ever contributed to an open source project, if so, to which project(s)?
+No.
 
 phpMyAdmin contributions
 ------------------------
 
-Show us what you have contributed to phpMyAdmin so far. Please note that not providing any patch before GSoC, you most likely won't be accepted (see our [[applicant guide|GSoC_2017_applicant_guide]]).
+I have Used mysql Database in All My Projects
 
 Favorite phpMyAdmin feature
 ---------------------------
 
 What is your favorite phpMyAdmin feature?
 
-phpMyAdmin improvement
+Tables.
 ----------------------
 
 What feature or improvement would make phpMyAdmin even better?
 
-[[Category:Google Summer of Code 2017|Category:Google_Summer_of_Code_2017]]
+Automatic Updates,Automatic Arithmetic Operations.
