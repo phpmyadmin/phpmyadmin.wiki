@@ -1,3 +1,7 @@
+See also [IRC Log](https://irc.phpmyadmin.net/meetbot/phpmyadmin/2017/phpmyadmin.2017-04-12-12.00.log.html)
+and
+[Minutes](https://irc.phpmyadmin.net/meetbot/phpmyadmin/2017/phpmyadmin.2017-04-12-12.00.html).
+
 ## Themes selection
 ### Agenda
 
@@ -10,5 +14,8 @@ See also:
 
 ### Meeting
 
+* We do not wish to change the current default theme
+* We will include one additional theme with the download packages
+    * The theme we've selected is metro; there were two votes for "metro or Fallen" and one for mhn. After discussion, we decided on metro because it's less like pmahomme than Fallen, so users get a variety of styles as part of the official download.
 
 [[Category:Meetings|Category:Meetings]]
