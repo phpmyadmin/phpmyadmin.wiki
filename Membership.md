@@ -21,6 +21,14 @@ Monthly meetings
 
 Every second Wednesday in a month the IRC meeting is in place, see [[Meetings]].
 
+Real life meetings
+------------------
+
+We try to meet in real life once in a year. As our team is spread around the
+world, this is meeting is usually located at some free software related
+conference.
+
+
 Git setup
 ---------
 
