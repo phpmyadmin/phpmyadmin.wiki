@@ -19,7 +19,7 @@ If you want to closely follow bug/feature/patches tracker, you're welcome to sub
 There are some team member only mailing lists:
 
 * There is team@phpmyadmin.net intented for private discussions. This generally consists of ruling project or fiscal things.
-* There is security@phpmyadmin.net address for reporting security issues, see [[Security Of phpMyAdmin]].
+* There is security@phpmyadmin.net address for reporting security issues, see [[Security_Of_phpMyAdmin]].
 
 
 Monthly meetings
