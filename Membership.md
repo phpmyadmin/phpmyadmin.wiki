@@ -16,6 +16,12 @@ There is a private team mailing list, you should have been subscribed to it on a
 
 If you want to closely follow bug/feature/patches tracker, you're welcome to subscribe to the [git notifications mailing lists](https://lists.phpmyadmin.net/mailman/listinfo/git) which will notify you of all changes on the trackers or subscribe to change notification through Github.
 
+There are some team member only mailing lists:
+
+* There is team@phpmyadmin.net intented for private discussions. This generally consists of ruling project or fiscal things.
+* There is security@phpmyadmin.net address for reporting security issues, see [[Security Of phpMyAdmin]].
+
+
 Monthly meetings
 ----------------
 
