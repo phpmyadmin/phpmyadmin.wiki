@@ -37,8 +37,8 @@ conference.
 Web presence
 ------------
 
-In the website git repository, you are welcome to add yourself to the list of team members which will be shown on [our website](http://www.phpmyadmin.net/team/).
+In the [website git repository](https://github.com/phpmyadmin/website/), you are welcome to add yourself to the list of team members which will be shown on [our website](http://www.phpmyadmin.net/team/).
 
-In the planet git repository, you can add your blog to be syndicated on [Planet phpMyAdmin](http://planet.phpmyadmin.net/).
+In the [planet git repository](https://github.com/phpmyadmin/planet), you can add your blog to be syndicated on [Planet phpMyAdmin](http://planet.phpmyadmin.net/).
 
 [[Category:Devel|Category:Devel]]
