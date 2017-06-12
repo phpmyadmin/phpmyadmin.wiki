@@ -28,12 +28,6 @@ We try to meet in real life once in a year. As our team is spread around the
 world, this is meeting is usually located at some free software related
 conference.
 
-
-Git setup
----------
-
-If you face any trouble with git, first check our [[Git]] wiki page, which contains more information and hints useful for our git workflow. There is also a private git repository for dealing with non-disclosed security issues, see [[Git_Security]].
-
 Web presence
 ------------
 

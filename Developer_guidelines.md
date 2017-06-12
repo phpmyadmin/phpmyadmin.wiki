@@ -40,6 +40,12 @@ File names
 -   In top level directory, there are scripts for user interface, starting with prefix indicating scope of actions (eg. `db_*` for database, `table_*` for table and `server_*` for server wide operations).
 -   In the libraries directory, each file should contain single class and should be named according to it (there is still some legacy code which does not follow this).
 
+
+Git setup
+---------
+
+If you face any trouble with git, first check our [[Git]] wiki page, which contains more information and hints useful for our git workflow. There is also a private git repository for dealing with non-disclosed security issues, see [[Git_Security]].
+
 Branches in Git
 ---------------
 
