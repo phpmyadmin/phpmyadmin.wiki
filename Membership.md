@@ -34,6 +34,13 @@ We try to meet in real life once in a year. As our team is spread around the
 world, this is meeting is usually located at some free software related
 conference.
 
+Software Freedom Conservancy
+----------------------------
+
+phpMyAdmin is a member project of [Software Freedom Conservancy](https://sfconservancy.org/). This organization is an US non-profit entity taking care of our assets such as domain names or trademarks and holding our funds.
+
+All phpMyAdmin team members are part of Project Leadersip Committee (PLC) which can make decisions about those.
+
 Web presence
 ------------
 
