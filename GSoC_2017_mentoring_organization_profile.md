@@ -71,6 +71,8 @@ Full application instructions are also posted on our \[GSoC wiki page\](https://
 
 ### Proposal tags
 
+* These are tags which students will be able to select from when submitting their proposals. It may be helpful to use this to group proposals in to categories by project.
+
 -   code
 -   mailing list
 -   google
