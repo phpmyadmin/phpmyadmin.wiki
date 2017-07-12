@@ -14,4 +14,6 @@ Four team members should be there (Michal, Deven, Madhura and Isaac), some still
 
 We will meet on 7th and 8th August, some team members staying longer or arriving earlier.
 
+Agenda is being prepared here: [[2017-08_Meeting_(DebConf17)]]
+
 [[Meetings]]
