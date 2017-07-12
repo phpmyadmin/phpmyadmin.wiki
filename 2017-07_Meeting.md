@@ -1,3 +1,6 @@
+See also [IRC Log](https://irc.phpmyadmin.net/meetbot/phpmyadmin/2017/phpmyadmin.2017-07-12-12.10.log.html)
+and
+[Minutes](https://irc.phpmyadmin.net/meetbot/phpmyadmin/2017/phpmyadmin.2017-07-12-12.10.html)
 
 ## Team meeting at DebConf
 ### Agenda
