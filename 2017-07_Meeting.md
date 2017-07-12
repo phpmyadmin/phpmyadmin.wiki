@@ -10,4 +10,8 @@ It is going to happen next month, so it's time to prepare for that:
 
 ### Meeting
 
+Four team members should be there (Michal, Deven, Madhura and Isaac), some still don't have flights booked or visa complete.
+
+We will meet on 7th and 8th August, some team members staying longer or arriving earlier.
+
 [[Meetings]]
