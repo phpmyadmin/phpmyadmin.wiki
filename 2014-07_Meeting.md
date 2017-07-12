@@ -43,4 +43,4 @@ Marc asks about the next team meeting; we had previously discussed possibly atte
 
 Both are still "on the table" but we don't need to vote today about where to go. We'll attempt to restart discussion on the team mailing list, although some dates aren't yet set which makes it difficult to plan.
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

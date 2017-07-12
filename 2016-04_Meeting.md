@@ -101,4 +101,4 @@ I've received t-shirts Marc had and I'd like to send it to every team member who
 
 The cost is approved.
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

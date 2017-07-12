@@ -56,4 +56,4 @@ These issues are proposed for discussion/closing:
 
 This appears to be something not easy to fix, we'll document it as a known issue.
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

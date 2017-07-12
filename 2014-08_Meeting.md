@@ -39,4 +39,4 @@ Let's vote about a IRL (In Real Life) team meeting during FOSDEM 2015 (31 Januar
 
 Our next IRL meeting will indeed be during FOSDEM 2015; we'll also ask for a booth there.
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

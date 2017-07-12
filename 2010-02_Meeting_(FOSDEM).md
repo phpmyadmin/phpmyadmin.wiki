@@ -86,4 +86,4 @@ Maybe we could hold off creating a MAINT branch until the version is really rele
 
 --[Helmo](https://github.com/Helmo) 10:29, 29 January 2010 (CET)
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

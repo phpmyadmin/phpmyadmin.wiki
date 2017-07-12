@@ -108,4 +108,4 @@ See <https://github.com/phpmyadmin/phpmyadmin/pull/1547>.
 
 ### Meeting
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

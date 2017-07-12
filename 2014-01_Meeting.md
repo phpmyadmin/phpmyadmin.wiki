@@ -103,4 +103,4 @@ LinuxTag 2014 is suggested.
 
 Everybody present is in favor and most will be available, so the decision is done.
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

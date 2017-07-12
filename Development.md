@@ -35,6 +35,6 @@ Developer documentation
 -   [[phpMyAdmin libraries|Libraries]]
 -   [[English styleguide|English_styleguide]] for written text presented to the user rather than code
 -   [[User interface|User_interface]] — expectations about how we interact with the user
--   [[Team meetings|:Category:Meetings]]
+-   [[Team meetings|Meetings]]
 
 [[Category:Devel|Category:Devel]] [[Category:NeedHelp|Category:NeedHelp]]

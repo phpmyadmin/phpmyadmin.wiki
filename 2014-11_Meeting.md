@@ -104,4 +104,4 @@ Feature request: <https://sourceforge.net/p/phpmyadmin/feature-requests/1559/>
 
 There was some further discussion about additional ideas and improving themes; no decisions were made and most discussion will continue in the tracker.
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

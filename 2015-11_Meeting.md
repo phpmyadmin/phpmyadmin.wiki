@@ -115,4 +115,4 @@ Accepted.
 
 --[Lem9](https://github.com/Lem9) 01:16, 11 November 2015 (CET)
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

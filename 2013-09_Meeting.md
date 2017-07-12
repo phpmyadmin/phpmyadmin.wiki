@@ -120,4 +120,4 @@ Auto-updater
 
 Moved to [[2013-10 Meeting|2013-10_Meeting]].
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

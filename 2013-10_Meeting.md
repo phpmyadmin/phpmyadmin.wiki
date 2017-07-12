@@ -174,4 +174,4 @@ Filing a TM application will cost the project $275 in fees (per class). Conserva
     -   international trademarks
     -   how to get phpmyadmin.org and phpmyadmin.com (what would it cost in legal fees + chance of obtaining the domain name)
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

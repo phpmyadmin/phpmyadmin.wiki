@@ -123,4 +123,4 @@ Roadmap to 4.1
 -   We'll hold a bug fixing contest (probably in February) (for non-showstopper bugs)
     -   Marc will talk to Packt Publishing about having prizes, for example five ebooks
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

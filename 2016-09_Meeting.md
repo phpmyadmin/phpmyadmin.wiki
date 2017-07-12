@@ -41,4 +41,4 @@ convenient time.
 
 Team meeting will happen on DebConf, we try to have presence at Percona Live as well.
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

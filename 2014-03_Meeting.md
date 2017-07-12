@@ -28,4 +28,4 @@ I found a site in Montréal where they offer several models and where we upload 
 
 The team agrees with buying a retractable banner. Michal looked for prices and got approximately the same prices as Lem9. We explored a few examples like <https://fsfe.org/graphics/booth-banner.svg>. We will most likely hire someone to come up with the graphics (logo, motto "Bringing MySQL to the web" and URL).
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

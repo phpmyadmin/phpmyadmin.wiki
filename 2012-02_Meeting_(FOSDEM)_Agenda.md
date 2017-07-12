@@ -98,4 +98,4 @@ The last few weeks I noticed a lot of malicious changes (spam, wrong information
 
 --[Ruleant](https://github.com/Ruleant) 9:27, 31 January 2012 (CET)
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

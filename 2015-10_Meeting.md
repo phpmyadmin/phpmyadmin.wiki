@@ -85,4 +85,4 @@ Proposal to close some issues
 -   6369 will close as it's out of the project scope
 -   6353 will close as we have limited control over this
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

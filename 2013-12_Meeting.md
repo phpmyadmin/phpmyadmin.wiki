@@ -177,4 +177,4 @@ We discussed the subject, with no real decision. It's unclear whether we have th
 
 The difficult subject of who earns an invitation will have to be discussed.
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

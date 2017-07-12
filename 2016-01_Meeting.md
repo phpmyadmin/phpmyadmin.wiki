@@ -90,4 +90,4 @@ After reading <https://github.com/phpmyadmin/phpmyadmin/pull/11844> I would like
 
 We agree that it's still needed, as administrators need a way to be able to restrict session validity and will want better control than relying on the PHP `gc_maxlifetime`.
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

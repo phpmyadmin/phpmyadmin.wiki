@@ -164,4 +164,4 @@ He would like to know if the team thinks that this kind of feature is relevant t
 
 We think this is a good idea and will further the purpose of phpMyAdmin which is to make it easy for administrating MySQL servers -- but there are concerns about doing it in a way that doesn't impact the user interface. We will ask for screenshots or mockups before the user spends too much time changing code so we can offer feedback about the design.
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

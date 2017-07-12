@@ -10,4 +10,4 @@ It is going to happen next month, so it's time to prepare for that:
 
 ### Meeting
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

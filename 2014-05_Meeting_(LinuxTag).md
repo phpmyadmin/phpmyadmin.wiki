@@ -151,4 +151,4 @@ Possibly add a feedback module to phpMyAdmin similar to Firefox's user experienc
 
 We'll do some further thought and discussion.
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

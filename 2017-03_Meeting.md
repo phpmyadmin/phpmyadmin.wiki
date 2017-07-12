@@ -76,4 +76,4 @@ Isaac and Michal are initiating discussion about these issues:
 
 The decision will be marked in each issue.
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

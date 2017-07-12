@@ -67,4 +67,4 @@ We agree that the hotel is acceptable however the contract is for one room more 
 
 We will ask for a booth at LinuxTag and work out more details if/when we are approved.
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

@@ -231,4 +231,4 @@ Discuss ideas for location and time of a next team meeting.
 -   in person: let's try to have a yearly team meeting; the next meeting could happen at Linux Tag in June 2014
 -   monthly: we decided that a monthly IRC meeting (public) would help focussing on current issues
 
-[[Category:Meetings|Category:Meetings]] [[Category:DebConf13|Category:DebConf13]]
+[[Meetings]] [[Category:DebConf13|Category:DebConf13]]

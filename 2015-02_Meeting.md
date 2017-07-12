@@ -64,4 +64,4 @@ This was quite a productive part of the meeting.
 
 Regarding 260, we feel this is too fragile to implement for the same reasons we removed editing rows that do not have a primary key. For 406, this is really not ideal use of the relational features and probably best left not implemented.
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

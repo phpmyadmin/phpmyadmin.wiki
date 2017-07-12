@@ -101,4 +101,4 @@ RFE Ctrl+Enter submit for textarea in Table Insert form
 
 It's accepted that CTRL-Enter makes sense, and we'll look in to whether this can be applied globally or must be done to each form.
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

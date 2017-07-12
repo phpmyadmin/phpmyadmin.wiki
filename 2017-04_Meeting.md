@@ -18,4 +18,4 @@ See also:
 * We will include one additional theme with the download packages
     * The theme we've selected is metro; there were two votes for "metro or Fallen" and one for mhn. After discussion, we decided on metro because it's less like pmahomme than Fallen, so users get a variety of styles as part of the official download.
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

@@ -105,4 +105,4 @@ Pull request: add configuration directive for logo_left.png
 
 Declined
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

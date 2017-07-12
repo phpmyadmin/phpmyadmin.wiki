@@ -69,4 +69,4 @@ Let's discuss our orientation about these tests.
 
 We won't add more tests that assert HTML tags; as we move to templates, we won't assert HTML tags, just data.
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

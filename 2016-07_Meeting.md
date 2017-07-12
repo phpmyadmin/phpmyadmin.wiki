@@ -63,4 +63,4 @@ We think the amount is too high to maintain coverage on the security repository.
 we may extend Travis for a bit to maintain coverage of the security repository. We don't use a lot of the Travis features there, so it's not as important as covering the main repository where
 we often have pull requests and need feedback posted directly as a GitHub comment.
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

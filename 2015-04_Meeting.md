@@ -131,4 +131,4 @@ The team seems to agree this is reasonable for the user to desire, so we should 
 
 This is unfortunately outside the scope of the project to fix.
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

@@ -43,4 +43,4 @@ With issue https://github.com/phpmyadmin/phpmyadmin/issues/12118 recurring, do w
 ### Meeting
 This was fixed this morning. We'll update the milestone for 4.6.2 to put us back on the normal release schedule, so that this fix is released in less than two weeks.
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

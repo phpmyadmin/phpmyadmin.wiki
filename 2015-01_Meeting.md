@@ -50,4 +50,4 @@ zixtor is going to work on the navigation pane, implementing a new configuration
 
 Regarding the formatter, there was some discussion but we'll have to continue on the -devel mailing list.
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

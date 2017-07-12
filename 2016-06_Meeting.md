@@ -37,4 +37,4 @@ Closing/assigning issues/PRs
 
 Issues were discussed and decision was made in the issue tracker.
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

@@ -90,4 +90,4 @@ Wiki : readonly
 
 Because of the continuous spamming, the wiki will be made readonly for the general public, with write access for developers and active enthusiasts.
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

@@ -70,4 +70,4 @@ Madhura would like to receive team's suggestions on which work need to be priori
 -   In the next coming weeks, a special effort will be done to clear the two issues that block releasing 4.3.0-alpha1
 -   Be prepared for a possible bug rush after 4.3.0-alpha or -beta are released
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]

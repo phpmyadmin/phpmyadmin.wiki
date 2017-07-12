@@ -42,4 +42,4 @@ Which features to accept, which to reject, and assigning some order of what is m
 
 We did not have time for this but suggested to discuss a few feature requests at each IRC meeting.
 
-[[Category:Meetings|Category:Meetings]]
+[[Meetings]]
