@@ -16,4 +16,10 @@ We will meet on 7th and 8th August, some team members staying longer or arriving
 
 Agenda is being prepared here: [[2017-08_Meeting_(DebConf17)]]
 
+## GSoC
+
+### Meeting
+
+Two major features will land soon in master, we should focus on testing.
+
 [[Meetings]]
