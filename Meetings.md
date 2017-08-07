@@ -8,10 +8,10 @@ They are scheduled on second Wednesday in a month at 12:00 UTC.
 # Planned meetings
 
 * [[2018-03_Meeting]]
-* [[2017-08_Meeting]]
 
 # Past meetings 2017
 
+* [[2017-08_Meeting]]
 * [[2017-07_Meeting]]
 * [[2017-04_Meeting]]
 * [[2017-03_Meeting]]
