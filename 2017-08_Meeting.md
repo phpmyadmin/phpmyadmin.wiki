@@ -1,4 +1,7 @@
-Topics to discuss on developer meeting at Debconf 2017. Attending developers are welcome to add topics.
+Topics to discuss on developer meeting at DebConf 2017. 
+
+The meeting will happen on IRC, most likely Monday 7th August 5PM EDT (Montreal
+timezone).
 
 Contractors
 -----------
@@ -17,6 +20,18 @@ Next Team meeting
 ### Agenda
 
 Discuss ideas for location and time of a next team meeting.
+
+### Meeting
+
+
+Setup script protection
+-----------------------
+
+### Agenda
+
+There is always trade-off between security and ease to use and we have to choose something here:
+
+https://github.com/phpmyadmin/phpmyadmin/issues/12844
 
 ### Meeting
 
