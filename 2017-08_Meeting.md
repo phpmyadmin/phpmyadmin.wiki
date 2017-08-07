@@ -1,6 +1,6 @@
 Topics to discuss on developer meeting at DebConf 2017. 
 
-The meeting will happen on IRC, most likely Monday 7th August 5PM EDT (Montreal
+The meeting will happen on IRC, most likely Monday 7th August 6PM EDT (Montreal
 timezone).
 
 Contractors
