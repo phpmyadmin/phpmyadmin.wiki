@@ -1,1 +1,0 @@
-Software Freedom Conservancy Travel and Reimbursable Expense Policy is available at <https://k.sfconservancy.org/policies/files/master/Travel/conservancy-travel-policy.txt>.
