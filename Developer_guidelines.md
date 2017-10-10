@@ -122,7 +122,7 @@ here are some documents which apply when asking for reimbursements:
 
 - [[Membership]]
 - [[Reimbursement policy|Reimbursements]]
-- [[Travel policy|Travel_policy]]
+- [Travel policy](https://sfconservancy.org/projects/policies/conservancy-travel-policy.html)
 - [[Team meetings|Meetings]]
 - [[Project infrastructure|Infrastructure]]
 - [[Social networks|Social_networks]]

@@ -17,7 +17,9 @@ Full receipt(s) for everything, unless the travel policy does not require receip
 
 If your receipts are in a different currency than your preferred one for reimbursement, include documentation of the rate conversion (e.g., a redacted credit card statement in your preferred currency). Otherwise, Conservancy will use the prevailing rate for the date of the expense for conversion.
 
-Please verify that the receipts that you submit are within the [[Travel policy|Travel_policy]] requirements. Note, however, that your Project Leadership Committee may have set a stricter budget than what the general Conservancy policy allows.
+Please verify that the receipts that you submit are within the 
+[Travel policy](https://sfconservancy.org/projects/policies/conservancy-travel-policy.html)
+requirements.
 
 Payment
 -------
