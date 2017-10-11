@@ -10,10 +10,12 @@ A list of upcoming conferences and their dates that we may attend
 
 ## Availability
 
+Please mark your availability for the conference with marks: ✔ ✘
+
 | Name           | Michal | Isaac | Madhura | Dan | Deven | Mauricio |
 |----------------|-|-|-|-|-|-|
-| FOSDEM         | | | | | | |
-| LinuxTag       | | | | | | |
-| DebConf        | | | | | | |
-| Linuxdays.cz   | | | | | | |
-| MOSC.my        | | | | | | |
+| FOSDEM         | ✔ | | | | | |
+| LinuxTag       |  | | | | | |
+| DebConf        | ✔ | | | | | |
+| Linuxdays.cz   | ✔ | | | | | |
+| MOSC.my        | ✔ | | | | | |
