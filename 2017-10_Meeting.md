@@ -10,6 +10,8 @@ whether it's going to be FOSDEM as that one is pretty close.
 
 ### Meeting
 
+No decision yet, postponed for mailing list. See also [[Potential_conferences]].
+
 Issues
 ------
 
