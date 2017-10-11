@@ -8,4 +8,12 @@ A list of upcoming conferences and their dates that we may attend
 | Linuxdays.cz   | Prague       | probably Oct 6-7| Mostly in the Czech language, about 25% talks in English |
 | MOSC.my        | Malaysia     |22-24 August 2018| |
 
+## Availability
 
+| Name           | Michal | Isaac | Madhura | Dan | Deven | Mauricio |
+|----------------|-|-|-|-|-|-|
+| FOSDEM         | | | | | | |
+| LinuxTag       | | | | | | |
+| DebConf        | | | | | | |
+| Linuxdays.cz   | | | | | | |
+| MOSC.my        | | | | | | |
