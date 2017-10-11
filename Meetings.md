@@ -5,6 +5,8 @@ The meetings are logged by [[MeetBot]].
 
 They are scheduled on second Wednesday in a month at 12:00 UTC.
 
+For discussion on real life meeting location see [[Potential_conferences]]
+
 # Planned meetings
 
 * [[2017-10_Meeting]]
