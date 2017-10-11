@@ -22,3 +22,5 @@ We have quite some issues in the issue tracker that wait for decision:
 https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Aopen+is%3Aissue+label%3Aundecided
 
 ### Meeting
+
+Decision has been marked in the issues.
