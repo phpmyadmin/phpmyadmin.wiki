@@ -1,3 +1,6 @@
+* [Minutes](https://irc.phpmyadmin.net/meetbot/phpmyadmin/2017/phpmyadmin.2017-10-11-12.00.html)
+* [Log](https://irc.phpmyadmin.net/meetbot/phpmyadmin/2017/phpmyadmin.2017-10-11-12.00.log.html)
+
 Next Team meeting
 -----------------
 
