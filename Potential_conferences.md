@@ -14,8 +14,8 @@ Please mark your availability for the conference with marks: ✔ ✘
 
 | Name           | Michal | Isaac | Madhura | Dan | Deven | Mauricio |
 |----------------|-|-|-|-|-|-|
-| FOSDEM         | ✔ | | | | | ✔ |
+| FOSDEM         | ✔ | | ✔ | | | ✔ |
 | LinuxTag       |  | | | | | |
-| DebConf        | ✔ | | | | | ✔ |
-| Linuxdays.cz   | ✔ | | | | | ✔ |
-| MOSC.my        | ✔ | | | | | ✔ |
+| DebConf        | ✔ | | ✔ | | | ✔ |
+| Linuxdays.cz   | ✔ | | ✔ | | | ✔ |
+| MOSC.my        | ✔ | | ✔ | | | ✔ |
