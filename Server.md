@@ -13,6 +13,12 @@ Our server hosting requirements and cost estimates
 | **Total**  | 7.5GB          | 13GB          | 172GB           |
 
 
+Note there is some additional space used:
+
+- The demo server databases are using LVM snapshots, which might need up to additional 4GB each.
+- There currently is host OS, which needs some memory and storage as well.
+
+
 ## Server monthly pricing
 
 | Provider      | Type   | Prices (in platform currency)         | Total (EUR) | Note |
