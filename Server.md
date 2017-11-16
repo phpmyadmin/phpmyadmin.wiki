@@ -24,3 +24,6 @@ Our server hosting requirements and cost estimates
 
 Prices are per node in same order as in VPS table.
 
+VPS is always smallest one that fits our requirements for storage and memory.
+
+Hetzner server is [PX61-NVMe](https://www.hetzner.com/dedicated-rootserver/px61-nvme) - 64GB RAM, 512GB NMVe storage, Quad core Xeon CPU.
