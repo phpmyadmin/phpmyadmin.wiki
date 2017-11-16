@@ -10,8 +10,7 @@ Our server hosting requirements and cost estimates
 | demo       | 0.5GB          | 1GB           | 4GB             |
 | demo-maria | 0.5GB          | 0.5GB         | 4GB             |
 | demo-mysql | 0.5GB          | 0.5GB         | 4GB             |
-|------------|----------------|---------------|-----------------|
-| Total      | 7.5GB          | 13GB          | 172GB           |
+| **Total**  | 7.5GB          | 13GB          | 172GB           |
 
 
 ## Server monthly pricing
