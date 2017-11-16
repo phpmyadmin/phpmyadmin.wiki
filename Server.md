@@ -1,0 +1,27 @@
+Our server hosting requirements and cost estimates
+
+## VPSes we need
+
+| Name       | Memory current | Memory needed | Storage current |
+|------------|----------------|---------------|-----------------|
+| web        | 2GB            | 4GB           | 110GB           |
+| ci         | 2GB            | 2GB           | 20GB            |
+| mail       | 2GB            | 4GB           | 20GB            |
+| demo       | 0.5GB          | 1GB           | 4GB             |
+| demo-maria | 0.5GB          | 0.5GB         | 4GB             |
+| demo-mysql | 0.5GB          | 0.5GB         | 4GB             |
+|------------|----------------|---------------|-----------------|
+| Total      | 7.5GB          | 13GB          | 172GB           |
+
+
+## Server monthly pricing
+
+| Provider      | Type   | Prices (in platform currency)         | Total (EUR) | Note |
+|---------------|--------|---------------------------------------|-------------|------|
+| Linode        | VPS    | 80 + 10 + 20 + 5 + 5 + 5 = 125        | 106         | |
+| Digital Ocean | VPS    | (40 + 8) + 20 + 40 + 10 + 5 + 5 = 128 | 108         | |
+| Hetzner       | VPS    | 20 + 7 + 12 + 4 + 4 + 4 = 51          | 51          | |
+| Hetzner       | server |                                       | 59          | 129 EUR setup fee |
+
+Prices are per node in same order as in VPS table.
+
