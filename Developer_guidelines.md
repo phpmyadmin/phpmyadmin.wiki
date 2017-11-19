@@ -93,8 +93,7 @@ Best practices
 Join mailing list
 -----------------
 
--   Join the phpmyadmin-git mailinglist if you are interested in every single commit.
--   When you have commit access, make sure you join this list with your sourceforge emailalias, otherwise every commit message email is placed in the moderation queue.
+-   Join the [phpmyadmin-git](https://lists.phpmyadmin.net/mailman/listinfo/git) mailing list if you are interested in every single commit (high volume).
 
 Document the code
 -----------------
