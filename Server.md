@@ -27,9 +27,12 @@ Note there is some additional space used:
 | Digital Ocean | VPS    | (40 + 8) + 20 + 40 + 10 + 5 + 5 = 128 | 108         | |
 | Hetzner       | VPS    | 20 + 7 + 12 + 4 + 4 + 4 = 51          | 51          | |
 | Hetzner       | server | 59                                    | 59          | 129 EUR setup fee |
+| OVH           | server | 72                                    | 60          | |
+| FDC Servers   | server | 199                                   | 168         | Definitely too much money |
 
 Prices are per node in same order as in VPS table.
 
 VPS is always smallest one that fits our requirements for storage and memory.
 
-Hetzner server is [PX61-NVMe](https://www.hetzner.com/dedicated-rootserver/px61-nvme) - 64GB RAM, 512GB NVMe storage, Quad core Xeon CPU.
+* Hetzner server is [PX61-NVMe](https://www.hetzner.com/dedicated-rootserver/px61-nvme) - 64GB RAM, 512GB NVMe storage, Quad core Xeon CPU.
+* OVH server has [several options](https://www.ovh.com/us/dedicated-servers/all_servers.xml); price is for 32GB RAM, 2TB SATA, Xeon CPU; 64GB increases the price by about 10USD
