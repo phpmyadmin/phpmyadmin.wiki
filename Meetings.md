@@ -9,11 +9,11 @@ For discussion on real life meeting location see [[Potential_conferences]]
 
 # Planned meetings
 
-* [[2017-12_Meeting]]
 * [[2018-03_Meeting]]
 
 # Past meetings 2017
 
+* [[2017-12_Meeting]]
 * [[2017-10_Meeting]]
 * [[2017-08_Meeting]]
 * [[2017-07_Meeting]]
