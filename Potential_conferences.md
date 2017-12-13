@@ -12,7 +12,7 @@ A list of upcoming conferences and their dates that we may attend
 
 Please mark your availability for the conference with marks: ✔ ✘
 
-| Name           | Michal | Isaac | Madhura | Dan | Deven | Mauricio |
+| Name           | Michal | Isaac | Madhura | Dan | Deven | Maurício |
 |----------------|-|-|-|-|-|-|
 | FOSDEM         | ✔ | ✘ | ✔ | | ✔ | ✔ |
 | LinuxTag       |  | | | | | |
