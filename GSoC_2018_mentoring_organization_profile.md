@@ -1,4 +1,4 @@
-*This is a draft of the application that the phpMyAdmin project will send to Google to apply as a mentoring organization. Students should most likely look at the [[applicant guide|GSoC_2017_applicant_guide]].*
+*This is a draft of the application that the phpMyAdmin project will send to Google to apply as a mentoring organization. Students should most likely look at the [[applicant guide|GSoC_2018_applicant_guide]].*
 
 Website URL
 -----------
@@ -65,7 +65,7 @@ Students are expected to submit some code as part of the application process to 
 
 Students are strongly encouraged to introduce themselves on the \[developers mailing list\](https://lists.phpmyadmin.net/mailman/listinfo/developers). Nearly all project development discussion is handled through this mailing list, so it's helpful to subscribe and discuss your planned implementation.
 
-Finally, submit your application through the Google site, and keep an eye out for mentor comments or questions. If the mentors have questions, concerns, or need any clarification they will ask through the GSoC site. Please use the application questions from [[GSoC_2017_student_application_template]].
+Finally, submit your application through the Google site, and keep an eye out for mentor comments or questions. If the mentors have questions, concerns, or need any clarification they will ask through the GSoC site. Please use the application questions from [[GSoC_2018_student_application_template]].
 
 Full application instructions are also posted on our \[GSoC wiki page\](https://wiki.phpmyadmin.net/)
 
@@ -94,4 +94,4 @@ Optionally provide links for:
 
 *I did not include any of these as of yet.*
 
-[[Category:Google Summer of Code 2017|Category:Google_Summer_of_Code_2017]]
+[[Category:Google Summer of Code 2018|Category:Google_Summer_of_Code_2018]]

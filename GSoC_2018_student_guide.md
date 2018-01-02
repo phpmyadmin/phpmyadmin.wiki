@@ -1,6 +1,6 @@
-What to do if you have been accepted as a student for Google Summer of Code 2017?
+What to do if you have been accepted as a student for Google Summer of Code 2018?
 
-If you are looking for information about applying to GSoC, please look at [[GSoC 2017 Applicant Guide|GSoC_2017_applicant_guide]].
+If you are looking for information about applying to GSoC, please look at [[GSoC 2018 Applicant Guide|GSoC_2018_applicant_guide]].
 
 Communicate
 -----------
@@ -9,7 +9,7 @@ Communicate
 
 -   Set up a blog where you will communicate your results. It is okay to use an existing one.
 -   Start posting immediately, begin with a description of your project.
--   You should write a status report every week. The first weekly report is due on **Monday, 29 May 2017 at 12:00 UTC** and the subsequent reports at the same hour on a weekly interval. Suggested sections for the status report are:
+-   You should write a status report every week. The first weekly report is due on **Monday, 21 May 2018 at 12:00 UTC** and the subsequent reports at the same hour on a weekly interval. Suggested sections for the status report are:
     -   Key accomplishments last week
     -   Key tasks that stalled
     -   Tasks in the upcoming week
@@ -82,4 +82,4 @@ Links
 
 -   [[Coding guidelines|Coding_guidelines]] - Guidelines about coding for phpMyAdmin
 
-[[Category:Google Summer of Code 2017|Category:Google_Summer_of_Code_2017]]
+[[Category:Google Summer of Code 2018|Category:Google_Summer_of_Code_2018]]

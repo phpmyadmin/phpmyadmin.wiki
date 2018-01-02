@@ -25,22 +25,22 @@ Be familiar with the GSoC timeline
 
 Official GSoC information is available at <https://developers.google.com/open-source/gsoc/>. The timeline on the Google site mentions important dates, in particular:
 
--   27 February 2017, 16:00 UTC: List of accepted mentoring organizations published
--   20 March 2017, 16:00 UTC: students start submitting their proposal for phpMyAdmin to the Google site
--   3 April 2017, 16:00 UTC: is Google's deadline for student applications
--   **10 April 2017, 16:00 UTC**: (phpMyAdmin deadline) applicants should have submitted at least one patch (see "Get involved" above); this is mandatory for our team to evaluate the proposals
--   1 May 2017, 16:00 UTC: Accepted student proposals announced
+-   12 February 2018: List of accepted mentoring organizations published
+-   12 March 2018: students start submitting their proposal for phpMyAdmin to the Google site
+-   27 March 2018: is Google's deadline for student applications
+-   **3 April 2018**: (phpMyAdmin deadline) applicants should have submitted at least one patch (see "Get involved" above); this is mandatory for our team to evaluate the proposals
+-   23 April 2018: Accepted student proposals announced
 
 Write a good proposal
 ---------------------
 
-The proposal represents yourself, so take care and write a good one. Use our [[template|GSoC_2017_student_application_template]] (it should be automatically used in [Google Summer of Code site](https://developers.google.com/open-source/gsoc/)), fill in all fields and describe the project as much as you can.
+The proposal represents yourself, so take care and write a good one. Use our [[template|GSoC_2018_student_application_template]] (it should be automatically used in [Google Summer of Code site](https://developers.google.com/open-source/gsoc/)), fill in all fields and describe the project as much as you can.
 
 Choosing a good title and summary also helps a lot, as it makes your proposal easily recognizable among others.
 
 The schedule and list of deliverables is also crucial, because it will be used for your evaluation during the project. If you fail to properly list those, your mentor might expect you to do more work and you will not pass the evaluation.
 
-Don't be afraid of submitting multiple quality proposals, the most exposed ideas from our [[ideas list|GSoC_2017_ideas_list]] usually receive several proposals and we choose only one. So having a backup proposal is a good idea.
+Don't be afraid of submitting multiple quality proposals, the most exposed ideas from our [[ideas list|GSoC_2018_ideas_list]] usually receive several proposals and we choose only one. So having a backup proposal is a good idea.
 
 Submit early and monitor comments to your proposal
 --------------------------------------------------
@@ -61,9 +61,9 @@ We also use Jenkins and Travis for [[Continuous Integration|Continuous_Integrati
 Links
 -----
 
--   [[GSoC 2017 Student Guide|GSoC_2017_student_guide]] - what you will have to do if you are accepted
--   [[GSoC 2017 Ideas List|GSoC_2017_ideas_list]] - ideas you might use to propose a project
+-   [[GSoC 2018 Student Guide|GSoC_2018_student_guide]] - what you will have to do if you are accepted
+-   [[GSoC 2018 Ideas List|GSoC_2018_ideas_list]] - ideas you might use to propose a project
 -   [Summer of Code site](https://developers.google.com/open-source/gsoc/)
 -   [The DOs and DON’Ts of Google Summer of Code: Student Edition](http://feedproxy.google.com/~r/GoogleOpenSourceBlog/~3/Nl7KY-WMO10/dos-and-donts-of-google-summer-of-code.html) - Some tips for students who want to take part in GSoC
 
-[[Category:Google Summer of Code 2017|Category:Google_Summer_of_Code_2017]]
+[[Category:Google Summer of Code 2018|Category:Google_Summer_of_Code_2018]]

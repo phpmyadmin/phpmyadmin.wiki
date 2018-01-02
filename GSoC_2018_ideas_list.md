@@ -1,6 +1,6 @@
-List of ideas for Google Summer of Code 2017. Our development efforts aim towards the release of phpMyAdmin 4.8.
+List of ideas for Google Summer of Code 2018. Our development efforts aim towards the release of phpMyAdmin 4.8.
 
-For details about participating in the Summer of Code for the phpMyAdmin project, please refer to our [[GSoC 2017 applicant guide|GSoC_2017_applicant_guide]].
+For details about participating in the Summer of Code for the phpMyAdmin project, please refer to our [[GSoC 2018 applicant guide|GSoC_2018_applicant_guide]].
 
 Possible mentors are listed for each idea; however, *mentors generally do not wish to help a student drafting his proposal*. You can use the phpmyadmin-devel mailing list to ask *specific questions* about these ideas.
 
@@ -182,4 +182,4 @@ None of above did attract you? Feel free to come up with your own idea, you can 
 
 Please note that the project is supposed to take the whole summer, so you will most likely have to combine several enhancement requests to get a big enough project.
 
-[[Category:Google Summer of Code 2017|Category:Google_Summer_of_Code_2017]]
+[[Category:Google Summer of Code 2018|Category:Google_Summer_of_Code_2018]]
