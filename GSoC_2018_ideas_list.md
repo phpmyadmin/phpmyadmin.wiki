@@ -1,4 +1,4 @@
-List of ideas for Google Summer of Code 2018. Our development efforts aim towards the release of phpMyAdmin 4.8.
+List of ideas for Google Summer of Code 2018. Our development efforts aim towards the release of phpMyAdmin 5.0.
 
 For details about participating in the Summer of Code for the phpMyAdmin project, please refer to our [[GSoC 2018 applicant guide|GSoC_2018_applicant_guide]].
 
@@ -7,99 +7,9 @@ Possible mentors are listed for each idea; however, *mentors generally do not wi
 For a general reference about Refactoring, see <http://en.wikipedia.org/wiki/Refactoring>.
 
 On this page:
-* [Enhancements collection A](#enhancements-collection-a)
-* [Enhancements collection B](#enhancements-collection-b)
 * [Error reporting server](#error-reporting-server)
-* [Selenium testsuite](#selenium-testsuite)
 * [Theme generator](#theme-generator)
-* [Codebase refactoring towards MVC](#codebase-refactoring-towards-mvc)
 * [Your idea](#your-idea)
-
-***
-
-Enhancements collection A
--------------------------
-
-For both enhancement collection projects, students are welcome to modify this list in order to swap out for other enhancements that are interesting; this list is simply a suggestion.
-
-### New UI for Multi-table query generator
-
-When we open a database and click on Query, a multi-table query generator is presented. The user currently has the option of using this UI or switching to "visual builder".
-
-The new UI (named "Query builder") would replace both the current UI and the visual builder. A proposed UI would be to show a horizontal line of blocks. Each block would represent a SELECT expression (usually tablename.columnname or tablename.\*) and would contain the same features as we currently see (alias, show, sort, criteria, etc). However the blocks could be moved left/right with the mouse, because their left-right order represent the order of the generated query.
-
-The UI permits to add and delete blocks.
-
-We can possibly keep the "Use tables" dialog, or switch to something more mouse-driven like dragging a table name to a block. Also, we need to
-
--   generate the query (with automatic JOINS like currently)
--   submit the query (with an improved mechanism like in database&gt;Search to be able to see the results alongside the query builder UI)
--   save ("bookmark") the query and be able to recall it inside the UI (already exists in the current UI)
-
-In the current visual builder, there is a gear icon that call an options dialog for each column; most of these options should be supported in the new UI (to be discussed).
-
-### Default Options for Transformations
-
--   <https://github.com/phpmyadmin/phpmyadmin/issues/5666>
-
-### Allow designer to show other Databases
-
--   <https://github.com/phpmyadmin/phpmyadmin/issues/5827>
-
-### Google Authenticator
-
--   <https://github.com/phpmyadmin/phpmyadmin/issues/6197>
-
-### Consolidate table sorter libraries
-
--   <https://github.com/phpmyadmin/phpmyadmin/issues/12845>
-
-### Facilitate drag and drop of columns between tables
-
--   <https://github.com/phpmyadmin/phpmyadmin/issues/6317>
-
-Possible mentors: [[User:Ibennetch|User:Ibennetch]]
-
-***
-
-Enhancements collection B
--------------------------
-
-For both enhancement collection projects, students are welcome to modify this list in order to swap out for other enhancements that are interesting; this list is simply a suggestion.
-
-### Improve responsive/mobile interface
-
--   Related to <https://github.com/phpmyadmin/phpmyadmin/issues/6241>
-
-### Disable charset conversion when importing with `SET` `NAMES`
-
--   <https://github.com/phpmyadmin/phpmyadmin/issues/9419>
-
-### Export improvements
-
--   <https://github.com/phpmyadmin/phpmyadmin/issues/5553>
-
-### Configuration storage - try default database and table names
-
--   <https://github.com/phpmyadmin/phpmyadmin/issues/12887>
-
-### Password No shown for user not in user table
-
--   <https://github.com/phpmyadmin/phpmyadmin/issues/12718>
-
-### Export progress bar
-
--   <https://github.com/phpmyadmin/phpmyadmin/issues/6311>
-
-### Upgrade deletes non-phpMyAdmin cookies
-
--   <https://github.com/phpmyadmin/phpmyadmin/issues/12660>
-
-### Nicer JSON editor
-
--   <https://github.com/phpmyadmin/phpmyadmin/issues/12944>
-
-Possible mentors: [[User:Ibennetch|User:Ibennetch]]
 
 ***
 
@@ -121,24 +31,6 @@ Requirements: PHP and MySQL knowledge, CakePHP experience welcome.
 
 Possible mentors: [Michal Čihař](https://github.com/nijel/)
 
-***
-
-Selenium testsuite
-------------------
-
-phpMyAdmin already has quite good testsuite, but we really lack in browser based testing. The infrastructure is there, there are even some basic tests, but this is not enough. Your task will be to cover all important operations within phpMyAdmin by Selenium based tests. You should define scope of tests, but to give basic idea at least following things needs to be covered:
-
--   Typing and executing SQL query
--   Importing data
--   Exporting data
--   Creating user, granting him access to database
--   Creating database
--   Creating table
--   Query by example
-
-The goal is to make the testsuite reliable so that it can be run on every commit.
-
-Possible mentors: [Michal Čihař](https://github.com/nijel/)
 
 ***
 
@@ -153,27 +45,6 @@ Possible mentors: [[User:Ibennetch|User:Ibennetch]]
 
 ***
 
-Codebase refactoring towards MVC
---------------------------------
-
-phpMyAdmin codebase is undergoing refactoring on the lines of MVC architecture. Refactoring under this project will broadly involve Templating and OOPing of the scripts into controllers. The job is to look into the scripts and their linkages across the codebase, and refactor accordingly. Developer documentation regarding templates can be found at \[0\]. For general refactoring procedure expected in this project and for more background information, you can look at \[1\].
-
-`Task #1:- Refactoring the existing controllers and templates as per `[`https://github.com/phpmyadmin/phpmyadmin/issues/11870`](https://github.com/phpmyadmin/phpmyadmin/issues/11870)
-
-`Task #2:- Templating, making controllers and associated refactoring for Database search:-`
-`libraries/DbSearch.class.php, libraries/DBQbe.class.php.`
-
-`Task #3:- Templating, making controllers and associated refactoring for 'Server=>Status':-`
-`libraries/server_status.lib.php, server_status_monitor.lib.php, server_status_processes.lib.php, server_status_queries.lib.php,`
-`server_status_variables.lib.php, server_status_advisor.lib.php, ServerStatusData.php`
-
-This project is open-ended, so, you are welcome to approach things differently. You may plan to refactor some other scripts to different levels and accordingly frame your proposal. You can also discuss your plan or doubts on our development mailing list.
-
-\[0\] <https://wiki.phpmyadmin.net/pma/Templates>
-
-\[1\] <https://wiki.phpmyadmin.net/pma/Feasibility_assessment_for_MVC_architecture>
-
-Possible mentors: [Michal Čihař](https://github.com/nijel/)
 
 Your idea
 ---------
