@@ -26,7 +26,7 @@ Note there is some additional space used:
 | Linode        | VPS    | 80 + 10 + 20 + 5 + 5 + 5 = 125        | 106         | |
 | Digital Ocean | VPS    | (40 + 8) + 20 + 40 + 10 + 5 + 5 = 128 | 108         | |
 | Hetzner       | VPS    | 20 + 7 + 12 + 4 + 4 + 4 = 51          | 51          | |
-| Hetzner       | server | 59                                    | 59          | 129 EUR setup fee |
+| Hetzner       | server | 59                                    | 59          | 119 EUR setup fee |
 | OVH           | server | 72                                    | 60          | |
 | FDC Servers   | server | 199                                   | 168         | Definitely too much money |
 
