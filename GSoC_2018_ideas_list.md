@@ -45,6 +45,18 @@ Possible mentors: [[User:Ibennetch|User:Ibennetch]]
 
 ***
 
+Refactoring Twig templates
+--------------------------
+
+Since version 4.8, phpMyAdmin started using Twig as a template engine and all templates were ported to that format.
+
+The idea is to refactor the Twig templates and extensions to use the Twig features as inheritance, blocks, macros and escaping.
+
+Twig experience is welcome.
+
+Possible mentors: [Maurício Meneghini Fauth](https://github.com/mauriciofauth/)
+
+***
 
 Your idea
 ---------
