@@ -33,7 +33,7 @@ We will show them during the program, that being part of the phpMyAdmin team wou
 Has your org been accepted as a mentoring org in Google Summer of Code before?
 ------------------------------------------------------------------------------
 
-Yes, we have participated in GSoC since 2008 (in 2008 and 2009 we participated under the MySQL project).
+Yes, except for 2016, we have participated in GSoC since 2008 (in 2008 and 2009 we participated under the MySQL project).
 
 What is your success/fail rate per year?
 ----------------------------------------
@@ -46,12 +46,11 @@ What is your success/fail rate per year?
 -   2013 6/6 100%
 -   2014 6/6 100%
 -   2015 4/4 100% \*
+-   2017 3/3 100%
 
-`* One student was hired by Google during GSoC, so we've accepted five, but ended up with four.`
+\* One student was hired by Google during GSoC, so we accepted five, but ended up with four.
 
 Note that 2008 and 2009 were both under the MySQL program as we were not directly a mentoring organization.
-
-Lifetime as a GSoC mentoring organization: 95/98. *note this doesn't seem to add up*
 
 If your org has applied for GSoC before but not been accepted, select the years:
 --------------------------------------------------------------------------------
@@ -68,6 +67,11 @@ What year was your project started?
 -----------------------------------
 
 1998
+
+Where does your source code live?
+---------------------------------
+
+https://github.com/phpmyadmin/
 
 Anything else we should know?
 -----------------------------

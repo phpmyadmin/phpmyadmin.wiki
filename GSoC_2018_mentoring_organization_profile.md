@@ -48,6 +48,11 @@ Tags
 -   web applications
 -   database
 
+Enter the URL of your Ideas List page
+--------------------------------------
+
+https://github.com/phpmyadmin/phpmyadmin/wiki/GSoC_2018_ideas_list
+
 Short description \[180 chars, markdown permitted\]
 ---------------------------------------------------
 
@@ -67,7 +72,7 @@ Students are strongly encouraged to introduce themselves on the \[developers mai
 
 Finally, submit your application through the Google site, and keep an eye out for mentor comments or questions. If the mentors have questions, concerns, or need any clarification they will ask through the GSoC site. Please use the application questions from [[GSoC_2018_student_application_template]].
 
-Full application instructions are also posted on our \[GSoC wiki page\](https://wiki.phpmyadmin.net/)
+Full application instructions are also posted on our \[GSoC wiki page\](https://github.com/phpmyadmin/phpmyadmin/wiki/GSoC_home).
 
 ### Proposal tags
 
@@ -83,15 +88,18 @@ Contact information
 Provide links to web pages describing how students can reach us through two of these three methods:
 -  Chat (IRC)
 -  Mailing list
+  - https://lists.phpmyadmin.net/mailman/listinfo/developers
 -  General email
+  - developers@phpmyadmin.net
 
 *I did not include IRC as we have not been very active their lately.*
 
 Optionally provide links for:
 -  Google+
+  -  https://plus.google.com/+phpmyadmin
 -  Twitter
+  -  https://twitter.com/phpmya
 -  Blog URL
-
-*I did not include any of these as of yet.*
+  - https://planet.phpmyadmin.net/
 
 [[Category:Google Summer of Code 2018|Category:Google_Summer_of_Code_2018]]
