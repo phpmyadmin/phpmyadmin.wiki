@@ -10,7 +10,7 @@ On this page:
 * [Error reporting server](#error-reporting-server)
 * [Theme generator](#theme-generator)
 * [Refactoring Twig templates](#refactoring-twig-templates)
-* [Introduce modern JS features and tools to phpMyAdmin codebase](#introduce-modern-JS-features-and-tools-to-phpMyAdmin-codebase)
+* [Introduce modern JS features and tools to phpMyAdmin codebase](#introduce-modern-js-features-and-tools-to-phpmyadmin-codebase)
 * [Your idea](#your-idea)
 
 ***
