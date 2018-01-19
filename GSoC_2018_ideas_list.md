@@ -9,6 +9,8 @@ For a general reference about Refactoring, see <http://en.wikipedia.org/wiki/Ref
 On this page:
 * [Error reporting server](#error-reporting-server)
 * [Theme generator](#theme-generator)
+* [Refactoring Twig templates](#refactoring-twig-templates)
+* [Introduce modern JS features and tools to phpMyAdmin codebase](#introduce-modern-JS-features-and-tools-to-phpMyAdmin-codebase)
 * [Your idea](#your-idea)
 
 ***
@@ -55,6 +57,24 @@ The idea is to refactor the Twig templates and extensions to use the Twig featur
 Twig experience is welcome.
 
 Possible mentors: [Maurício Meneghini Fauth](https://github.com/mauriciofauth/)
+
+***
+
+Introduce modern JS features and tools to phpMyAdmin codebase
+--------------------------
+
+We already use [Composer](https://getcomposer.org/) for managing PHP dependencies. We'd love to have the JavaScript dependencies tied up through a dependency manager too (like [npm](https://www.npmjs.com/), [yarn](https://yarnpkg.com) etc.). You are free to explore, reason about and come up with a choice in your proposal.
+
+For introducing ease to use and better maintainability, we would like to revamp/restructure/rewrite our JavaScript codebase to use better and flexible modular patterns; while moving away from exposing all functions, variables etc. to the global scope. By modularizing the codebase, we would want to investigate and introduce usage of a bundler like [Webpack](https://webpack.js.org/), [Browserify](http://browserify.org/) etc. 
+
+This idea might entail introducing a [Babel](https://babeljs.io/) dependency to allow use for the ES6 features without breaking phpMyAdmin's support for older browsers.
+
+Experience with the following is welcome:
+* Intermediate JavaScript,
+* A JavaScript package manager,
+* Webpack (or any other bundler)
+
+Possible mentors: [Deven Bansod](https://github.com/devenbansod/)
 
 ***
 
