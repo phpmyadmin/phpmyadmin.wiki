@@ -16,9 +16,9 @@ We accept only people who have already contributed some code to phpMyAdmin and a
 
 The preferred way to make a contribution is to fork our code on Github (see [[Git\#Forking_on_Github|Git#Forking_on_Github]]), fix some bug or implement a feature, and open a pull request. You will receive feedback on your code, most likely with suggestions for improvements and you can improve your knowledge of tools we use and our coding standards before GSoC starts.
 
-In addition to the Google deadline for the submission of your project proposal/application, the deadline for submitting your patch(es) is a week later (see [[GSoC timeline|#Be_familiar_with_the_GSoC_timeline]] below). We will evaluate student patches as part of our student ranking process.
+In addition to the Google deadline for the submission of your project proposal/application, the deadline for submitting your patch(es) is a week later (see [Be familiar with the GSoC timeline](#be-familiar-with-the-gsoc-timeline) below). We will evaluate student patches as part of our student ranking process.
 
-More details about developing phpMyAdmin are available at <https://www.phpmyadmin.net/contribute/>. See also [[Tasks for junior developers|Tasks_for_junior_developers]].
+More details about developing phpMyAdmin are available at <https://www.phpmyadmin.net/contribute/>. See also issues tagged as [Good first issue](https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) or [Help wanted](https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22).
 
 Be familiar with the GSoC timeline
 ----------------------------------
