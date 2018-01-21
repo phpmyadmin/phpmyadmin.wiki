@@ -8,7 +8,7 @@ We got great contributions through GSoC in previous years and we want to continu
 How many potential mentors have agreed to mentor this year?
 -----------------------------------------------------------
 
-3
+4
 
 How will you keep mentors engaged with their students?
 ------------------------------------------------------
