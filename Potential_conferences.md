@@ -18,4 +18,4 @@ Please mark your availability for the conference with marks: ✔ ✘
 | LinuxTag       |  | | | | | |
 | DebConf        | ✔ | | ✔ | | ✔ | ✔ |
 | Linuxdays.cz   | ✔ | ✘ | ✔ | | | ✔ |
-| MOSC.my        | ✔ | | ✔ | | ✔ | ✔ |
+| MOSC.my        | ✘ | | ✔ | | ✔ | ✔ |
