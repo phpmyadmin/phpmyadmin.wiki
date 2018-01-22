@@ -34,6 +34,18 @@ We try to meet in real life once in a year. As our team is spread around the
 world, this is meeting is usually located at some free software related
 conference.
 
+Visiting conferences
+--------------------
+
+We encourage team members to visit nearby conferences to educate themselves and
+to promote phpMyAdmin.
+
+Generally travel below 150 USD is allowed, but team member can ask for approval
+if costs won't fit into this limit. You can also spend 2-3 nights in the
+destination (again exceptions can be approved).
+
+The usual rules for [[Reimbursements]] apply otherwise.
+
 Software Freedom Conservancy
 ----------------------------
 
