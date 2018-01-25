@@ -74,7 +74,7 @@ Experience with the following is welcome:
 * A JavaScript package manager,
 * Webpack (or any other bundler)
 
-Possible mentors: [Deven Bansod](https://github.com/devenbansod/)
+Possible mentors: [Deven Bansod](https://github.com/devenbansod/), [Maurício Meneghini Fauth](https://github.com/mauriciofauth/)
 
 ***
 
