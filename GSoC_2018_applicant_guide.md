@@ -12,6 +12,8 @@ Also please check the [GSoC timeline](https://developers.google.com/open-source/
 Get involved with phpMyAdmin
 ----------------------------
 
+You can begin by introducing yourself to us, either on the [developers](https://lists.phpmyadmin.net/mailman/listinfo/developers) mailing list or our new [GSoC Gitter room](https://gitter.im/phpmyadmin/GSoC). Tell us who you are and, if you'd like, where you're from and what you hope to work on during the summer. This part is optional, but if we later see a pull request from you we can know that your intention is to participate in GSoC.
+
 We accept only people who have already contributed some code to phpMyAdmin and are active on the [developers](https://lists.phpmyadmin.net/mailman/listinfo/developers) mailing list. So you should get in touch with us as soon as possible, look at existing (unassigned) bug reports or feature requests and indicate in the corresponding issue your intention to work on one of them. Then try to fix/implement this issue. Please do not submit code containing an implementation of what you intend to work on during the summer.
 
 The preferred way to make a contribution is to fork our code on Github (see [[Git\#Forking_on_Github|Git#Forking_on_Github]]), fix some bug or implement a feature, and open a pull request. You will receive feedback on your code, most likely with suggestions for improvements and you can improve your knowledge of tools we use and our coding standards before GSoC starts.
