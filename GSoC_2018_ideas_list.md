@@ -44,7 +44,7 @@ This would be a tool that automates and/or makes easier the task of creating the
 
 Note that actually creating themes is not generally approved by Google as part of GSoC, so if you have a great idea for a standalone theme it probably will not make a good GSoC project.
 
-Possible mentors: [[User:Ibennetch|User:Ibennetch]]
+Possible mentors: [Isaac Bennetch](https://github.com/ibennetch/)
 
 ***
 
