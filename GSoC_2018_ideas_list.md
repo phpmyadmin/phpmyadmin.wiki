@@ -11,6 +11,7 @@ On this page:
 * [Theme generator](#theme-generator)
 * [Refactoring Twig templates](#refactoring-twig-templates)
 * [Introduce modern JS features and tools to phpMyAdmin codebase](#introduce-modern-js-features-and-tools-to-phpmyadmin-codebase)
+* [General improvements](#general-improvements)
 * [Your idea](#your-idea)
 
 ***
@@ -75,6 +76,15 @@ Experience with the following is welcome:
 * Webpack (or any other bundler)
 
 Possible mentors: [Deven Bansod](https://github.com/devenbansod/), [Maurício Meneghini Fauth](https://github.com/mauriciofauth/)
+
+***
+
+General improvements
+--------------------
+
+There are many small enhancements in the bug tracker which are too small to make a single project, but they can be grouped together to make a suitable GSoC project.
+
+Possible mentors: [Isaac Bennetch](https://github.com/ibennetch/)
 
 ***
 
