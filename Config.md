@@ -1,1 +1,0 @@
-![Ok](https://goo.gl/images/pHfHWT)
