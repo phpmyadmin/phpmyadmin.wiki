@@ -21,7 +21,7 @@ Error reporting server
 
 phpMyAdmin's error reporting server is a service which collects failures happening on the phpMyAdmin installations all around the world. It's implemented in CakePHP and is serving us already few years.
 
-However the server would need quite some improvements (see it's [issue tracker](https://github.com/phpmyadmin/error-reporting-server/issues)), for example:
+However the server would need quite some improvements (see the [issue tracker](https://github.com/phpmyadmin/error-reporting-server/issues)), for example:
 
 -   Improved stats page
 -   Mass operations on incidents and notifications
