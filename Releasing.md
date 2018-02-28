@@ -39,4 +39,10 @@ Once maintenance for given branch is over, it can be removed from git. For examp
 
 `git push origin :MAINT_4_5_3`
 
+Pre-release versions
+--------------------
+
+When creating a pre-release version, such as -alpha1 or -rc2, we create a Git tag but of course don't move up STABLE. Typically, we create the `QA_` branch before the release of -beta1,
+to reduce the inclusion of new, untested features.
+
 [[Category:Devel|Category:Devel]]
