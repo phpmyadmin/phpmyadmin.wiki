@@ -66,11 +66,11 @@ Introduce modern JS features and tools to phpMyAdmin codebase
 
 We already use [Composer](https://getcomposer.org/) for managing PHP dependencies. We'd love to have the JavaScript dependencies tied up through a dependency manager too (like [npm](https://www.npmjs.com/), [yarn](https://yarnpkg.com) etc.). You are free to explore, reason about and come up with a choice in your proposal.
 
-For introducing ease to use and better maintainability, we would like to revamp/restructure/rewrite our JavaScript codebase to use better and flexible modular patterns; while moving away from exposing all functions, variables etc. to the global scope. By modularizing the codebase, we would want to investigate and introduce usage of a bundler like [Webpack](https://webpack.js.org/), [Browserify](http://browserify.org/) etc. 
+For introducing ease to use and better maintainability, we would like to revamp/restructure/rewrite our JavaScript codebase to use better and flexible modular patterns; while moving away from exposing all functions, variables etc. to the global scope. While modularizing the codebase, we would want to investigate and introduce usage of a bundler like [Webpack](https://webpack.js.org/), [Browserify](http://browserify.org/) etc. 
 
-This idea might entail introducing a [Babel](https://babeljs.io/) dependency to allow use for the ES6 features without breaking phpMyAdmin's support for older browsers.
+_If you feel that your proposal timeline won't allow time for the whole codebase to be revamped, we expect you to specify handling the part-upgrades, without breaking the usability completely._
 
-Experience with the following is welcome:
+Experience with the following is welcome (but not required):
 * Intermediate JavaScript,
 * A JavaScript package manager,
 * Webpack (or any other bundler)
