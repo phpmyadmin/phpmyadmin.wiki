@@ -31,6 +31,7 @@ Proposed for use in phpMyAdmin
     -   `g` `t` `s` - Go to the table structure tab
 -   OR drop the 'g';  `d` `s` would go to the database structure tab.
 -   `t` `/` - go to the table Search tab
+-   `t` `q` for the SQL tab?
 
 Tasks that could use shortcuts
 ------------------------------
@@ -41,5 +42,3 @@ Tasks that could use shortcuts
     -   Browse
 -   Change database
 -   Change table
-
-Not saying we \*should\* do this, but we \*could\* make (Github-style) shortcut keys for each tab; `d`+`s` would load the database Structure tab, `t`+`/` would go to the table Search tab. Maybe `t`+`q` for the SQL tab.
