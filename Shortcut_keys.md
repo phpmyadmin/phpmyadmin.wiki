@@ -4,6 +4,8 @@ Shortcuts should be for common tasks, and generally for tasks that use the keybo
 
 The modifier key will vary depending on system, most commonly `CTRL` but, at least on Mac, will usually be `Command` instead.
 
+Github and Gmail both have excellent shortcut key support without being intrusive to the browser's native functionality.
+
 Reserved for use by browsers
 ----------------------------
 
@@ -24,8 +26,11 @@ Proposed for use in phpMyAdmin
 ------------------------------
 
 -   k - Open console
--   s - Go to settings page
--   h - Go to home page
+-   g + _ - Go to a page
+    -   `g` `d` `s` - Go to the database structure tab
+    -   `g` `t` `s` - Go to the table structure tab
+-   OR drop the 'g';  `d` `s` would go to the database structure tab.
+-   `t` `/` - go to the table Search tab
 
 Tasks that could use shortcuts
 ------------------------------
@@ -34,5 +39,7 @@ Tasks that could use shortcuts
     -   SQL
     -   Structure (?)
     -   Browse
+-   Change database
+-   Change table
 
 Not saying we \*should\* do this, but we \*could\* make (Github-style) shortcut keys for each tab; `d`+`s` would load the database Structure tab, `t`+`/` would go to the table Search tab. Maybe `t`+`q` for the SQL tab.
