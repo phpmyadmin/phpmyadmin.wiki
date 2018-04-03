@@ -1,0 +1,1 @@
+Page Moved to [https://docs.phpmyadmin.net/en/latest/setup.html#quick-install](https://docs.phpmyadmin.net/en/latest/setup.html#quick-install)
