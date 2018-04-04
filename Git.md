@@ -317,7 +317,7 @@ Merging remote branches
 Once there is some other Git repository which you want to review and potentially merge, you can add it to your (already checked out, to share history) repository (first parameter is your name for that repository, you're free to choose anything):
 
 ```
-`git remote add other-repo https://github.com/other-repo/phpmyadmin.git
+git remote add other-repo https://github.com/other-repo/phpmyadmin.git
 ```
 
 This just adds the reference to the repository. To see all the references you have in your repository:
