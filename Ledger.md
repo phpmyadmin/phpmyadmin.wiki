@@ -3,10 +3,10 @@
 The phpMyAdmin ledger is stored in the Software Freedom Conservancy SVN
 repository, any team member can ask for access to it.
 
-The ledger is updated when trasactions are processed at Software Freedom
+The ledger is updated when transactions are processed at Software Freedom
 Conservancy what usually takes some time:
 
-* The PayPal trasactions are typically processed once in a week.
+* The PayPal transactions are typically processed once in a week.
 * The bank account transactions tend to be delayed for several weeks or months.
 
 ## Useful scripts
