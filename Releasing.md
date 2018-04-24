@@ -1,4 +1,4 @@
-This is a short documentation on creating a release of phpMyAdmin.
+This is a short documentation on creating a release of phpMyAdmin. The file 'create_release.sh' also prints instructions.
 
 1.  Adjust ChangeLog in the target branch - at least release date has to be set, if performing a security release then make sure security issues are noted in the ChangeLog as well.
     Set the proper version in the appropriate files (noted by the script).
@@ -31,6 +31,8 @@ Then you can follow the usual release instructions:
 
 `git checkout master`
 `./scripts/create-release.sh 4.4.15.3 MAINT_4_4_15 --tag`
+
+Docker tags for security releases should follow the x.y.z-1 pattern, not x.y.z.1-1. Docker seems to not [recognize the latter format](https://github.com/phpmyadmin/docker/issues/158).
 
 Removing stale maintenance branches
 -----------------------------------
