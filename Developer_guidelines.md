@@ -49,9 +49,10 @@ If you face any trouble with git, first check our [[Git]] wiki page, which conta
 Branches in Git
 ---------------
 
--   All new features are developed in master branch.
--   There are also maintenance branches for every code stream (eg. all 4.1.x releases are made from QA_4_1 branch), these get bug fixes.
--   There are branches for every release (eg. MAINT_4_1_1 for 4.1.1 release), which are used for possible security releases.
+-   **master** — All new features are developed in the master branch.
+-   **STABLE** — This contains the current stable release; usually the most up-to-date version of phpMyAdmin that's commonly available. This is merged during the release process from the QA branch and is intended for users to automatically pull the most recent release. There is no reason to commit a fix specifically to this branch.
+-   **QA** — Bug fix releases are created from the QA branches (e.g. all 4.1.x releases are made from QA_4_1 branch). QA is regularly merged in to master.
+-   **MAINT** — Security or minor bug releases, when needed, are created in a MAINT branch, (e.g. MAINT_4_1_1 for 4.1.1 release). These are generally created only as needed from the RELEASE tags.
 -   See [[Git]] for tips for using Git
 
 Coding style
