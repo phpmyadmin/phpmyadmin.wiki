@@ -19,7 +19,7 @@ TODO: specify the levels we also use in advisories
 
 For critical issues it can be necessary to immediately make a release.
 
-These releases usually contain only security fixes and use four digit version number.
+These releases usually contain only security fixes and use four digit version number (such as 4.8.0.1).
 
 ### Minor
 
@@ -68,6 +68,8 @@ The tracker is here: <https://github.com/phpmyadmin/phpmyadmin-security/issues>
 
 Preparation takes place in the [[Git_Security|Git_Security]] repository, and is internally communicated via the security mailinglist.
 
+If a security team member wishes to submit a pull request before merging the changes, the process is to create and push a new branch to the security repository, then create the pull request inside the repository from that private branch. This way, the changes aren't revealed before the security issue is made public.
+
 - Add separate commit to every affected (and supported) branch (usually bunch of older ```MAINT_*-security``` and last ```QA_*-security```).
 - Merge the latest ```QA_*-security``` branch with fix to ```master-security``` (this is especially needed with intrusive fixes or things which have meanwhile changed in master to ensure we have master branch ready with all the fixes at time of release).
 
@@ -77,7 +79,7 @@ See the template guide in [[PMASA|PMASA]] for details. The PMASA should be draft
 
 ### Obtaining CVE ID
 
-If the issue has not yet assigned CVE ID, the security coordinator will ask for one by submitting through the CVE web form at http://iwantacve.org/
+If the issue has not yet assigned CVE ID, the security coordinator will ask for one by submitting through the MITRE CVE web form at https://cve.mitre.org/cve/request_id.html
 
 The web form has several questions that we should attempt to answer consistently.
 
