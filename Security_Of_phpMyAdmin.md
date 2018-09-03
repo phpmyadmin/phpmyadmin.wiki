@@ -93,7 +93,7 @@ The web form has several questions that we should attempt to answer consistently
 
 If the issue is not yet disclosed, the release date and possible references should be checked with reporter.
 
-Reporter might want to include his or company name together with link in PMASA, whould should be honored (so long as they responsibly disclose the vulnerability privately).
+A reporter might want to include his name or company name together with a link in PMASA, which should be honored (so long as they responsibly disclose the vulnerability privately).
 
 ### Releasing and disclosing
 
