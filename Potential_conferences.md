@@ -17,5 +17,5 @@ Please mark your availability for the conference with marks: ✔ ✘
 | FOSDEM         | ✔ | ✘ | ✔ | | ✘ | ✔ |
 | LinuxTag       |  | | | | | |
 | DebConf        | ✘ | | ✔ | | ✘ | ✔ |
-| Linuxdays.cz   | ✔ | ✘ | ✔ | | | ✔ |
+| Linuxdays.cz   | ✔ | ✘ | ✘ | | | ✔ |
 | MOSC.my        | ✘ | | ✔ | | ✘ | ✔ |
