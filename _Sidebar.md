@@ -1,11 +1,11 @@
 Popular destinations:
-* [[a2z news up|Meetings]]
-* [[GSoC home|a2z news up_home]]
+* [[Team meetings|Meetings]]
+* [[GSoC home|GSoC_home]]
 * [[Developer guidelines|Developer_guidelines]]
 
 User resources:
-* [Documentation](https://a2znewsup.com/)
-* [FAQ](https://www.a2znewsup.com/en/latest/faq.html)
-* [Support](https://www.a2znewsup.com/support/)
-* [Download](https://www.a2znewsup.com/downloads/)
+* [Documentation](https://docs.phpmyadmin.net/)
+* [FAQ](https://docs.phpmyadmin.net/en/latest/faq.html)
+* [Support](https://www.phpmyadmin.net/support/)
+* [Download](https://www.phpmyadmin.net/downloads/)
 * [Issue tracker](https://github.com/phpmyadmin/phpmyadmin/issues)
