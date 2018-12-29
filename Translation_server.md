@@ -35,4 +35,15 @@ In case po files can not be automatically merged, you need to manually fix possi
 `git commit`
 `git push`
 
+Adding a new translation
+------------------------
+
+Weblate is able to automatically add a new translation when requested by a user. However, a team member must still add the translation to the theme manager (`./libraries/classes/ThemeManager.php`). A script is included in the phpMyAdmin script directory to help verify that all translations are present.
+
+To instead manually add a file, you can edit the file manually, or use msginit:
+
+```
+msginit po/phpmyadmin.pot -l my --no-translator -o po/my.po
+```
+
 [[Category:Devel|Category:Devel]] [[Category:Translating|Category:Translating]]
