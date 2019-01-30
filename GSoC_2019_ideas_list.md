@@ -12,6 +12,7 @@ On this page:
 * [Refactoring Twig templates](#refactoring-twig-templates)
 * [Introduce modern JS features and tools to phpMyAdmin codebase](#introduce-modern-js-features-and-tools-to-phpmyadmin-codebase)
 * [General improvements](#general-improvements)
+* [Refactoring and improving Designer](#refactoring-and-improving-designer)
 * [Your idea](#your-idea)
 
 
@@ -89,7 +90,16 @@ General improvements
 
 There are many small enhancements in the bug tracker which are too small to make a single project, but they can be grouped together to make a suitable GSoC project.
 
-Possible mentors: Saksham Gupta
+Possible mentors: [Saksham Gupta](https://github.com/shucon/)
+
+***
+
+Refactoring and improving Designer
+----------------------------------
+
+The Designer was written without any library like jQuery, thus the JavaScript needs to be rewritten and some issues need to be fixed. Feel free to explore what could you do to improve Designer.
+
+Possible mentors:
 
 ***
 
