@@ -97,7 +97,9 @@ Possible mentors: [Saksham Gupta](https://github.com/shucon/)
 Refactoring and improving Designer
 ----------------------------------
 
-The Designer was written without any library like jQuery, thus the JavaScript needs to be rewritten and some issues need to be fixed. Feel free to explore what could you do to improve Designer.
+The Designer was written without any library like jQuery, thus the JavaScript needs to be rewritten and some issues need to be fixed. Feel free to explore what you can do to improve Designer.
+
+It's good to have some experience with JavaScript and jQuery.
 
 Possible mentors:
 
