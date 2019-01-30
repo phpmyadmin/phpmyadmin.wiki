@@ -9,7 +9,6 @@ For a general reference about Refactoring, see <http://en.wikipedia.org/wiki/Ref
 On this page:
 * [Convert the UI to Bootstrap](#convert-the-ui-to-boostrap)
 * [Error reporting server](#error-reporting-server)
-* [Refactoring Twig templates](#refactoring-twig-templates)
 * [Introduce modern JS features and tools to phpMyAdmin codebase](#introduce-modern-js-features-and-tools-to-phpmyadmin-codebase)
 * [General improvements](#general-improvements)
 * [Refactoring and improving Designer](#refactoring-and-improving-designer)
@@ -21,15 +20,15 @@ On this page:
 Convert the UI to Bootstrap
 ---------------------------
 
-phpMyAdmin has recently added Bootstrap 4 support. The goal of this project is to convert the existing user interface to the Bootstrap format. So the goal is not to create a theme with Bootstrap style.
+phpMyAdmin has recently added Bootstrap 4 support. The goal of this project is to convert the existing user interface to the Bootstrap format, not to create a theme with Bootstrap style.
 
 For each step of your project, it should be possible to merge it to the master branch, so take this into consideration when planning.
 
-The buttons have already been converted to Bootstrap, see #14792.
+The buttons have already been converted to Bootstrap, see [#14792](https://github.com/phpmyadmin/phpmyadmin/pull/14792).
 
-Experience with HTML and CSS is desired and experience with Bootstrap and Sass is welcome.
+Experience with HTML and CSS is desired and experience with [Bootstrap](https://getbootstrap.com/) and [Sass](https://sass-lang.com/) is welcome.
 
-Possible mentors: Maurício Meneghini Fauth
+Possible mentors: [Maurício Meneghini Fauth](https://github.com/mauriciofauth/)
 
 ***
 
@@ -51,20 +50,6 @@ Requirements: PHP and MySQL knowledge, CakePHP experience welcome.
 
 Possible mentors:
 
-
-***
-
-Refactoring Twig templates
---------------------------
-
-Since version 4.8, phpMyAdmin started using Twig as a template engine and all templates were ported to that format.
-
-The idea is to refactor the Twig templates and extensions to use the Twig features as inheritance, blocks, macros and escaping.
-
-Twig experience is welcome.
-
-Possible mentors: [Maurício Meneghini Fauth](https://github.com/mauriciofauth/)
-
 ***
 
 Introduce modern JS features and tools to phpMyAdmin codebase
@@ -81,7 +66,7 @@ Experience with the following is welcome (but not required):
 * A JavaScript package manager,
 * Webpack (or any other bundler)
 
-Possible mentors: [Deven Bansod](https://github.com/devenbansod/), [Maurício Meneghini Fauth](https://github.com/mauriciofauth/)
+Possible mentors: [Deven Bansod](https://github.com/devenbansod/)
 
 ***
 
