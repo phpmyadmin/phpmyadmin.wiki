@@ -20,7 +20,7 @@ On this page:
 Convert the UI to Bootstrap
 ---------------------------
 
-phpMyAdmin has recently added Bootstrap 4 support. The goal of this project is to convert the existing user interface to the Bootstrap format, not to create a theme with Bootstrap style.
+phpMyAdmin has recently added Bootstrap 4 support. The goal of this project is to convert the existing user interface to the Bootstrap format, not to redesign the interface neither create a theme with Bootstrap style.
 
 For each step of your project, it should be possible to merge it to the master branch, so take this into consideration when planning.
 
