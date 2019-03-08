@@ -75,6 +75,9 @@ General improvements
 
 There are many small enhancements in the bug tracker which are too small to make a single project, but they can be grouped together to make a suitable GSoC project.
 
+[Bugs](https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
+[Enhancements](https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
+
 Possible mentors: [Saksham Gupta](https://github.com/shucon/)
 
 ***
