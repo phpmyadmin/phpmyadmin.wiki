@@ -1,5 +1,5 @@
-* [Minutes]()
-* [Log]()
+* [Minutes](https://irc.phpmyadmin.net/meetbot/phpmyadmin/2019/phpmyadmin.2019-03-13-12.02.html)
+* [Log](https://irc.phpmyadmin.net/meetbot/phpmyadmin/2019/phpmyadmin.2019-03-13-12.02.log.html)
 
 ## Project admin
 
