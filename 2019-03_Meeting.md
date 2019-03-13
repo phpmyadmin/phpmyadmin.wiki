@@ -31,3 +31,5 @@ All those will be sent to Isaac.
 Isaac is wondering what everyone is thinking about preparing for version 5.0. I'm torn on whether we're ready to feature freeze and begin bugfixing, planning a release before the GSoC work picks up, or if we should wait until after the summer. We do have quite a number of new features that I'm anxious to release, but on the other hand we still have a lot of problems with this release (including possible conflicts with newer PHP and MySQL versions) that we should resolve before releasing.
 
 ### Meeting
+
+* The 5.0 should be feature frozen before GSoc.
