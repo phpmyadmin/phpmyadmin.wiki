@@ -6,6 +6,8 @@ Michal has stepped down and we need new leader. Any volunteers? :-)
 
 ### Meeting
 
+Isaac was elected.
+
 ## Project swag
 
 ### Agenda
