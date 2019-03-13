@@ -66,7 +66,7 @@ Experience with the following is welcome (but not required):
 * A JavaScript package manager,
 * Webpack (or any other bundler)
 
-Possible mentors: [Deven Bansod](https://github.com/devenbansod/)
+Possible mentors: ~~[Deven Bansod](https://github.com/devenbansod/)~~
 
 ***
 
