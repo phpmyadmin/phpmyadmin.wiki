@@ -57,4 +57,6 @@ You can see example meeting log and report at:
 * https://irc.phpmyadmin.net/meetbot/phpmyadmin/2016/phpmyadmin.2016-07-13-14.39.log.html
 
 
+## Execution
 
+The bot is running from our server in mail VM under ircbot user. It is started automatically on reboot, but needs to be restarted in some cases as it hangs.
