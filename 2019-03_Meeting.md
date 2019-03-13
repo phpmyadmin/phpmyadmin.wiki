@@ -22,6 +22,8 @@ This includes:
 
 ### Meeting
 
+All those will be sent to Isaac.
+
 ## Roadmap to 5.0
 
 ### Agenda
