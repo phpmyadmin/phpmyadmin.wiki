@@ -1,3 +1,6 @@
+* [Minutes]()
+* [Log]()
+
 ## Project admin
 
 ### Agenda
@@ -33,3 +36,4 @@ Isaac is wondering what everyone is thinking about preparing for version 5.0. I'
 ### Meeting
 
 * The 5.0 should be feature frozen before GSoc.
+* Release alpha early to get feedback, but preferably after fixing compatibility issues with recent PHP and MySQL.
