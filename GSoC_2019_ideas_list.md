@@ -1,4 +1,4 @@
-List of ideas for Google Summer of Code 2019. Our development efforts aim towards the release of phpMyAdmin 5.0.
+List of ideas for Google Summer of Code 2019. Our development efforts aim towards the release of phpMyAdmin 5.0 or 5.1.
 
 For details about participating in the Summer of Code for the phpMyAdmin project, please refer to our [GSoC 2019 applicant guide](GSoC_2019_applicant_guide).
 
