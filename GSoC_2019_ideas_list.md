@@ -32,6 +32,29 @@ Possible mentors: [Maurício Meneghini Fauth](https://github.com/mauriciofauth/)
 
 ***
 
+General improvements
+--------------------
+
+There are many small enhancements in the bug tracker which are too small to make a single project, but they can be grouped together to make a suitable GSoC project.
+
+[Bugs](https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
+[Enhancements](https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
+
+Possible mentors: [Saksham Gupta](https://github.com/shucon/)
+
+***
+
+Your idea
+---------
+
+None of above did attract you? Feel free to come up with your own idea, you can take inspiration from the enhancement requests: <https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement>
+
+Please note that the project is supposed to take the whole summer, so you will most likely have to combine several enhancement requests to get a big enough project.
+
+# Unlikely projects
+
+Due to a number of scheduling conflicts this year, we have a number of projects without available mentors. We'll likely be unable to accommodate applicants for these project. We don't make final determinations of students, mentors, or even which projects to accept until after the application period has ended, but by indicating that these projects are less likely to be accepted, we hope to give students a fair and open understanding of our plans and intentions.
+
 Error reporting server
 ----------------------
 
@@ -70,18 +93,6 @@ Possible mentors: ~~[Deven Bansod](https://github.com/devenbansod/)~~
 
 ***
 
-General improvements
---------------------
-
-There are many small enhancements in the bug tracker which are too small to make a single project, but they can be grouped together to make a suitable GSoC project.
-
-[Bugs](https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
-[Enhancements](https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
-
-Possible mentors: [Saksham Gupta](https://github.com/shucon/)
-
-***
-
 Refactoring and improving Designer
 ----------------------------------
 
@@ -91,13 +102,5 @@ It's good to have some experience with JavaScript and jQuery.
 
 Possible mentors:
 
-***
-
-Your idea
----------
-
-None of above did attract you? Feel free to come up with your own idea, you can take inspiration from the enhancement requests: <https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement>
-
-Please note that the project is supposed to take the whole summer, so you will most likely have to combine several enhancement requests to get a big enough project.
 
 [[Category:Google Summer of Code 2019|Category:Google_Summer_of_Code_2019]]
