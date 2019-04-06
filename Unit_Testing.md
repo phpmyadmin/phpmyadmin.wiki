@@ -1,9 +1,9 @@
 **This is a first draft...feel free to elaborate.**
 
-phpMyAdmin has two types of unit tests build on [PHPUnit](https://www.phpunit.de/):
+phpMyAdmin has two types of unit tests build on [PHPUnit](https://phpunit.de/):
 
 -   Classic unit tests
--   Browser scenarios (run via [Selenium RC](http://seleniumhq.org/), introduced in phpMyAdmin 3.3)
+-   Browser scenarios (run via [Selenium RC](https://www.seleniumhq.org/), introduced in phpMyAdmin 3.3)
 
 We also use [BrowserStack](https://www.browserstack.com) for additional browser tests, which can be run through
 Travis or [locally](https://www.browserstack.com/local-testing#command-line). Some additional information
