@@ -1,7 +1,7 @@
 ci.phpmyadmin
 -------------
 
-Continous integration server runs at <http://ci.phpmyadmin.net/> . It is running Jenkins as described on [[Jenkins Setup|Jenkins_Setup]] page.
+Continous integration server runs at <https://ci.phpmyadmin.net/> . It is running Jenkins as described on [[Jenkins Setup|Jenkins_Setup]] page.
 
 It does run following jobs:
 
@@ -17,10 +17,10 @@ It is configured to send mails to all people who have commited code while the te
 Travis CI
 ---------
 
-[Travis CI](http://travis-ci.org) is used with integration to GitHub to test all commits and notify about failures.
+[Travis CI](https://travis-ci.org) is used with integration to GitHub to test all commits and notify about failures.
 
 -   it tests master and maintenance branches on every commit
--   it tests all pull requests and feeds it's status into pull requests (see [their blog for examples](http://about.travis-ci.org/blog/2012-09-04-pull-requests-just-got-even-more-awesome/))
+-   it tests all pull requests and feeds it's status into pull requests (see [their blog for examples](https://blog.travis-ci.com/2012-09-04-pull-requests-just-got-even-more-awesome/))
 
 You can see current results here:
 
