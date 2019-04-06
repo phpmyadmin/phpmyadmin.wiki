@@ -1,4 +1,4 @@
-This page lists all Google Summer of Code 2015 projects at phpMyAdmin. You can follow the progress on aggregated feed at <http://planet.phpmyadmin.net/>.
+This page lists all Google Summer of Code 2015 projects at phpMyAdmin. You can follow the progress on aggregated feed at <https://planet.phpmyadmin.net/>.
 
 Error Reporting Server - Smita
 ------------------------------
@@ -9,11 +9,11 @@ Student: **Smita Kumari**
 
 Mentor: [[User:Nijel|User:Nijel]]
 
-Blog: <http://smita786.blogspot.com/>
+Blog: <https://smita786.blogspot.com/>
 
 Git: <https://github.com/smita786/phpmyadmin>
 
-Proposal: <http://www.google-melange.com/gsoc/proposal/review/org/google/gsoc2015/smita786/5653164804014080>
+Proposal: ~~google-melange.com/archive/gsoc/2015/orgs/phpmyadmin/projects/smita786.html~~
 
 Parser and Analyzer Rewrite - Dan
 ---------------------------------
@@ -24,11 +24,11 @@ Student: **Dan Ungureanu**
 
 Mentor: [[User:Lem9|User:Lem9]]
 
-Blog: <http://dan.ungureanu.me/gsoc-2015/>
+Blog: <https://dan.ungureanu.me/gsoc-2015/>
 
 Git: <https://github.com/udan11/phpmyadmin>
 
-Proposal: <http://www.google-melange.com/gsoc/proposal/review/org/google/gsoc2015/udan11/5629499534213120>
+Proposal: <https://www.google-melange.com/archive/gsoc/2015/orgs/phpmyadmin/projects/udan11.html>
 
 Page-related settings and other UI improvements - Nisarg
 --------------------------------------------------------
@@ -39,11 +39,14 @@ Student: **Nisarg Jhaveri**
 
 Mentor: [[User:Lem9|User:Lem9]]
 
-Blog: <http://nisargjhaveri.com/blog/>
+Blog: <https://nisargjhaveri.com/blog/>
 
 Git: <https://github.com/nisargjhaveri/phpmyadmin>
 
-Proposal: <http://nisargjhaveri.com/gsoc15/proposal.html>
+Proposal: <https://www.google-melange.com/archive/gsoc/2015/orgs/phpmyadmin/projects/nisargjhaveri.html>
+
+Alternate link to proposal: <https://nisargjhaveri.com/gsoc15/proposal.html>
+
 
 Codebase Improvements: OOP and refactoring - Zhang
 --------------------------------------------------
@@ -54,11 +57,11 @@ Student: **Zhang Hao**
 
 Mentor: [[User:zixtor|User:zixtor]]
 
-Blog: <http://jasondaurus.wordpress.com/>
+Blog: <https://jasondaurus.wordpress.com/>
 
 Git: <https://github.com/gzzhanghao/phpmyadmin/>
 
-Proposal: <http://www.google-melange.com/gsoc/proposal/review/org/google/gsoc2015/gzzhanghao/5629499534213120>
+Proposal: <https://www.google-melange.com/archive/gsoc/2015/orgs/phpmyadmin/projects/gzzhanghao.html>
 
 Alternate link to proposal: <https://jasondaurus.wordpress.com/2015/05/03/details-on-the-oop-and-refactoring-project/>
 
@@ -75,7 +78,7 @@ Blog: <http://devenbansod.wordpress.com/>
 
 Git: <https://github.com/devenbansod/phpmyadmin>
 
-Proposal: <http://www.google-melange.com/gsoc/proposal/review/org/google/gsoc2015/bansod_deven/5766466041282560>
+Proposal: <https://www.google-melange.com/archive/gsoc/2015/orgs/phpmyadmin/projects/bansod_deven.html>
 
 Alternate link to proposal: <https://devenbansod.wordpress.com/2015/04/28/project-details-feature-request-enhancements/>
 
