@@ -16,11 +16,11 @@ They asked about testing - i think they mean testing of queries/commands - i tol
 
 They know and they work on the **slow information_schema retrieval**, and they told falling back to SHOW will not always help, cause earlier or later all SHOW commands will be mapped to IS.
 
-I also mentioned the problem with the **order of VIEWs and TABLEs when importing data**, they are looking for a solution - possible they will add information to the IS (what VIEW relies an what TABLE or VIEW) or they will do something like suggested in bug report <http://bugs.mysql.com/30995>.
+I also mentioned the problem with the **order of VIEWs and TABLEs when importing data**, they are looking for a solution - possible they will add information to the IS (what VIEW relies an what TABLE or VIEW) or they will do something like suggested in bug report <https://bugs.mysql.com/30995>.
 
 Paul McCullagh has presented a blob streaming engine, blobstreaming.org, which allows sending of blob data through HTTP.
 
--   <http://blobstreaming.org/>
+-   ~~blobstreaming.org~~
 
 So we should have a look at mysqlnd and blobstreaming.
 
