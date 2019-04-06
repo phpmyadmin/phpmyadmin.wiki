@@ -83,7 +83,7 @@ phpMyAdmin was born on 1998-09-09, so let's plan something for 2013-09-09 ...
 There will be no special meeting for the anniversary. Two suggestions:
 
 -   On the website, some kind of announcement; Isaac proposed to write a draft.
--   We could update the Codeswarm video showing the history of the codebase (http://vimeo.com/1407859) and Marc will have a
+-   We could update the Codeswarm video showing the history of the codebase (https://vimeo.com/1407859) and Marc will have a
 
 look.
 

@@ -1,4 +1,4 @@
-`ruleant: meeting in 1 minute, see preparation : `[`http://wiki.phpmyadmin.net/pma/2013-12_Meeting`](http://wiki.phpmyadmin.net/pma/2013-12_Meeting)
+`ruleant: meeting in 1 minute, see preparation : `[`https://wiki.phpmyadmin.net/pma/2013-12_Meeting`](https://wiki.phpmyadmin.net/pma/2013-12_Meeting)
 `nijel: hi all, everybody ready? :-)`
 `Marc9: I am`
 `ruleant: hi all, I'm ready`

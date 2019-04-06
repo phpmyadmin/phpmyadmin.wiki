@@ -1,7 +1,7 @@
 About l10n.cihar.com
 --------------------
 
-The translation server at <http://l10n.cihar.com/> runs [Weblate](http://weblate.org/) and allows people to contribute to translations using easy to use web based interface. All changes are automatically done in all branches and commited to Git repository with correct authorship.
+The translation server at <https://l10n.cihar.com/> runs [Weblate](https://weblate.org/) and allows people to contribute to translations using easy to use web based interface. All changes are automatically done in all branches and commited to Git repository with correct authorship.
 
 Merging changes
 ---------------

@@ -18,11 +18,11 @@ for PHPUnit installation instructions.
 Installing Selenium
 -------------------
 
--   Download a distribution archive of [Selenium Server](http://seleniumhq.org/download/)
+-   Download a distribution archive of [Selenium Server](https://www.seleniumhq.org/download/)
 -   Unzip the distribution archive and copy selenium-server-standalone-2.9.0.jar (check the version suffix) to /usr/local/bin, for instance
 -   Start the Selenium Server server by running java -jar /usr/local/bin/selenium-server-standalone-2.9.0.jar
     -   This can be on a totally different computer, e.g. a machine that has a specific browser available.
-- All needed PHP libraries are already installed using [[Composer]]
+- All needed PHP libraries are already installed using [[Composer](https://getcomposer.org)]
 
 ### Configuring Selenium
 

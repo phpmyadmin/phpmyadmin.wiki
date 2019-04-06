@@ -1,4 +1,4 @@
-We decided that it is the right time to change the default theme for phpMyAdmin. There are already [various themes](http://www.phpmyadmin.net/home_page/themes.php), but none of them currently work with phpMyAdmin 3.4 and we would like to give the opportunity to new contributors as well.
+We decided that it is the right time to change the default theme for phpMyAdmin. There are already [various themes](https://www.phpmyadmin.net/themes/), but none of them currently work with phpMyAdmin 3.4 and we would like to give the opportunity to new contributors as well.
 
 Therefore we announce a contest for a new default theme for phpMyAdmin 3.4.
 
@@ -7,7 +7,7 @@ Contest rules
 
 The rules for the contest are simple:
 
-1.  The theme needs to be submitted to our [themes tracker](http://sourceforge.net/tracker/?atid=689412&group_id=23067&func=browse) before midnight 13th February 2011 (GMT).
+1.  The theme needs to be submitted to our [themes tracker](https://sourceforge.net/tracker/?atid=689412&group_id=23067&func=browse) before midnight 13th February 2011 (GMT).
 2.  The theme needs to have a license compatible with GNU GPL version 2 so that it can be included in our download kit.
 3.  The theme needs to be compatible with phpMyAdmin 3.4.
 
@@ -26,4 +26,4 @@ The winner will be officially credited in phpMyAdmin's news page and documentati
 Results
 -------
 
-You can find complete results here: <http://survey.phpmyadmin.net/statistics_user.php?sid=72977>
+You can find complete results here: ~~survey.phpmyadmin.net/statistics_user.php?sid=72977~~

@@ -4,7 +4,7 @@
     (11:01:59) zixtor [~zixtor@14.142.34.139] a rejoint le salon.
     (11:02:06) Marc9: but with github, pull requests are easy to do and to deal with.
     (11:02:21) madhuracj: I am also in favor of Michal's proposal
-    (11:02:40) Marc9: See http://wiki.phpmyadmin.net/pma/2014-01_Meeting
+    (11:02:40) Marc9: See https://wiki.phpmyadmin.net/pma/2014-01_Meeting
     (11:02:40) chanaka777 [cb3eaf04@gateway/web/freenode/ip.203.62.175.4] a rejoint le salon.
     (11:02:40) nijel: The main motivation for me was simplicity - we're small team, so bringing in more levels is IMHO not
 

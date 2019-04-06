@@ -38,7 +38,7 @@
     07:16 < DevenB> Hi Marc
     07:16 < DevenB> Sorry for delay
     07:16 < Marc9> ibennetch but this will need to be tested on new MySQL versions
-    07:17 < Marc9> Deven we are here http://wiki.phpmyadmin.net/pma/2016-01_Meeting#Old_bugs_-.3E_Known_limitations_.3F
+    07:17 < Marc9> Deven we are here https://wiki.phpmyadmin.net/pma/2016-01_Meeting#Old_bugs_-.3E_Known_limitations_.3F
     07:17 < nijel> I'm not really sure here it's still causes problems with current MySQL servers...but as there was no activity since 2011 there, I think it's not really an issue these days
     07:18 < Marc9> nijel so we better close it for now, it will resurface if needed
     07:18 < ibennetch> Is there anything to document or is it no longer an issue at all?

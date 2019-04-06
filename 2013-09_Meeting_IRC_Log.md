@@ -16,7 +16,7 @@
 `madhuracj: Sorry I didn't see him on the list at first`
 `madhuracj: Yes`
 `zixtor_: we should go ahead`
-`ruleant: todays agenda is on the wiki : `[`http://wiki.phpmyadmin.net/pma/2013-09_Meeting`](http://wiki.phpmyadmin.net/pma/2013-09_Meeting)
+`ruleant: todays agenda is on the wiki : `[`https://wiki.phpmyadmin.net/pma/2013-09_Meeting`](https://wiki.phpmyadmin.net/pma/2013-09_Meeting)
 `Marc9: A volunteer to update the wiki team page after the meeting?`
 `nijel: I can do that`
 `Marc9: Ok.`
@@ -26,7 +26,7 @@
 `nijel: We will then shutdown our PayPal account and migrate all pointers to it to conservancy one.`
 `nijel: Marc9: Yes, Bradley will write this to team list soon.`
 `nijel: Any other questions to this?`
-`Marc9: Look at the botttom of `[`http://git-scm.com`](http://git-scm.com)
+`Marc9: Look at the botttom of `[`https://git-scm.com`](https://git-scm.com)
 `Marc9: We could use a similar mention`
 `ruleant: @Marc9 : I agree`
 `nijel: It will be pretty much on us what we will use (if you look at other member projects, many of them don't mention conservancy on main page).`
@@ -179,7 +179,7 @@
 `ruleant: I sometimes see general SQL or MySQL questions being tagged with #phpmyadmin`
 `nijel: I'm also sometimes removing the tag :-)`
 `ruleant: bye marc`
-`Marc9: Emn1ty, see `[`http://www.phpmyadmin.net/home_page/support.php`](http://www.phpmyadmin.net/home_page/support.php)` to get support`
+`Marc9: Emn1ty, see `[`https://www.phpmyadmin.net/home_page/support.php`](https://www.phpmyadmin.net/support/)` to get support`
 `Marc9: nijel, can we remove the tag ourselves?`
 `ruleant: so to conclude : moving to Stackoverflow for support was a good idea...`
 `nijel: Marc9: you can do that after having enough experience`

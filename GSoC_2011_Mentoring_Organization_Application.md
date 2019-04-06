@@ -47,7 +47,7 @@ If your organization participated in past GSoCs, please let us know the ratio of
 What is the URL for your ideas page?
 ------------------------------------
 
-<http://wiki.phpmyadmin.net/pma/GSoC_2011_Ideas_List>
+<https://wiki.phpmyadmin.net/pma/GSoC_2011_Ideas_List>
 
 What is the main development mailing list for your organization? This question will be shown to students who would like to get more information about applying to your organization for GSoC 2011. If your organization uses more than one list, please make sure to include a description of the list so students know which to use.
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------

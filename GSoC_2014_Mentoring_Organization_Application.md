@@ -53,7 +53,7 @@ We got great contributions through GSoC in previous years and we want to continu
 What is the URL for your Ideas list?
 ------------------------------------
 
-<http://wiki.phpmyadmin.net/pma/GSoC_2014_Ideas_List>
+<https://wiki.phpmyadmin.net/pma/GSoC_2014_Ideas_List>
 
 What is the main development mailing list for your organization?
 ----------------------------------------------------------------
@@ -96,7 +96,7 @@ During the program we require public weekly reports, so that everybody can follo
 What will you do to encourage that your accepted students stick with the project after Google Summer of Code concludes?
 -----------------------------------------------------------------------------------------------------------------------
 
-We will show them during the program, that being part of the phpMyAdmin team would be a great experience for them. We also have prepared a specific page about this (http://wiki.phpmyadmin.net/pma/GSoC_2014_After_the_Summer).
+We will show them during the program, that being part of the phpMyAdmin team would be a great experience for them. We also have prepared a specific page about this (https://wiki.phpmyadmin.net/pma/GSoC_2014_After_the_Summer).
 
 Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
 ---------------------------------------------------------------------------------------------------------------------------

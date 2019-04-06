@@ -35,7 +35,7 @@ GNU GPL version 2.
 
 ### What is the URL to the ideas list of your organization?
 
-<http://wiki.phpmyadmin.net/pma/SummerOfCode2009IdeasList>
+<https://wiki.phpmyadmin.net/pma/SummerOfCode2009IdeasList>
 
 ### What is the main development mailing list for your group?
 

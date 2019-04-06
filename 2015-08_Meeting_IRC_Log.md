@@ -271,7 +271,7 @@
     <nijel> great, now we just need to find issues ;-)
     <nijel> we can basically tag anything what we think does not need deep knowledge of our codebase
     <Marc99> there is also the urgency matter
-    <Hugues_> And so add link to http://wiki.phpmyadmin.net/pma/Junior
+    <Hugues_> And so add link to https://wiki.phpmyadmin.net/pma/Junior
     <nijel> it can still be fixed by us, but it's just that new people have some things to look on without going through all the bugs...
     <Marc99> nijel we should not fix an issue tagged "newbie"
     <Hugues_> Agree with new tag.

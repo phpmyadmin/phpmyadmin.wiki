@@ -83,7 +83,7 @@
     <ibennetch> Congratulations udan11
     <Marc9> in collection A I added a big point and smaller points for GSoC
     <nijel> I think it can be big enough (it needs to implement way to customize themes, possibly also add more strip down options)
-    <Marc9> http://wiki.phpmyadmin.net/pma/GSoC_2016_Ideas_List
+    <Marc9> https://wiki.phpmyadmin.net/pma/GSoC_2016_Ideas_List
     <ibennetch> Yes, I like what you've done there Marc.
     <Marc9> nijel, a way to customize themes?
     <Marc9> ibennetch thanks

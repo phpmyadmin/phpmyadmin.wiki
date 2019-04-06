@@ -5,7 +5,7 @@ Conservancy
 
 ### Agenda
 
-Do we want to use some extra services Conservancy provides? See <http://sfconservancy.org/members/services/>
+Do we want to use some extra services Conservancy provides? See <https://sfconservancy.org/members/services/>
 
 Do we want to have separate bank account?
 
@@ -110,7 +110,7 @@ We could give an example of a question that should be asked on stackoverflow.com
 
 Look at Burhan Khalid's comment here:
 
-<http://stackoverflow.com/questions/18943802/how-to-setup-a-phpmyadmin-apache-virtualhost-configuration-in-a-apache-with-ngin>
+<https://stackoverflow.com/questions/18943802/how-to-setup-a-phpmyadmin-apache-virtualhost-configuration-in-a-apache-with-ngin>
 
 --[Lem9](https://github.com/Lem9) 18:52, 25 September 2013 (CEST)
 
@@ -142,7 +142,7 @@ Assuming no big surprises come out of 4.1.0-alpha2, I suggest -beta1 next week.
 
 ### Meeting
 
--   issues with error reporting server : [issue \#4418](http://sourceforge.net/p/phpmyadmin/bugs/4118/) and [issue \#4413](http://sourceforge.net/p/phpmyadmin/bugs/4113/), no show stoppers for beta.
+-   issues with error reporting server : [issue \#4418](https://sourceforge.net/p/phpmyadmin/bugs/4118/) and [issue \#4413](https://sourceforge.net/p/phpmyadmin/bugs/4113/), no show stoppers for beta.
 -   First beta planned for October 16th.
 -   After series of beta releases with no more apparent bugs : time for release candidates
 -   Git :

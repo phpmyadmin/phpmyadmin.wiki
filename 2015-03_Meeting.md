@@ -5,7 +5,7 @@ Supporting Conservancy defend the GPL
 
 ### Agenda
 
-Conservancy is supporting and funding Linux kernel developer Christoph Hellwig's lawsuit against VMware, see <http://sfconservancy.org/news/2015/mar/05/vmware-lawsuit/>
+Conservancy is supporting and funding Linux kernel developer Christoph Hellwig's lawsuit against VMware, see <https://sfconservancy.org/news/2015/mar/05/vmware-lawsuit/>
 
 Do we want to donate to the campaign?
 
@@ -20,7 +20,7 @@ Supporting Conservancy in general
 
 ### Agenda
 
-We already support Conservancy with a percentage of our revenues but should we do more? See <http://sfconservancy.org/supporter/>.
+We already support Conservancy with a percentage of our revenues but should we do more? See <https://sfconservancy.org/supporter/>.
 
 --[Lem9](https://github.com/Lem9) 12:52, 10 March 2015 (CET)
 

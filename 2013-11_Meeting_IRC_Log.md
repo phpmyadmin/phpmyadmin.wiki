@@ -3,7 +3,7 @@
 `nijel:  Hi everybody`
 `ruleant:  hi rouslan`
 `Marc9:  Hi`
-`ruleant:  today's agenda : `[`http://wiki.phpmyadmin.net/pma/2013-11_Meeting`](http://wiki.phpmyadmin.net/pma/2013-11_Meeting)
+`ruleant:  today's agenda : `[`https://wiki.phpmyadmin.net/pma/2013-11_Meeting`](https://wiki.phpmyadmin.net/pma/2013-11_Meeting)
 `Marc9:  I can facilitate the meeting, ok?`
 `ibennetch-mobile:  Sounds great`
 `ruleant:  JM can't make it, did anyone hear from Chanaka or Atul?`

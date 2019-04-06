@@ -138,7 +138,7 @@
     08:41 < dstorm> Hi smita786
     08:41 < smita786> sorry for coming in late
     08:42 -!- gigo1980 [~gigo1980@pD954D118.dip0.t-ipconnect.de] has quit [Ping timeout: 246 seconds]
-    08:42 < Marc9> Smita we are discussing http://wiki.phpmyadmin.net/pma/2015-09_Meeting#Long_time_support
+    08:42 < Marc9> Smita we are discussing https://wiki.phpmyadmin.net/pma/2015-09_Meeting#Long_time_support
     08:42 < ibennetch> nijel: I think we both hit enter at the same time, since I didn't see your response until just after I sent mine :) My point though is that with a release that old, I don't feel a responsibility to maintain it; at some point security support has to end.
     08:42 < zixtor> Marc9: So does proposed April '17 fit with Debian?
     08:43 < ibennetch> I think moving the date back to April 2017 is a good idea. It's only a few months and it helps the community.

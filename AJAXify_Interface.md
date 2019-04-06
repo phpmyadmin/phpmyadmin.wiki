@@ -72,7 +72,7 @@ Table Browse
     -   Change - done
     -   Export - In export we have to save the results for a file. We can do that by setting the header parameter "Content-Disposition: attachment; filename="<filename>.<filetype>" in non ajax response and browser will save the data to the file. But in ajax, even though we set the parameter correctly the browser does not save the content for a file.
 
-`    Refer : `[`http://stackoverflow.com/questions/2186562/post-to-server-receive-pdf-deliver-to-user-w-jquery`](http://stackoverflow.com/questions/2186562/post-to-server-receive-pdf-deliver-to-user-w-jquery)
+`    Refer : `[`https://stackoverflow.com/questions/2186562/post-to-server-receive-pdf-deliver-to-user-w-jquery`](https://stackoverflow.com/questions/2186562/post-to-server-receive-pdf-deliver-to-user-w-jquery)
 
 We can use this Jquery plugin as a solution for this issue.
 

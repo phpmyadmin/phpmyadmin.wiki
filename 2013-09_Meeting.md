@@ -12,7 +12,7 @@ I will report current status of our membership in Conservancy. [Nijel](https://g
 -   We've solved all obstacles which blocked joining Conservancy.
 -   The official announcement should come in next days.
 -   We will close our PayPal account and use Conservancy one.
--   We will add some mentions to our website, something like on <http://git-scm.com>
+-   We will add some mentions to our website, something like on <https://git-scm.com>
 
 Server
 ------

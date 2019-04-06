@@ -7,18 +7,18 @@ Many users, particularly those on the Windows platform, find using one of these 
 
 ### XAMPP
 
-One package to install Apache, PHP, MySQL, phpMyAdmin, and many others. Available for Windows, Linux, Mac OS X, and Solaris. <http://www.apachefriends.org/en/xampp.html>
+One package to install Apache, PHP, MySQL, phpMyAdmin, and many others. Available for Windows, Linux, Mac OS X, and Solaris. <https://www.apachefriends.org/index.html>
 
 ### WAMP
 
-One package to install Apache, PHP, MySQL, and phpMyAdmin. Windows-only. [Wamp5](http://www.wampserver.com/en/) and a nice [WAMP5 Setup and Usage Guide](http://www.wampserver.com/phorum/read.php?f=2&i=12300&t=12300)
+One package to install Apache, PHP, MySQL, and phpMyAdmin. Windows-only. [Wamp5](https://www.wampserver.com/en/) and a nice [WAMP5 Setup and Usage Guide](https://www.wampserver.com/phorum/read.php?f=2&i=12300&t=12300)
 
 Importing/Exporting
 -------------------
 
 ### BigDump
 
-Import large [[SQL|SQL]] files, work around the PHP size limit (though phpMyAdmin also tries to do so). BigDump can handle only complete inserts. <http://www.ozerov.de/bigdump.php>
+Import large [[SQL|SQL]] files, work around the PHP size limit (though phpMyAdmin also tries to do so). BigDump can handle only complete inserts. <https://www.ozerov.de/bigdump/>
 
 ### db_backup
 

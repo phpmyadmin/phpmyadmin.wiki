@@ -1,4 +1,4 @@
-List of ideas for Google Summer of Code 2010. This list is not definite, generally any big enough thing from [feature tracker](http://sourceforge.net/tracker/?group_id=23067&atid=377411) can be accepted. Our development efforts aim towards the release of phpMyAdmin 3.5.
+List of ideas for Google Summer of Code 2010. This list is not definite, generally any big enough thing from [feature tracker](https://sourceforge.net/tracker/?group_id=23067&atid=377411) can be accepted. Our development efforts aim towards the release of phpMyAdmin 3.5.
 
 For details about participating to Summer of Code for the phpMyAdmin project, please refer to our [[GSoC 2010 Student Checklist|GSoC_2010_Student_Checklist]].
 
@@ -80,7 +80,7 @@ AJAX
 
 [[AJAXify Interface|AJAXify_Interface]]
 
-Some parts of the interface would benefit from AJAX. Discussion has started in the features tracker, for example at <http://sourceforge.net/tracker/index.php?func=detail&aid=2131880&group_id=23067&atid=377411>.
+Some parts of the interface would benefit from AJAX. Discussion has started in the features tracker, for example at <https://sourceforge.net/tracker/index.php?func=detail&aid=2131880&group_id=23067&atid=377411>.
 
 Mentor: [[User:Lem9|User:Lem9]]
 

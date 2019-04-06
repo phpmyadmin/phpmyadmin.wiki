@@ -5,7 +5,7 @@ Umbrella organization
 
 phpMyAdmin could benefit from using some umbrella organization for financial and possible legal things.
 
-I've found two organizations which should be acceptable for us: <http://sfconservancy.org/> and <http://spi-inc.org/> (Apache foundation is out of scope due to licensing restrictions).
+I've found two organizations which should be acceptable for us: <https://sfconservancy.org/> and <https://spi-inc.org/> (Apache foundation is out of scope due to licensing restrictions).
 
 What are benefits:
 
@@ -57,7 +57,7 @@ Keysigning
 
 We should be able to send encrypted information to each other. To ensure this we will do small keysigning party. Everybody should come with printed out fingerprint of his PGP key and ID, or put your fingerprint here : [[PGPDevelopers|PGPDevelopers]]
 
-People with new (or not much signed) keys can also attend <http://fosdem.org/2012/keysigning>
+People with new (or not much signed) keys can also attend <https://archive.fosdem.org/2012/keysigning.html>
 
 --[Nijel](https://github.com/Nijel) 15:39, 17 January 2012 (CET)
 

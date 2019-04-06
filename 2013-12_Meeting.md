@@ -36,7 +36,7 @@ Ideas for GSoC 2014
 
 ### Agenda
 
--   Can we discuss this idea: <http://wiki.phpmyadmin.net/pma/GSoC_2014_Ideas_List#Structure_tools> ?
+-   Can we discuss this idea: <https://wiki.phpmyadmin.net/pma/GSoC_2014_Ideas_List#Structure_tools> ?
 -   Also, what about an input validation module (for Insert/Edit, probably based on jQuery validate or something like that)
 
 --[Lem9](https://github.com/Lem9) 18:32, 28 November 2013 (CET)

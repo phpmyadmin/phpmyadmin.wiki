@@ -7,7 +7,7 @@
     08:03 < ibennetch> Of course Deven said he can't make it, but I don't recall the others replying.
     08:04 < ibennetch> Would you prefer to wait a few minutes or begin?
     08:04 < nijel> We can wait, AFAIR Madhura is usually slightly late...
-    08:12 < ibennetch> nijel: have you seen this StackOverflow question about the Ubuntu package? http://stackoverflow.com/questions/37089568/phpmyadmin-error-during-installation-empty-value-for-port-specified
+    08:12 < ibennetch> nijel: have you seen this StackOverflow question about the Ubuntu package? https://stackoverflow.com/questions/37089568/phpmyadmin-error-during-installation-empty-value-for-port-specified
     08:13 < ibennetch> Since it's only one user I wonder if he has some odd case causing the continuous loop
     08:13 < nijel> no, but that explains https://github.com/phpmyadmin/phpmyadmin/issues/12246
     08:14 < ibennetch> Indeed

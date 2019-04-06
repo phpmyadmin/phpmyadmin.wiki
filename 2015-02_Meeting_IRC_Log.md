@@ -1,4 +1,4 @@
-    11:00 < Marc9> http://wiki.phpmyadmin.net/pma/2015-02_Meeting
+    11:00 < Marc9> https://wiki.phpmyadmin.net/pma/2015-02_Meeting
     11:00 < smita786> yea ..
     11:01 < Marc9> Start of team meeting
     11:01 < Marc9> welcome to everyone

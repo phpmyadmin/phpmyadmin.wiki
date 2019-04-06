@@ -34,7 +34,7 @@ GNU GPL 2
 What is the URL for your Ideas page?
 ------------------------------------
 
-<http://wiki.phpmyadmin.net/pma/GSoC_2012_Ideas_List>
+<https://wiki.phpmyadmin.net/pma/GSoC_2012_Ideas_List>
 
 What is the main development mailing list for your organization?
 ----------------------------------------------------------------

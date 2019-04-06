@@ -28,7 +28,7 @@ Students are asked to introduce themselves on the mailing list as part of the ap
 How will you keep students involved with your community after GSoC?
 -------------------------------------------------------------------
 
-We will show them during the program, that being part of the phpMyAdmin team would be a great experience for them. We also have prepared a specific page about this (<http://wiki.phpmyadmin.net/pma/GSoC_after_the_summer>).
+We will show them during the program, that being part of the phpMyAdmin team would be a great experience for them. We also have prepared a specific page about this (<https://wiki.phpmyadmin.net/pma/GSoC_after_the_summer>).
 
 Has your org been accepted as a mentoring org in Google Summer of Code before?
 ------------------------------------------------------------------------------

@@ -1,4 +1,4 @@
-`ruleant:  phpMyAdmin meeting in 5 minutes, agenda can be found here : `[`http://wiki.phpmyadmin.net/pma/2013-10_Meeting`](http://wiki.phpmyadmin.net/pma/2013-10_Meeting)
+`ruleant:  phpMyAdmin meeting in 5 minutes, agenda can be found here : `[`https://wiki.phpmyadmin.net/pma/2013-10_Meeting`](https://wiki.phpmyadmin.net/pma/2013-10_Meeting)
 `ruleant:  one minute, is everyone here?`
 `mynetx:  Hello there`
 `nijel:  hi everybody`
@@ -75,7 +75,7 @@
 `Marc9:  Almost 1/3 of the hour spent on one topic`
 `mynetx:  Yes. Hence my suggestion.`
 `ibennetch:  But as a team we're all certain that we desire a mobile-ready version at some point? I think that's a good place to start, we can work through implementation details later`
-`ibennetch:  `[`http://wiki.phpmyadmin.net/pma/Mobile_version`](http://wiki.phpmyadmin.net/pma/Mobile_version)` for instance`
+`ibennetch:  `[`https://wiki.phpmyadmin.net/pma/Mobile_version`](https://wiki.phpmyadmin.net/pma/Mobile_version)` for instance`
 `zixtor:  should we pass this topic to devel list?`
 `ibennetch:  Yes, I agree we should move on`
 `nijel:  yes, move on`
@@ -230,8 +230,8 @@
 `mynetx:  Let's set up -beta1 to next weekend, so there is 10 days to get that sorted?`
 `Marc9:  Also, do you see (like I do sometimes) messages from this module at screen bottom?`
 `ruleant:  what is the ID of the issue?`
-`nijel:  `[`http://sourceforge.net/p/phpmyadmin/bugs/4118/`](http://sourceforge.net/p/phpmyadmin/bugs/4118/)
-`nijel:  but some others are imo also imporant: `[`http://sourceforge.net/p/phpmyadmin/bugs/4113/`](http://sourceforge.net/p/phpmyadmin/bugs/4113/)
+`nijel:  `[`https://sourceforge.net/p/phpmyadmin/bugs/4118/`](https://sourceforge.net/p/phpmyadmin/bugs/4118/)
+`nijel:  but some others are imo also imporant: `[`https://sourceforge.net/p/phpmyadmin/bugs/4113/`](https://sourceforge.net/p/phpmyadmin/bugs/4113/)
 `Marc9:  mynetx, you forget GSoC summit `
 `nijel:  Marc9: so let's leave it to week(end) after summit`
 `Marc9:  so I would prefer in 7 days (but IMO this problem is not a blocker)`

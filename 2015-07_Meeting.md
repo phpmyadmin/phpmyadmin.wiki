@@ -49,7 +49,7 @@ RFE Auto-updater (re-discuss)
 
 ### Agenda
 
--   Was discussed here: <http://wiki.phpmyadmin.net/pma/2013-10_Meeting#Auto-updater>
+-   Was discussed here: <https://wiki.phpmyadmin.net/pma/2013-10_Meeting#Auto-updater>
 -   We got a request to reconsider the decision (in the RFE)
 
 --[Lem9](https://github.com/Lem9) 13:05, 24 June 2015 (CEST)

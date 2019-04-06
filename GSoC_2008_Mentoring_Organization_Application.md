@@ -7,7 +7,7 @@ phpMyAdmin
 
 ### What is your Organization's Homepage?
 
-<http://www.phpmyadmin.net/>
+<https://www.phpmyadmin.net/>
 
 ### Describe your organization.
 
@@ -31,7 +31,7 @@ GNU GPL version 2.
 
 ### URL for your ideas page
 
-<http://wiki.cihar.com/pma/SummerOfCode2008IdeasList>
+<https://wiki.cihar.com/pma/SummerOfCode2008IdeasList>
 
 ### What is the main development mailing list for your organization?
 

@@ -19,11 +19,11 @@ Facebook
 
 **Admin**: nijel, ibennetch
 
-<https://www.facebook.com/pages/PhpMyAdmin/157021164334486>
+<https://www.facebook.com/pmyadmin/>
 
 Twitter
 -------
 
 **Admin**: nijel
 
-<http://twitter.com/phpmya>
+<https://twitter.com/phpmya>

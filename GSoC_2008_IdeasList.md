@@ -1,4 +1,4 @@
-List of ideas for Google Summer of Code 2008. This list is not definite, generally any big enough thing from [feature tracker](http://sourceforge.net/tracker/?group_id=23067&atid=377411) can be accepted. Our development efforts aim towards the release of phpMyAdmin 3.0.
+List of ideas for Google Summer of Code 2008. This list is not definite, generally any big enough thing from [feature tracker](https://sourceforge.net/tracker/?group_id=23067&atid=377411) can be accepted. Our development efforts aim towards the release of phpMyAdmin 3.0.
 
 Clever spreadsheet import
 -------------------------

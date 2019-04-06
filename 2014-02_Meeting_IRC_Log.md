@@ -181,7 +181,7 @@
     11:58 < Marc9> About the contest, we already have four winners; is everybody ok with my "hat" principle for the special prize?
     11:59 < ibennetch> Yes
     11:59 < nijel> okay for hat
-    12:00 < ibennetch> If there's nothing else, I invite you to review the minutes at http://wiki.phpmyadmin.net/pma/2014-02_Meeting and let me know if there are any problems.
+    12:00 < ibennetch> If there's nothing else, I invite you to review the minutes at https://wiki.phpmyadmin.net/pma/2014-02_Meeting and let me know if there are any problems.
     12:00 < Marc9> Thanks ibennetch for conducting the meeting and for the minutes
     12:00 < nijel> thanks and good bye
     12:00 < Marc9> what about the log?
