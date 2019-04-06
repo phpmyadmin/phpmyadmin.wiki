@@ -1,4 +1,4 @@
-This page lists all Google Summer of Code 2012 projects at phpMyAdmin. You can follow the progress on aggregated feed at <http://planet.phpmyadmin.net/>.
+This page lists all Google Summer of Code 2012 projects at phpMyAdmin. You can follow the progress on aggregated feed at <https://planet.phpmyadmin.net/>.
 
 Removal of frames and integration of a new navigation system into phpMyAdmin
 ----------------------------------------------------------------------------
@@ -9,13 +9,13 @@ Student: **Rouslan Placella**
 
 Mentor: [[User:Ruleant|User:Ruleant]]
 
-Blog: <http://roccivic.blogspot.com/>
+Blog: ~~roccivic.blogspot.com/~~
 
-Git: <http://git.io/pmafrm>
+Git: <https://git.io/pmafrm>
 
-Proposal: <http://www.google-melange.com/gsoc/proposal/review/google/gsoc2012/roccivic/37002>
+Proposal: <https://www.google-melange.com/archive/gsoc/2012/orgs/phpmyadmin/projects/roccivic.html>
 
-Demo: <http://demo.phpmyadmin.net/gsoc-rouslan>
+Demo: ~~demo.phpmyadmin.net/gsoc-rouslan~~
 
 Two approaches for Plugins and OOP and an object-oriented properties system
 ---------------------------------------------------------------------------
@@ -26,11 +26,11 @@ Student: '''Alex Marin '''
 
 Mentor: [[User:Nijel|User:Nijel]]
 
-Blog: <http://alexukf.wordpress.com>
+Blog: <https://alexukf.wordpress.com>
 
 Git: <https://github.com/alexukf/phpmyadmin/tree/plugins-and-OOP>
 
-Proposal: <http://www.google-melange.com/gsoc/proposal/review/google/gsoc2012/alexukf/1>
+Proposal: <https://www.google-melange.com/archive/gsoc/2012/orgs/phpmyadmin/projects/alexukf.html>
 
 Refactoring Insert/edit, Operations, Privilege and Structure sections in phpMyAdmin
 -----------------------------------------------------------------------------------
@@ -39,11 +39,11 @@ Student: **Thilina Buddika Abeyrathna**
 
 Mentor: [[User:Lem9|User:Lem9]]
 
-Blog: <http://thilinaa.wordpress.com>
+Blog: <https://thilinaa.wordpress.com>
 
 Git: <https://github.com/thilinaa/phpmyadmin>
 
-Proposal: <http://www.google-melange.com/gsoc/proposal/review/google/gsoc2012/thilinaa/1>
+Proposal: <https://www.google-melange.com/archive/gsoc/2012/orgs/phpmyadmin/projects/thilinaa.html>
 
 Automated Testing
 -----------------
@@ -54,11 +54,11 @@ Student: **Yasitha Pandithawatta**
 
 Mentor: [[User:Nijel|User:Nijel]]
 
-Blog: <http://code-mix.blogspot.com/>
+Blog: <https://code-mix.blogspot.com/>
 
 Git: <https://github.com/yasithacp/phpmyadmin>
 
-Proposal: <http://www.google-melange.com/gsoc/proposal/review/google/gsoc2012/yasitha4/1>
+Proposal: ~~google-melange.com/archive/gsoc/2012/orgs/phpmyadmin/projects/yasitha4.html~~
 
 Refactoring: Table search, Db search, Multi-table query
 -------------------------------------------------------
@@ -69,11 +69,11 @@ Student: '''Atul Pratap Singh '''
 
 Mentor: [[User:Lem9|User:Lem9]]
 
-Blog: <http://blog.atulsisodia.in/>
+Blog: ~~blog.atulsisodia.in~~
 
 Git: <https://github.com/zixtor/phpmyadmin/>
 
-Proposal: <http://www.google-melange.com/gsoc/proposal/review/google/gsoc2012/atulpratapsingh/30002>
+Proposal: <https://www.google-melange.com/archive/gsoc/2012/orgs/phpmyadmin/projects/atulpratapsingh.html>
 
 Refactoring: Displaying query results
 -------------------------------------
@@ -84,10 +84,10 @@ Student: '''Chanaka Indrajith '''
 
 Mentor: [[User:Nijel|User:Nijel]]
 
-Blog: <http://chanakaindrajith.blogspot.com/>
+Blog: <https://chanakaindrajith.blogspot.com/>
 
 Git: <https://github.com/Chanaka/phpmyadmin>
 
-Proposal: <http://www.google-melange.com/gsoc/proposal/review/google/gsoc2012/chanaka777/1>
+Proposal: <https://www.google-melange.com/archive/gsoc/2012/orgs/phpmyadmin/projects/chanaka777.html>
 
 [[Category:Google Summer of Code 2012|Category:Google_Summer_of_Code_2012]]
