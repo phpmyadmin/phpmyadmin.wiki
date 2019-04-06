@@ -18,7 +18,7 @@ Mentor: [[User:Nijel|User:Nijel]]
 Automated testing
 -----------------
 
-phpMyAdmin already has some unittests and a start has been made with [selenium](http://seleniumhq.org/) tests. We would welcome someone who could create more test cases to increase the code-coverage of the test-suite. And further set up the necessary scripts to automate this.
+phpMyAdmin already has some unittests and a start has been made with [selenium](https://www.seleniumhq.org/) tests. We would welcome someone who could create more test cases to increase the code-coverage of the test-suite. And further set up the necessary scripts to automate this.
 
 Requirements: PHP and MySQL knowledge, unit testing experience welcome
 
@@ -58,7 +58,7 @@ Drizzle is starting to be more popular, so it's time to investigate what actuall
 
 Mentor: [[User:Ruleant|User:Ruleant]]
 
-See also: [mailing list archives](http://thread.gmane.org/gmane.comp.php.phpmyadmin.devel/7602)
+See also: [mailing list archives](https://thread.gmane.org/gmane.comp.php.phpmyadmin.devel/7602)
 
 Zoom-search
 -----------
@@ -71,7 +71,7 @@ Here is the idea:
 -   user can select a part of the grid to zoom the specific portion; then dots become more spaced and hovering over them shows for example the movie's title
 -   user clicks on a dot to browse this data row
 
-The technical report which inspired me is available at <http://www.cs.umd.edu/local-cgi-bin/hcil/rr.pl?number=94-12>.
+The technical report which inspired me is available at ~~www . cs.umd.edu/local-cgi-bin/hcil/rr.pl?number=94-12~~.
 
 Mentor: [[User:Lem9|User:Lem9]]
 

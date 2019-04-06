@@ -5,7 +5,7 @@ General Information
 
 Import plug-ins should be placed in the `libraries/plugins/import` directory. Plug-ins should build upon the following code framework. Official plug-ins need to have external string definitions to keep translation efforts centralized. The definition should be added to the appropriate language file (located in the `lang/` directory), if you create plug-ins for your own personal use, you can place the strings directly into this file and they will be displayed correctly.
 
-For more detailed documentation of relevant functions and classes, please see [phpMyAdmin's auto-generated phpDoc page](http://www.phpmyadmin.net/phpdoc/).
+For more detailed documentation of relevant functions and classes, please see [phpMyAdmin's auto-generated phpDoc page](https://develdocs.phpmyadmin.net/).
 
 Type-Detection API
 ------------------

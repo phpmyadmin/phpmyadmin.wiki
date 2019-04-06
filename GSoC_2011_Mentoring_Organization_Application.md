@@ -13,7 +13,7 @@ We're developing phpMyAdmin, a MySQL web interface. It supports most MySQL featu
 Home page
 ---------
 
-<http://www.phpmyadmin.net>
+<https://www.phpmyadmin.net>
 
 Main Organization License
 -------------------------

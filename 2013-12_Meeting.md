@@ -5,7 +5,7 @@ Direct access to db/table
 
 ### Agenda
 
-In <http://docs.phpmyadmin.net/en/latest/faq.html#can-i-access-directly-to-database-or-table-pages> we mention that we support direct access, however how can this work without a token parameter?
+In <https://docs.phpmyadmin.net/en/latest/faq.html#can-i-access-directly-to-database-or-table-pages> we mention that we support direct access, however how can this work without a token parameter?
 
 Also, there is this ticket <https://sourceforge.net/p/phpmyadmin/bugs/4057/>.
 
@@ -22,7 +22,7 @@ Handling js error reports
 
 ### Agenda
 
-Who will take charge of the issues from <http://reports.phpmyadmin.net>? And maybe we need another state for bugs that have been submitted to SourceForge but not yet fixed.
+Who will take charge of the issues from <https://reports.phpmyadmin.net>? And maybe we need another state for bugs that have been submitted to SourceForge but not yet fixed.
 
 --[Lem9](https://github.com/Lem9) 15:10, 24 November 2013 (CET)
 
@@ -151,7 +151,7 @@ Deprecating the mysql extension
 Have a look at
 
 -   <https://sourceforge.net/p/phpmyadmin/bugs/4171/> (poor user with mysql extension)
--   <http://www.php.net/manual/en/intro.mysql.php> (mysql extension deprecated as of PHP 5.5.0)
+-   <https://www.php.net/manual/en/intro.mysql.php> (mysql extension deprecated as of PHP 5.5.0)
 
 In rte_routines.lib.php we already have a warning about the mysql extension. I suggest that for 4.2.0, we add a stronger message on the main page, suggesting to move to mysqli.
 
@@ -173,7 +173,7 @@ Now that Linuxtag 2014 (Berlin, 8-10May2014) is announced, we should start think
 
 ### Meeting
 
-We discussed the subject, with no real decision. It's unclear whether we have the budget for a team meeting in Australia or not. Also, Marc invites the team to look at <http://linux.conf.au> to see if it could be an interesting conference (would have to be in 2015, as the one in 2014 happens in January). And what is the benefit of Australia, compared to a US or Europe one.
+We discussed the subject, with no real decision. It's unclear whether we have the budget for a team meeting in Australia or not. Also, Marc invites the team to look at <https://linux.conf.au> to see if it could be an interesting conference (would have to be in 2015, as the one in 2014 happens in January). And what is the benefit of Australia, compared to a US or Europe one.
 
 The difficult subject of who earns an invitation will have to be discussed.
 

@@ -11,7 +11,7 @@ Communicate
     -   Key accomplishments last week
     -   Key tasks that stalled
     -   Tasks in the upcoming week
--   This blog will be aggregated on <http://planet.phpmyadmin.net/>
+-   This blog will be aggregated on <https://planet.phpmyadmin.net/>
 -   Weekly status reports are obligatory, if you fail to provide them, it can be reason for not passing evaluation for Google.
 
 ### Use the mailing list

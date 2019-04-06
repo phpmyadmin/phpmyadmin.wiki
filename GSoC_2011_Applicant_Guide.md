@@ -5,7 +5,7 @@ Have time during summer
 
 You are supposed to make full time job during summer on this project (this means twelve weeks of about forty hours per week). We are not going to accept you if you are not willing this amount of time.
 
-Also please check the [GSoC 2011 timeline](http://socghop.appspot.com/document/show/gsoc_program/google/gsoc2011/timeline) so that it won't collide much with your exams.
+Also please check the [GSoC 2011 timeline](https://www.google-melange.com/archive/gsoc/2011) so that it won't collide much with your exams.
 
 Get involved with phpMyAdmin
 ----------------------------
@@ -14,12 +14,12 @@ We accept only people who have already made some contribution to phpMyAdmin and 
 
 The best way to show us you are prepared is to publish your git tree (see [[Git|Git]]) with some changes fixing bugs or implementing some improvements. This needs to be done by Wednesday, April 20 so that we can use this as one of options to evaluate proposals.
 
-More details about developing phpMyAdmin are available at <http://www.phpmyadmin.net/home_page/improve.php>. See also [[Tasks for junior developers|Tasks_for_junior_developers]].
+More details about developing phpMyAdmin are available at <https://www.phpmyadmin.net/contribute/>. See also [[Tasks for junior developers|Tasks_for_junior_developers]].
 
 Be familiar with the GSoC timeline
 ----------------------------------
 
-Official GSoC information is available at <http://www.google-melange.com/>. The timeline on the Google site mentions important dates, in particular:
+Official GSoC information is available at <https://www.google-melange.com/>. The timeline on the Google site mentions important dates, in particular:
 
 -   March 18: phpMyAdmin has been accepted as a mentoring organization
 -   March 28: students started submitting their proposal for phpMyAdmin to the Google Melange site
@@ -30,7 +30,7 @@ Official GSoC information is available at <http://www.google-melange.com/>. The 
 Write good proposal
 -------------------
 
-The proposal represents yourself, so take care and write a good one. Use our [[template|GSoC_2011_Application_Template]] (it should be automatically used in [Google Summer of Code site](http://google-melange.com/)), fill in all fields and describe project as much as you can.
+The proposal represents yourself, so take care and write a good one. Use our [[template|GSoC_2011_Application_Template]] (it should be automatically used in [Google Summer of Code site](https://google-melange.com/)), fill in all fields and describe project as much as you can.
 
 Choosing good title and summary also helps a lot, especially it makes your proposal easily recognizable among others.
 
@@ -53,7 +53,7 @@ Links
 
 -   [[GSoC 2011 Student Guide|GSoC_2011_Student_Guide]] - what you will have to do if you are accepted
 -   [[GSoC 2011 Ideas List|GSoC_2011_Ideas_List]] - what are ideas which you might use
--   [Summer of Code site](http://socghop.appspot.com/)
--   [The DOs and DON’Ts of Google Summer of Code: Student Edition](http://feedproxy.google.com/~r/GoogleOpenSourceBlog/~3/Nl7KY-WMO10/dos-and-donts-of-google-summer-of-code.html) - Some tips for students who want to take part in GSoC
+-   [Summer of Code site](https://www.google-melange.com/archive/gsoc/2011)
+-   [The DOs and DON’Ts of Google Summer of Code: Student Edition](https://opensource.googleblog.com/2011/03/dos-and-donts-of-google-summer-of-code.html) - Some tips for students who want to take part in GSoC
 
 [[Category:Google Summer of Code 2011|Category:Google_Summer_of_Code_2011]]

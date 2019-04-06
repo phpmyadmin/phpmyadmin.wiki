@@ -4,7 +4,7 @@ For details about participating in the Summer of Code for the phpMyAdmin project
 
 Possible mentors are listed for each idea; however, *mentors generally do not wish to help a student drafting his proposal*. You can use the phpmyadmin-devel mailing list to ask *specific questions* about these ideas.
 
-For a general reference about Refactoring, see <http://en.wikipedia.org/wiki/Refactoring>.
+For a general reference about Refactoring, see <https://en.wikipedia.org/wiki/Code_Refactoring>.
 
 Enhancements collection A
 -------------------------
@@ -118,13 +118,13 @@ Mentor: [[User:Nijel|User:Nijel]]
 Download customization
 ----------------------
 
-Currently we offer two download sets - English or all languages. However there might be more options to customize the download. This idea is about creating tool, which will allow users to build zip/tarball which fits their needs. In the end it should be something like <http://getbootstrap.com/customize/>.
+Currently we offer two download sets - English or all languages. However there might be more options to customize the download. This idea is about creating tool, which will allow users to build zip/tarball which fits their needs. In the end it should be something like <https://getbootstrap.com/customize/>.
 
 -   Allow users to choose which parts they want to include (with extending list of selectable features)
 -   Allow to customize the theme (this needs changes in the theme as well)
 -   Effectively use CDN to cache the results (to avoid need to generate every combination multiple times)
 
-There are already some parts of phpMyAdmin which can be safely removed: <http://docs.phpmyadmin.net/en/latest/faq.html#how-can-i-reduce-the-installed-size-of-phpmyadmin-on-disk>
+There are already some parts of phpMyAdmin which can be safely removed: <https://docs.phpmyadmin.net/en/latest/faq.html#how-can-i-reduce-the-installed-size-of-phpmyadmin-on-disk>
 
 Mentor: [[User:Nijel|User:Nijel]]
 

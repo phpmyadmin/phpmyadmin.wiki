@@ -71,7 +71,7 @@
     09:21 < ibennetch> The problem with the auto-updater is the direct filesystem access it requires.
     09:22 < zixtor> I am in favor of providing this feature for users having write access.
     09:22 < nijel> I think it's good idea to have something like this, even if it won't work in all cases
-    09:22 < nijel> see for example Piwik's documentation on this topic: http://piwik.org/docs/update/
+    09:22 < nijel> see for example Piwik's documentation on this topic: https://matomo.org/docs/update/
     09:23 < nisargjhaveri> Auto-updater would be nice to have!
     09:23 < chealer> I agree with nijel. it has to be a best effort, we can never cover all scenarios
     09:24 < Marc9> Can we imagine that the UI would make a test to see if filesystem is writable, then offer the auto-update if so?
@@ -255,7 +255,7 @@
     10:34 < ibennetch> By Marc9 Thanks for the info
     10:34 -!- nisargjhaveri is now known as nisargjh|cloud
     10:34 < zixtor> Bye all
-    10:34 -!- madhuracj [~kvirc@123.231.124.214] has quit [Quit: KVIrc 4.2.0 Equilibrium http://www.kvirc.net/]
+    10:34 -!- madhuracj [~kvirc@123.231.124.214] has quit [Quit: KVIrc 4.2.0 Equilibrium https://www.kvirc.net/]
     10:35 -!- zixtor [31f9bdd3@gateway/web/freenode/ip.49.249.189.211] has left #phpmyadmin []
     10:36 -!- nisargjh|cloud is now known as nisargjhaveri
     10:37 -!- nisargjhaveri is now known as nisargjh|cloud

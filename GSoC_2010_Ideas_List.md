@@ -49,7 +49,7 @@ Feature requests: [[:rfe:936533|:rfe:936533]].
 Automated testing
 -----------------
 
-phpMyAdmin already has some unittests and a start has been made with [selenium](http://seleniumhq.org/) tests. We would welcome someone who could create more test cases to increase the code-coverage of the test-suite. And further set up the necessary scripts to automate this.
+phpMyAdmin already has some unittests and a start has been made with [selenium](https://www.seleniumhq.org/) tests. We would welcome someone who could create more test cases to increase the code-coverage of the test-suite. And further set up the necessary scripts to automate this.
 
 Requirements: PHP and MySQL knowledge, unit testing experience welcome
 

@@ -182,7 +182,7 @@
     (12:49:39) Marc9: Of course, some old tickets can be closed because they are out of date or we got no answer
     (12:50:02) Marc9: dstorm: we noticed that since the start of refactoring effort, quality has improved
     (12:50:05) madhuracj: I started attending to those age old ones
-    (12:50:05) ibennetch-mobile a quitté le salon (quit: Quit: Colloquy for iPhone - http://colloquy.mobi)
+    (12:50:05) ibennetch-mobile a quitté le salon (quit: Quit: Colloquy for iPhone - https://colloquy.mobi)
     (12:50:08) ibennetch: I've been very pleased with the progress in this first week and think the others have good suggestions.
     (12:50:32) ibennetch: I suggest prioritizing 4.3.0-alpha, of course, then going through to eliminate some outdated bugs.
     (12:50:36) ibennetch: *bug reports*

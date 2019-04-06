@@ -55,7 +55,7 @@ Suggestions:
 <!-- -->
 
 -   FOSS Asia
-    -   <http://fossasia.org/>
+    -   <https://fossasia.org/>
 
 <!-- -->
 
@@ -66,13 +66,13 @@ Suggestions:
 <!-- -->
 
 -   FOSSCON
-    -   <http://fossevents.org/>
+    -   ~~fossevents.org~~
     -   Usually in the summer (often August), USA
 
 <!-- -->
 
 -   PHP-specific conference?
-    -   See <https://php.net/conferences/>
+    -   See <https://www.php.net/conferences/>
 -   Distro-specific conference? (such as:)
     -   DebConf
 
@@ -147,7 +147,7 @@ User survey
 
 Madhura asks if we might wish to do another user survey to get a feel for what users think.
 
-Possibly add a feedback module to phpMyAdmin similar to Firefox's user experience tracker or <http://popcon.debian.org/>. This way users could opt in to send us usage data.
+Possibly add a feedback module to phpMyAdmin similar to Firefox's user experience tracker or <https://popcon.debian.org/>. This way users could opt in to send us usage data.
 
 We'll do some further thought and discussion.
 

@@ -25,7 +25,7 @@ Developer roles
 
 ### Agenda
 
-On <http://www.phpmyadmin.net/home_page/team.php> we have listed some roles for developer. Do members present at this meeting want to be more specific about their role?
+On <https://www.phpmyadmin.net/team/> we have listed some roles for developer. Do members present at this meeting want to be more specific about their role?
 
 ### Meeting
 

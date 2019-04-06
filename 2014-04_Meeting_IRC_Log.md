@@ -29,7 +29,7 @@
     12:11 < ibennetch> Though there may be developer interest, I think it's more likely to interact directly with users
     12:11 < Marc9> Yes, it's to interact with users, mainly because there will be more users than developers there
     12:11 < ZweiSteinSoft> why don't we mix the presentation for both groups? so it's interesting for everybody
-    12:12 -!- ibennetch-mobile [~ibennetch@166.170.23.157] has quit [Quit: Colloquy for iPhone - http://colloquy.mobi]
+    12:12 -!- ibennetch-mobile [~ibennetch@166.170.23.157] has quit [Quit: Colloquy for iPhone - https://colloquy.mobi]
     12:12 < Marc9> Hmmm, it will be demos for users, not about the internals!
     12:12 < ibennetch> I agree with Marc about the focus of the demo
     12:12 < nijel> Indeed demo should be for users

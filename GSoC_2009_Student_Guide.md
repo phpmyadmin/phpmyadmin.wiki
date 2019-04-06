@@ -1,6 +1,6 @@
 What to do if you have been accepted as a student for Google Summer of Code 2009?
 
-1.  Set up a blog where you will communicate your results. It is okay to use existing one. (Last year there was <http://www.planet-soc.com/> which provided blogs for this purpose.)
+1.  Set up a blog where you will communicate your results. It is okay to use existing one. (Last year there was <http://planet-soc.com> which provided blogs for this purpose.)
     -   Start posting immediately, begin with a description of your project.
     -   You should post an update there every week.
     -   This blog will be aggregated on phpmyadmin.net.

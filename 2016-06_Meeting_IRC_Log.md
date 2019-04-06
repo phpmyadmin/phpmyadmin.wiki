@@ -39,7 +39,7 @@ nijel:  Yes, there are probably extensions for many things (except for OAuth2 wh
 nijel:  (of course not that much if the extension is included, but that is my experience from past and downloading extensions separately)
 AlecT:  ibennetch: the nuke extension is for when you get attacked by spambots, you can delete all pages by a user, or the last 500 pages in 2 clicks.
 bennetch:  ah, nice.
-– ibennetch has disconnected (Quit: Colloquy for iPhone - http://colloquy.mobi)
+– ibennetch has disconnected (Quit: Colloquy for iPhone - https://colloquy.mobi)
 – bennetch is now known as ibennetch
 AlecT:  nijel: when you're installing Mediawiki you should have been presented with a bunch of tickboxes about extensions to enable by default, if there's no special:nuke or something at the bottom of special pages, you didn't tick it, it might even be just commented out in the config file.
 AlecT:  (Special:Nuke, shows at bottom of special pages as "Mass Delete" - in bold as it's a sysop only page)

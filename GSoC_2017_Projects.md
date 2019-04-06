@@ -1,4 +1,4 @@
-This page lists all Google Summer of Code 2017 projects at phpMyAdmin. You can follow the progress on aggregated feed at <http://planet.phpmyadmin.net/>.
+This page lists all Google Summer of Code 2017 projects at phpMyAdmin. You can follow the progress on aggregated feed at <https://planet.phpmyadmin.net/>.
 
 Enhancement Collection - Raghuram
 ---------------------------------

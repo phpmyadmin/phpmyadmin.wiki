@@ -7,7 +7,7 @@ Have time during summer
 
 You are supposed to work the full summer on this project (this means twelve weeks of about forty hours per week). We are not going to accept you if you are not willing to dedicate this amount of time.
 
-Also please check the [GSoC 2015 timeline](http://google-melange.appspot.com/gsoc/events/google/gsoc2015) so that it won't collide much with your exams.
+Also please check the [GSoC 2015 timeline](https://www.google-melange.com/archive/gsoc/2015/orgs/phpmyadmin) so that it won't collide much with your exams.
 
 Get involved with phpMyAdmin
 ----------------------------
@@ -18,12 +18,12 @@ The preferred way to make a contribution is to fork our code on Github (see [[Gi
 
 In addition to the Google deadline for the submission of your project proposal/application, the deadline for submitting your patch(es) is a week later (see [[GSoC timeline|#Be_familiar_with_the_GSoC_timeline]] below). We will evaluate student patches as part of our student ranking process.
 
-More details about developing phpMyAdmin are available at <http://www.phpmyadmin.net/home_page/improve.php>. See also [[Tasks for junior developers|Tasks_for_junior_developers]].
+More details about developing phpMyAdmin are available at <https://www.phpmyadmin.net/contribute/>. See also [[Tasks for junior developers|Tasks_for_junior_developers]].
 
 Be familiar with the GSoC timeline
 ----------------------------------
 
-Official GSoC information is available at <http://www.google-melange.com/>. The timeline on the Google site mentions important dates, in particular:
+Official GSoC information is available at <https://www.google-melange.com/>. The timeline on the Google site mentions important dates, in particular:
 
 -   2 March 2015, 19:00 UTC: List of accepted mentoring organizations published on the Google Summer of Code 2015 site
 -   16 March 2015, 19:00 UTC: students start submitting their proposal for phpMyAdmin to the Google Melange site
@@ -33,7 +33,7 @@ Official GSoC information is available at <http://www.google-melange.com/>. The 
 Write a good proposal
 ---------------------
 
-The proposal represents yourself, so take care and write a good one. Use our [[template|GSoC_2015_Student_Application_Template]] (it should be automatically used in [Google Summer of Code site](http://google-melange.com/)), fill in all fields and describe the project as much as you can.
+The proposal represents yourself, so take care and write a good one. Use our [[template|GSoC_2015_Student_Application_Template]] (it should be automatically used in [Google Summer of Code site](https://google-melange.com/)), fill in all fields and describe the project as much as you can.
 
 Choosing a good title and summary also helps a lot, as it makes your proposal easily recognizable among others.
 
@@ -44,7 +44,7 @@ Don't be afraid of submitting multiple quality proposals, the most exposed ideas
 Submit early and monitor comments to your proposal
 --------------------------------------------------
 
-The only official way of sending a proposal is via the <http://www.google-melange.com> website, using your Google account.
+The only official way of sending a proposal is via the <https://www.google-melange.com> website, using your Google account.
 
 If you submit your complete proposal early, you can benefit from comments which mentors will give you and update the proposal. You are recommended to subscribe to notifications on proposal page.
 
@@ -62,7 +62,7 @@ Links
 
 -   [[GSoC 2015 Student Guide|GSoC_2015_Student_Guide]] - what you will have to do if you are accepted
 -   [[GSoC 2015 Ideas List|GSoC_2015_Ideas_List]] - ideas you might use to propose a project
--   [Summer of Code site](http://www.google-melange.com/gsoc/homepage/google/gsoc2015)
--   [The DOs and DON’Ts of Google Summer of Code: Student Edition](http://feedproxy.google.com/~r/GoogleOpenSourceBlog/~3/Nl7KY-WMO10/dos-and-donts-of-google-summer-of-code.html) - Some tips for students who want to take part in GSoC
+-   [Summer of Code site](https://www.google-melange.com/archive/gsoc/2015/orgs/phpmyadmin)
+-   [The DOs and DON’Ts of Google Summer of Code: Student Edition](https://opensource.googleblog.com/2011/03/dos-and-donts-of-google-summer-of-code.html) - Some tips for students who want to take part in GSoC
 
 [[Category:Google Summer of Code 2015|Category:Google_Summer_of_Code_2015]]

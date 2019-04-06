@@ -49,7 +49,7 @@ pma is not mobile-ready yet. For database admins be able to use pma while abroad
 
 --[Mynetx](https://github.com/Mynetx) 19:17, 24 August 2013 (CEST)
 
-Please discuss this topic with or without me. I assume you know what I am referring to. (If not: Take a look at <http://jumpgap.biz/> with smartphone, tablet PC and/or desktop browser.)
+Please discuss this topic with or without me. I assume you know what I am referring to. (If not: Take a look at ~~jumpgap.biz~~ with smartphone, tablet PC and/or desktop browser.)
 
 [Mynetx](https://github.com/Mynetx) 10:40, 8 October 2013 (CEST)
 
@@ -159,7 +159,7 @@ Question whether to register or not trademark has been opened by Conservancy:
 
 I note that the name "phpMyAdmin" has not been registered on behalf of the project. I think we should file an application to register it as a trademark in the US. While pMA has acquired some common law rights to the "phpMyAdmin" trademark simply through the project's activities, registering the mark will further solidify pMA's claim to the brand that represents your collective investment, and will allow Conservancy to defend that brand from attack if necessary.
 
-I bring this up in part because Denver Gingerich, Conservancy's Compliance Engineer, brought this website to my attention: <http://www.phpmoadmin.com/>
+I bring this up in part because Denver Gingerich, Conservancy's Compliance Engineer, brought this website to my attention: <https://www.phpmoadmin.com/>
 
 Now, I'm not determining whether pMA should or shouldn't allow unaffiliated projects from using a similar name. We let each project decide how strict or liberal it wants to be regarding others' use of its mark. I can even draft a TM policy governing the use of pMA's name and logo, based on pMA's common law trademark rights. However, having a registered TM will give any TM policy I write stronger teeth - and it will help prevent the "phpMoAdmin"s of the world from registering their mark in the future.
 

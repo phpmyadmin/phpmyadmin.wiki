@@ -8,7 +8,7 @@ We're developing phpMyAdmin, a MySQL web interface. It supports most MySQL featu
 Organization home page url
 --------------------------
 
-<http://www.phpmyadmin.net/>
+<https://www.phpmyadmin.net/>
 
 Main organization license
 -------------------------

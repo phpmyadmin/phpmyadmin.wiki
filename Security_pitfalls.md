@@ -16,7 +16,7 @@ When printing the contents of a variable in xml/html output, that variable could
 
 These special characters can be converted to a special, and harmless, string (f.e. '&lt;' will become '&lt;'), using a function like
 
--   [htmlspecialchars()](http://www.php.net/manual/en/function.htmlspecialchars.php)
+-   [htmlspecialchars()](https://www.php.net/manual/en/function.htmlspecialchars.php)
 
 #### Incorrect example
 
@@ -70,7 +70,7 @@ When printing the contents of a variable in a url, that variable could contain c
 
 These special characters can be converted to an escaped, and harmless, string (f.e. '&gt;' will become '&gt;'), using a function like
 
--   [htmlspecialchars()](http://www.php.net/manual/en/function.htmlspecialchars.php)
+-   [htmlspecialchars()](https://www.php.net/manual/en/function.htmlspecialchars.php)
 
 #### Incorrect example
 
@@ -108,7 +108,7 @@ When printing the contents of a variable in a url, that variable could contain c
 
 These special characters can be converted to an encoded, and harmless, string (f.e. ' ' will become '+' or '%20'), using a function like
 
--   [urlencode()](http://www.php.net/manual/en/function.urlencode.php)
+-   [urlencode()](https://www.php.net/manual/en/function.urlencode.php)
 
 #### Incorrect example
 

@@ -18,7 +18,7 @@ The preferred way to make a contribution is to fork our code on Github (see [[Gi
 
 In addition to the Google deadline for the submission of your project proposal/application, the deadline for submitting your patch(es) is a week later (see [[GSoC timeline|#Be_familiar_with_the_GSoC_timeline]] below). We will evaluate student patches as part of our student ranking process.
 
-More details about developing phpMyAdmin are available at <http://www.phpmyadmin.net/home_page/improve.php>. See also [[Tasks for junior developers|Tasks_for_junior_developers]].
+More details about developing phpMyAdmin are available at <https://www.phpmyadmin.net/contribute/>. See also [[Tasks for junior developers|Tasks_for_junior_developers]].
 
 Be familiar with the GSoC timeline
 ----------------------------------
@@ -33,7 +33,7 @@ Official GSoC information is available at <https://developers.google.com/open-so
 Write a good proposal
 ---------------------
 
-The proposal represents yourself, so take care and write a good one. Use our [[template|GSoC_2016_Student_Application_Template]] (it should be automatically used in [Google Summer of Code site](http://google-melange.com/)), fill in all fields and describe the project as much as you can.
+The proposal represents yourself, so take care and write a good one. Use our [[template|GSoC_2016_Student_Application_Template]] (it should be automatically used in [Google Summer of Code site](https://google-melange.com/)), fill in all fields and describe the project as much as you can.
 
 Choosing a good title and summary also helps a lot, as it makes your proposal easily recognizable among others.
 
@@ -44,7 +44,7 @@ Don't be afraid of submitting multiple quality proposals, the most exposed ideas
 Submit early and monitor comments to your proposal
 --------------------------------------------------
 
-The only official way of sending a proposal is via the <http://www.google-melange.com> website, using your Google account.
+The only official way of sending a proposal is via the <https://www.google-melange.com> website, using your Google account.
 
 If you submit your complete proposal early, you can benefit from comments which mentors will give you and update the proposal. You are recommended to subscribe to notifications on proposal page.
 
@@ -63,6 +63,6 @@ Links
 -   [[GSoC 2016 Student Guide|GSoC_2016_Student_Guide]] - what you will have to do if you are accepted
 -   [[GSoC 2016 Ideas List|GSoC_2016_Ideas_List]] - ideas you might use to propose a project
 -   [Summer of Code site](https://developers.google.com/open-source/gsoc/)
--   [The DOs and DON’Ts of Google Summer of Code: Student Edition](http://feedproxy.google.com/~r/GoogleOpenSourceBlog/~3/Nl7KY-WMO10/dos-and-donts-of-google-summer-of-code.html) - Some tips for students who want to take part in GSoC
+-   [The DOs and DON’Ts of Google Summer of Code: Student Edition](https://opensource.googleblog.com/2011/03/dos-and-donts-of-google-summer-of-code.html) - Some tips for students who want to take part in GSoC
 
 [[Category:Google Summer of Code 2016|Category:Google_Summer_of_Code_2016]]

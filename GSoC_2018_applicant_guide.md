@@ -66,6 +66,6 @@ Links
 -   [[GSoC 2018 Student Guide|GSoC_2018_student_guide]] - what you will have to do if you are accepted
 -   [[GSoC 2018 Ideas List|GSoC_2018_ideas_list]] - ideas you might use to propose a project
 -   [Summer of Code site](https://developers.google.com/open-source/gsoc/)
--   [The DOs and DON’Ts of Google Summer of Code: Student Edition](http://feedproxy.google.com/~r/GoogleOpenSourceBlog/~3/Nl7KY-WMO10/dos-and-donts-of-google-summer-of-code.html) - Some tips for students who want to take part in GSoC
+-   [The DOs and DON’Ts of Google Summer of Code: Student Edition](https://opensource.googleblog.com/2011/03/dos-and-donts-of-google-summer-of-code.html) - Some tips for students who want to take part in GSoC
 
 [[Category:Google Summer of Code 2018|Category:Google_Summer_of_Code_2018]]

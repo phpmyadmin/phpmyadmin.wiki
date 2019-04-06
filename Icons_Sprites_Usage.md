@@ -1,7 +1,7 @@
 Icons/Sprites usage
 -------------------
 
-In the default theme for phpMyAdmin 3.5+ the major parts of phpMyAdmin's icons are now also available as [CSS Sprites](http://www.w3schools.com/css/css_image_sprites.asp). This change significantly reduces the number of files the clients browser has to request from the server, which results in the page being loaded quicker.
+In the default theme for phpMyAdmin 3.5+ the major parts of phpMyAdmin's icons are now also available as [CSS Sprites](https://www.w3schools.com/css/css_image_sprites.asp). This change significantly reduces the number of files the clients browser has to request from the server, which results in the page being loaded quicker.
 
 For developers
 --------------
@@ -77,8 +77,8 @@ Note that this will regenerate the sprites for all the themes that are found in 
 ##### Prerequisites
 
 -   A linux shell
--   [Imagemagick](http://www.imagemagick.org/)
--   [pngcrush](http://pmt.sourceforge.net/) (optional, but recommended)
+-   [Imagemagick](https://www.imagemagick.org/)
+-   [pngcrush](https://pmt.sourceforge.io/) (optional, but recommended)
 
 ##### Usage
 

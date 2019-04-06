@@ -43,7 +43,7 @@ The project has several git repositories, each serving a different purpose:
 * themes.git - Custom themes.
 * data.git - Various project related data (such as logos, T-shirt graphics, etc.).
 * history.git - Some historical documents (old changelogs or website).
-* planet.git - [Planet phpMyAdmin](http://planet.phpmyadmin.net/) configuration.
+* planet.git - [Planet phpMyAdmin](https://planet.phpmyadmin.net/) configuration.
 * localized_docs.git - Localized documentation.
 
 Committing
@@ -461,11 +461,11 @@ And now we have branches properly merged, having all code changes in both of the
 Other documentation
 -------------------
 
--   Git - SVN Crash Course <http://git-scm.com/course/svn.html>
--   github has many useful tutorials: <http://help.github.com/>
--   Git tutorial: <http://www.kernel.org/pub/software/scm/git/docs/gittutorial.html>
--   Or just check <http://git-scm.com/documentation> for more details
+-   Git - SVN Crash Course <https://git-scm.com/course/svn.html>
+-   github has many useful tutorials: <https://help.github.com/>
+-   Git tutorial: <https://www.kernel.org/pub/software/scm/git/docs/gittutorial.html>
+-   Or just check <https://git-scm.com/documentation> for more details
 
-There are also several free books available if you want to read more, I'd recommend <http://progit.org/>
+There are also several free books available if you want to read more, I'd recommend ~~progit.org~~
 
 [[G|Category:Devel]]

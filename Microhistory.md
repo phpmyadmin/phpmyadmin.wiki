@@ -37,11 +37,11 @@ A pointer to the active page, this is used for direct bookmarking of pages, as w
 
 In order to figure out when one page ends and another starts, the microhistory will track the self_link url which is received with every ajax response. Whenever two self_links are the same, both pages are treated as the same. Sometimes this may not be correct. For example:
 
--   <http://www.example.com/pma/server_engines.php>
+-   <https://www.example.com/pma/server_engines.php>
 
 and
 
--   <http://www.example.com/pma/server_engines.php?engine=MyISAM>
+-   <https://www.example.com/pma/server_engines.php?engine=MyISAM>
 
 would be treated as the same page. And clicking back from the information about the MyISAM engine, you would not return to the list of all storage engines.
 
@@ -50,9 +50,9 @@ Another example is when sql.php is called from another page with the "back" para
 To overcome this issue, it is possible to add metadata to links to indicate whether the links will lead to a new page or to a new version of the same page.
 
 `    <!-- Forces the microhistory to record the response as a new page -->`
-`    <a rel="newpage" href="http://www.example.com/pma/server_engines.php?engine=MyISAM"></a>`
+`    <a rel="newpage" href="https://www.example.com/pma/server_engines.php?engine=MyISAM"></a>`
 ``
 `    <!-- Forces the microhistory to just update its record for the current page -->`
-`    <a rel="samepage" href="http://www.example.com/pma/server_engines.php?engine=MyISAM"></a>`
+`    <a rel="samepage" href="https://www.example.com/pma/server_engines.php?engine=MyISAM"></a>`
 
 [[Category:Devel|Category:Devel]]

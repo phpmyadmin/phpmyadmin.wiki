@@ -176,7 +176,7 @@
     07:58 < Marc9> Is LoginCookieValidity still a good idea?
     07:59 < Marc9> My belief is that removing that would leave workstations open to unauthorized usage
     07:59 < ibennetch> I think so. We need a way to allow administrators to force a timeout.
-    07:59 < Marc9> http://docs.phpmyadmin.net/en/latest/config.html?highlight=logincookievalidity#cfg_LoginCookieValidity
+    07:59 < Marc9> https://docs.phpmyadmin.net/en/latest/config.html?highlight=logincookievalidity#cfg_LoginCookieValidity
     07:59 < nijel> I also think having way to set timeout is needed, gc_maxlifetime doesn't guarantee much
     08:00 < Marc9> nijel, also it's better to fine-tune the limit for phpMyAdmin instead of just relying to the PHP one
     08:01 < Marc9> So I was right to suggest in the pull request the need to respect that directive?

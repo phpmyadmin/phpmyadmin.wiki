@@ -70,7 +70,7 @@
     07:18 < zixtor> I agree.
     07:18 < nijel> I don't really see need for that, none of the PHP versions we support there is security supported now
     07:18 < nijel> Even 5.5 will end in 4 months...
-    07:18 < nijel> See http://php.net/supported-versions.php
+    07:18 < nijel> See https://php.net/supported-versions.php
     07:19 < madhuracj> Hmm. Thinking again, now that there is the option to downgrade to 4.0.x, I tend to disagree with my own proposal.
     07:20 -!- DevenB [73f81a3d@gateway/web/freenode/ip.115.248.26.61] has joined #phpmyadmin
     07:20 < ibennetch> Just to make sure, someone running MySQL 5.1 or PHP 5.2 will not be able to downgrade or upgrade.

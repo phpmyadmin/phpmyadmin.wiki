@@ -66,7 +66,7 @@
     <Marc9> Well, in the list we might give some clues about how the tool will work
     <ibennetch> Where the user can select that they want the charts plugin and this theme and that theme, but no other languages? Interesting idea.
     <Marc9> I'm not sure that we should mix these two ideas
-    <nijel> Something like this: http://getbootstrap.com/customize/
+    <nijel> Something like this: https://getbootstrap.com/customize/
     <Marc9> because if someone creates a theme, he might want to offer it to others
     <nijel> okay, I was thinking about theme customization, not creating new themes, so it indeed is different thing :-)
     <Marc9> I suggest that potential mentors add these two ideas to the list;

@@ -50,7 +50,7 @@
     <Hugues_> You think that we need a logo larger than 30 inches ?
     <Hugues_> nijel: yes, if we have this kind of people.
     <Marc9> In the example their write London in portrait. Maybe we could write "Bringing MySQL to the web" in the same orientation
-    <nijel> It could be something simple such as logo, short text and url, like http://printstuffs.com/media/catalog/product/cache/1/image/600x600/9df78eab33525d08d6e5fb8d27136e95/p/r/premium-banner-stand-1.jpg
+    <nijel> It could be something simple such as logo, short text and url, like printstuffs.com/media/catalog/product/cache/1/image/600x600/9df78eab33525d08d6e5fb8d27136e95/p/r/premium-banner-stand-1.jpg
     |<-- harsz89 has left freenode (Ping timeout: 240 seconds)
     <Hugues_> I like simplicity.
     <Marc9> nijel, our logo would go where we read Enlight?

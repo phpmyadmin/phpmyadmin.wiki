@@ -2,7 +2,7 @@
 Templatesystem: Savant
 ----------------------
 
-i'd suggest to have a look at <http://www.phpsavant.com/yawiki/index.php?area=Savant2&page=HomePage> it has a smaller footprint than smarty. --[[Jürgen Wind|User:Jwind]]
+i'd suggest to have a look at ~~www . phpsavant.com/yawiki/index.php?area=Savant2&page=HomePage~~ it has a smaller footprint than smarty. --[[Jürgen Wind|User:Jwind]]
 
 
 what do you exactly mean with 'smaller footprint'? --[[Sebastian Mendel|User:Cybot]] 09:17, 26 September 2006 (CEST)

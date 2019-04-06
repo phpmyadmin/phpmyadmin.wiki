@@ -179,7 +179,7 @@
     08:55 < nijel> but of course there are security fixes for supported software, in some cases it's only reactive  - the fix is released if some customer wants it
     08:56 < nijel> Novell Filr is completely different part where I have no knowledge, sorry
     08:56 < Marc9> I agree that 2020 is too far, so April 2017 for 4.0 and April 2016 for 4.4 ?
-    08:56 -!- DevenB [~androirc@1.39.13.241] has quit [Quit: AndroIRC - Android IRC Client ( http://www.androirc.com )]
+    08:56 -!- DevenB [~androirc@1.39.13.241] has quit [Quit: AndroIRC - Android IRC Client ( https://www.androirc.com )]
     08:56 -!- DevenB [73f91219@gateway/web/freenode/ip.115.249.18.25] has joined #phpmyadmin
     08:57 < ibennetch> We're nearly an hour in to the meeting, let's try to wrap up the LTS discussion for today please.
     08:57 < nijel> Marc9: these dates look okay to me

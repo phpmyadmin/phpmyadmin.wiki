@@ -152,7 +152,7 @@
     09:01 < madhuracj|2> For shipping t-shirts, I vote in favor
     09:01 < madhuracj|2> Bye everyone
     09:01 < nijel> Thanks everybody and see you in a month ;-)
-    09:01 -!- madhuracj|2 [~kvirc@110-175-116-166.tpgi.com.au] has quit [Quit: KVIrc 4.2.0 Equilibrium http://www.kvirc.net/]
+    09:01 -!- madhuracj|2 [~kvirc@110-175-116-166.tpgi.com.au] has quit [Quit: KVIrc 4.2.0 Equilibrium https://www.kvirc.net/]
     09:01 -!- nijel [~nijel@185.47.222.168] has quit [Quit: nijel]
     09:02 < DevenB> Thanks everyone and See you at the next meeting! :)
     09:03 < udan11> Good bye!

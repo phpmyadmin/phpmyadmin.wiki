@@ -1,11 +1,11 @@
 Editing translations
 --------------------
 
-The translations (po files) are utf-8 plain text files, which you can translate with any editor. However as the format is quite standard, there is wide range of editors, which will help you editing it. For example there is [Poedit](http://www.poedit.net/) (standalone editor) or [gted](http://www.gted.org/) (Eclipse plugin). For sure you can find much more of them.
+The translations (po files) are utf-8 plain text files, which you can translate with any editor. However as the format is quite standard, there is wide range of editors, which will help you editing it. For example there is [Poedit](https://poedit.net/) (standalone editor) or gted (Eclipse plugin). For sure you can find much more of them.
 
 ### Web based translation
 
-You can also use our [translation server](https://l10n.cihar.com/) and do the changes online.
+You can also use our [translation server](https://hosted.weblate.org/projects/phpmyadmin/) and do the changes online.
 
 By default, every logged in user can translate, if you want to have more control over the translation, the privileges can be adjusted so that only selected users can translate and other ones only contribute. If you want to do so, please write to [Nijel](https://github.com/Nijel).
 

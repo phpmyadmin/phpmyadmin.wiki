@@ -64,7 +64,7 @@ Terminology: Users vs Accounts
 ### Agenda
 
 -   Discussion started in <https://sourceforge.net/p/phpmyadmin/bugs/4973/>
--   See also <http://dev.mysql.com/doc/refman/5.7/en/account-names.html> for a justification to switch to "User accounts" in our UI
+-   See also <https://dev.mysql.com/doc/refman/5.7/en/account-names.html> for a justification to switch to "User accounts" in our UI
 
 --[Lem9](https://github.com/Lem9) 14:26, 2 July 2015 (CEST)
 

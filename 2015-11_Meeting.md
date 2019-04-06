@@ -36,7 +36,7 @@ Theme configuration directives
 
 ### Agenda
 
-For quite a long time the theme configuration directives have been under a $cfg array but are defined exclusively in themes/themename/layout.inc.php. See for example <http://docs.phpmyadmin.net/en/latest/config.html?highlight=mainbackground#cfg_MainBackground>. Note that in files under themes/themename/css they are referred to as $GLOBALS\['cfg'\]\['something'\]. This brings a possible confusion (like myself trying to add such directive in config.inc.php) so maybe we should move these directives under another array (starting with 4.6 and its themes)
+For quite a long time the theme configuration directives have been under a $cfg array but are defined exclusively in themes/themename/layout.inc.php. See for example <https://docs.phpmyadmin.net/en/latest/config.html?highlight=mainbackground#cfg_MainBackground>. Note that in files under themes/themename/css they are referred to as $GLOBALS\['cfg'\]\['something'\]. This brings a possible confusion (like myself trying to add such directive in config.inc.php) so maybe we should move these directives under another array (starting with 4.6 and its themes)
 
 --[Lem9](https://github.com/Lem9) 23:55, 4 November 2015 (CET)
 

@@ -52,7 +52,7 @@
     <cariveri> Hi. does any one know where phpmyadmin might log errors to?
     <Marc99> 5612 I suspect users of workbench and of phpMyAdmin are two distinct groups, more or less
     <Hugues_> Hum, I don't know if they are the same.
-    <Marc99> cariveri for support visit http://www.phpmyadmin.net and click on Support
+    <Marc99> cariveri for support visit https://www.phpmyadmin.net and click on Support
     <Hugues_> But the idea doesn't seem so bad.
     <Marc99> I agree with ibennetch-mobile
     <nijel> idea doesn't sound bad, but I don't see much users for this and the code will be probably quite hard to implement (given there is no documentation)
@@ -90,7 +90,7 @@
     <Marc99> https://github.com/phpmyadmin/phpmyadmin/issues/5881
     <Marc99> see my comment about it not being popular
     <zixtor> fine for me to keep open 5827
-    * ibennetch-mobile a quitté (Quit: Colloquy for iPhone - http://colloquy.mobi)
+    * ibennetch-mobile a quitté (Quit: Colloquy for iPhone - https://colloquy.mobi)
     <ibennetch> Not popular is an understatement :) Okay with me to close
     <nijel> I agree - also nobody additional has asked for this feature in almost 6 years
     <dstorm> I am fine with closing it.

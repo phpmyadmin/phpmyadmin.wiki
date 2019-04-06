@@ -1,4 +1,4 @@
-This page is for developers (and others) to discuss and plan the eventual migration to an [Model-View-Controller](http://en.wikipedia.org/wiki/Model–view–controller) or template based architecture.
+This page is for developers (and others) to discuss and plan the eventual migration to an [Model-View-Controller](https://en.wikipedia.org/wiki/Model–view–controller) or template based architecture.
 
 Obviously, such a change will require a drastic overhaul of the core code, so this is currently a long-term plan. Suggestions and discussion are welcome.
 

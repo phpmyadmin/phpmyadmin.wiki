@@ -95,7 +95,7 @@
 `mynetx: Marc9: How to convince them best—using which channel?`
 `ibennetch: yes, I'd like to go back to the book issue, Packt doesn't see the value in an update?`
 `Marc9: nijel, I have already a bunch of interface improvements collection`
-`mynetx: pepsicola1: Take a look here: `[`http://www.mkyong.com/mysql/how-to-modify-the-max_questions-resource-value-in-mysql/`](http://www.mkyong.com/mysql/how-to-modify-the-max_questions-resource-value-in-mysql/)
+`mynetx: pepsicola1: Take a look here: `[`https://www.mkyong.com/mysql/how-to-modify-the-max_questions-resource-value-in-mysql/`](https://www.mkyong.com/mysql/how-to-modify-the-max_questions-resource-value-in-mysql/)
 `Marc9: ibennetch, I am not at liberty to discuss it`
 `Marc9: ibennetch, but on their website, you can suggest a title if you want`
 `nijel: Marc9: what I meant is really just UI/client side improvements`

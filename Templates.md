@@ -112,7 +112,7 @@ Conventions for templates
     <?php echo $var; ?>
     ''. Further, the short tag *&lt;? ?&gt;* should not be used at all.
 
--   When using control structures like *if*, *while*, *for*, *foreach*, and *switch*, the 'alternative syntax' must be used, see: <http://php.net/manual/en/control-structures.alternative-syntax.php>
+-   When using control structures like *if*, *while*, *for*, *foreach*, and *switch*, the 'alternative syntax' must be used, see: <https://www.php.net/manual/en/control-structures.alternative-syntax.php>
 -   For better readability, prefer to use Inline PHP, instead of blocks of PHP, i.e. *&lt;?php //single_statement_per_block_without_semi_colon ?&gt;*
 -   When using a function, it must be explicitly passed to the template from the controller and must not be referenced directly in the template, except in case of PHP's natively supplied functions.
 

@@ -18,8 +18,6 @@ none/zip/gzip/bzip2
 
 ` $cfg['Export']['charset'] = '';`
 
-( [1](http://wiki.cihar.com/pma/Config#AvailableCharsets) legal values for preselection, takes only effect if $cfg\['AllowAnywhereRecoding'\] = true; )
-
 ### onserver
 
 `$cfg['Export']['onserver']                  = FALSE;`

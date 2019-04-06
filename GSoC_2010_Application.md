@@ -1,7 +1,7 @@
 Description
 -----------
 
-We're creating phpMyAdmin (http://www.phpmyadmin.net/), a tool written in PHP intended to handle the administration of MySQL over the Web. It supports most MySQL features and is very widely used by hosting providers.
+We're creating phpMyAdmin (https://www.phpmyadmin.net/), a tool written in PHP intended to handle the administration of MySQL over the Web. It supports most MySQL features and is very widely used by hosting providers.
 
 Main Organization License
 -------------------------

@@ -4,7 +4,7 @@ For details about participating in the Summer of Code for the phpMyAdmin project
 
 Possible mentors are listed for each idea; however, *mentors generally do not wish to help a student drafting his proposal*. You can use the phpmyadmin-devel mailing list to ask *specific questions* about these ideas.
 
-For a general reference about Refactoring, see <http://en.wikipedia.org/wiki/Refactoring>.
+For a general reference about Refactoring, see <https://en.wikipedia.org/wiki/Code_Refactoring>.
 
 On this page:
 * [Enhancements collection A](#enhancements-collection-a)

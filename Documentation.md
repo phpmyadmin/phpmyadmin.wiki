@@ -1,4 +1,4 @@
-The documentation for phpMyAdmin is written using <http://sphinx-doc.org/> and is placed in doc/ folder. To build the documentation, you need to have Sphinx installed.
+The documentation for phpMyAdmin is written using <https://sphinx-doc.org/> and is placed in doc/ folder. To build the documentation, you need to have Sphinx installed.
 
 Installing Sphinx
 -----------------
@@ -7,7 +7,7 @@ On Debian/Ubuntu system, you can install it via this command:
 
 `sudo apt-get install python-sphinx`
 
-For installation on other systems, see [Installing Sphinx](http://sphinx-doc.org/latest/install.html).
+For installation on other systems, see [Installing Sphinx](https://sphinx-doc.org/latest/install.html).
 
 Editing
 -------
@@ -35,7 +35,7 @@ The documentation is translated using Sphinx built-in localization support, howe
 
 ### Translators
 
-The documentation contains lot of [inline markup](http://sphinx-doc.org/rest.html#inline-markup), so please try to preserve that to match source. There are are also various references to other parts of the document such as `` :ref:`faq_3_3` ``, these should not be translated - the labels are kept same even for translated documents (so that external links can be used same for both of them).
+The documentation contains lot of [inline markup](https://sphinx-doc.org/rest.html#inline-markup), so please try to preserve that to match source. There are are also various references to other parts of the document such as `` :ref:`faq_3_3` ``, these should not be translated - the labels are kept same even for translated documents (so that external links can be used same for both of them).
 
 ### Updating
 

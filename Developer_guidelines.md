@@ -60,7 +60,7 @@ Coding style
 
 -   Please stick with PEAR coding style and please try to keep your code as simple as possible: beginners are using phpMyAdmin as an example application.
 -   To verify coding style you can install PHP_CodeSniffer and validate your code using `phpcs` `--standard=PMAStandard` `file.php`, see [phpMyAdmin coding standard](https://github.com/phpmyadmin/coding-standard) for more details.
--   As far as possible, we want the scripts to be HTML 5 and CSS 2 compliant on one hand, they fit the [PEAR coding standards](http://pear.php.net/manual/en/standards.php) on the other hand. Please pay attention to this.
+-   As far as possible, we want the scripts to be HTML 5 and CSS 2 compliant on one hand, they fit the [PEAR coding standards](https://pear.php.net/manual/en/standards.php) on the other hand. Please pay attention to this.
 -   The exception from PEAR coding standards is not wrapping long translated strings - it cause further complication to translators (embedded new lines in strings).
 -   Variables used for phpMyAdmin Configuration Storage should use underscores; i.e. `table_info` not `bookmarktable`.
 
@@ -68,7 +68,7 @@ Indentation
 -----------
 
 -   Use an indent of 4 spaces, with no tabs.
--   See [PEAR identation rules](http://pear.php.net/manual/en/standards.indenting.php) for more details.
+-   See [PEAR identation rules](https://pear.php.net/manual/en/standards.indenting.php) for more details.
 -   If you're using vim as an editor, tabs will automatically be converted into 4 spaces by the directive on top of each file in the phpMyAdmin codebase :
 
 ` /* vim: set expandtab sw=4 ts=4 sts=4: */`
@@ -88,7 +88,7 @@ Best practices
 -   Please enable error reporting in PHP by `error_reporting` `=` `E_ALL` in `php.ini`.
 -   Please enable showing PHP errors and warnings by the `$cfg['Error_Handler']['display']` configuration directive, see [[Config\#Error_Handler|Config#Error_Handler]].
 -   Please use gettext wrappers around all messages (`__('Some` `text')` or `_ngettext()` function). See [[Gettext for developers|Gettext_for_developers]] for more information.
--   The DBG extension ([PHP Debugger DBG](http://phpdbg.com/)) is now supported by phpMyAdmin for developers to better debug and profile their code. Please see the [configuration options](http://docs.phpmyadmin.net/en/latest/config.html#cfg_DBG) for more information.
+-   The DBG extension ([PHP Debugger DBG](http://www.php-debugger.com/)) is now supported by phpMyAdmin for developers to better debug and profile their code. Please see the [configuration options](https://docs.phpmyadmin.net/en/latest/config.html#cfg_DBG) for more information.
 -   If you want to be really helpful, write an entry for the [[ChangeLog|ChangeLog]].
 
 Join mailing list
@@ -130,7 +130,7 @@ here are some documents which apply when asking for reimbursements:
 API documentation
 -----------------
 
-All used functions and files should be described in the [phpDocumentor](http://phpdoc.org) format.
+All used functions and files should be described in the [phpDocumentor](https://phpdoc.org) format.
 
 Developer documentation can be viewed at <https://develdocs.phpmyadmin.net/>
 

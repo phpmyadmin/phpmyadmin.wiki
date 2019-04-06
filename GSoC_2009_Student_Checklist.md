@@ -17,8 +17,6 @@ If you want to participate in GSoC 2009 as a student, you should do your best to
 Links
 -----
 
--   [MySQL ideas page](http://forge.mysql.com/wiki/SummerOfCode2009Ideas)
 -   [[Our ideas page|SummerOfCode2009IdeasList]]
--   [Summer of Code 2009 site](http://socghop.appspot.com/)
 
 [[Category:Google Summer of Code 2009|Category:Google_Summer_of_Code_2009]]

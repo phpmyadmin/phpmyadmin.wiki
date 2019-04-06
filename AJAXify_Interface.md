@@ -76,7 +76,7 @@ Table Browse
 
 We can use this Jquery plugin as a solution for this issue.
 
-`    Plugin : `[`http://www.filamentgroup.com/lab/jquery_plugin_for_requesting_ajax_like_file_downloads/`](http://www.filamentgroup.com/lab/jquery_plugin_for_requesting_ajax_like_file_downloads/)
+`    Plugin : `[`https://www.filamentgroup.com/lab/jquery-plugin-for-requesting-ajax-like-file-downloads.html`](https://www.filamentgroup.com/lab/jquery-plugin-for-requesting-ajax-like-file-downloads.html)
 
 Table Structure
 ---------------

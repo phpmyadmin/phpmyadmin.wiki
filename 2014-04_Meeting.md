@@ -97,7 +97,7 @@ LinuxTag - tickets
 
 Marc has to order two free exhibitor passes for the booth personnel; names have to be given.
 
-Also, have a look at <http://www.linuxtag.org/2014/en/> to see the tickets pricing and the possibility of asking for a scholarship.
+Also, have a look at <https://www.linuxtag.org/2014/en/> to see the tickets pricing and the possibility of asking for a scholarship.
 
 --[Lem9](https://github.com/Lem9) 19:06, 2 April 2014 (CEST)
 

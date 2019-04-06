@@ -24,7 +24,7 @@ Some of our current developers and active team members started as a GSoC student
 
 ### Madhura Jayaratne
 
--   <http://madhuracj.blogspot.ca/2014/07/retrospect.html>
--   <http://madhuracj.blogspot.ca/2014/08/retrospect-continued.html>
+-   <https://madhuracj.blogspot.ca/2014/07/retrospect.html>
+-   <https://madhuracj.blogspot.ca/2014/08/retrospect-continued.html>
 
 [[Category:Google Summer of Code 2016|Category:Google_Summer_of_Code_2016]]

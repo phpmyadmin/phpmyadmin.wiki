@@ -29,7 +29,7 @@ Concept
 
 ### Refreshing/browsing
 
-Clicking on a link in the navigation frame, or clicking on a link in the breadcrumb or tabs, would reload the main pane : data, but also updating of breadcrumb and tabs, using Javascript, AJAX and/or [AHAH](http://www.xfront.com/microformats/AHAH.html) Opening a file from a direct link, or opening a link in seperate browser tab, would reload the entire html page (navigation + main)
+Clicking on a link in the navigation frame, or clicking on a link in the breadcrumb or tabs, would reload the main pane : data, but also updating of breadcrumb and tabs, using Javascript, AJAX and/or [AHAH](https://www.xfront.com/microformats/AHAH.html) Opening a file from a direct link, or opening a link in seperate browser tab, would reload the entire html page (navigation + main)
 
 Implementation
 --------------
@@ -94,7 +94,7 @@ Derives from PMA_Page and overrides some sections :
 
 #### Initial loading of a page
 
-A section_subsection.php file loads a corresponding inc.php file, creates an instance of a PMA_Page Class (using a [factory pattern](http://www.oodesign.com/factory-pattern.html)) and loads the page :
+A section_subsection.php file loads a corresponding inc.php file, creates an instance of a PMA_Page Class (using a [factory pattern](https://www.oodesign.com/factory-pattern.html)) and loads the page :
 
 `<?php`
 `require "libraries\Page.Class.php";`

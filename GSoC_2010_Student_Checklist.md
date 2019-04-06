@@ -9,7 +9,7 @@ If you want to participate in GSoC 2010 as a student, you should do your best to
     -   **Submit patches for bugs or new features, so that we can see your code before starting the GSoC project.**
 
 3.  Write good proposal.
-    -   Use the [template](http://socghop.appspot.com/gsoc/org/home/google/gsoc2010/pma)
+    -   Use the template
     -   Fill in all fields.
     -   Always remember that we choose only the best ones.
     -   Define goals of your proposal, we should see quickly what is topic of your proposal.
@@ -17,7 +17,7 @@ If you want to participate in GSoC 2010 as a student, you should do your best to
     -   Clearly define deliverables, what things you indend to deliver in mid-term evaluation and on final one.
     -   Provide time line how you expect to provide us the code and documentation.
     -   It is okay to define optional deliverables also.
-    -   Submit it to [Google Summer of Code site](http://socghop.appspot.com/) and subscribe to notifications on update of your proposal.
+    -   Submit it to [Google Summer of Code site](https://www.google-melange.com/) and subscribe to notifications on update of your proposal.
 
 4.  Show your commitment to the project.
     -   Last years we had some problems with students keep up on the work.
@@ -33,6 +33,6 @@ Links
 
 -   [[GSoC 2010 Student Guide|GSoC_2010_Student_Guide]] - what you will have to do if you are accepted
 -   [[GSoC 2010 Ideas List|GSoC_2010_Ideas_List]] - what are ideas which you might use
--   [Summer of Code site](http://socghop.appspot.com/)
+-   [Summer of Code site](https://www.google-melange.com/)
 
 [[Category:Google Summer of Code 2010|Category:Google_Summer_of_Code_2010]]

@@ -1,4 +1,4 @@
-While attending [DebConf13](http://debconf13.debconf.org/), the phpMyAdmin team will give a tutorial on how to use phpMyAdmin. The idea is to showcase a few basic functionalities, but also some hidden gems and less known features.
+While attending [DebConf13](https://debconf13.debconf.org/), the phpMyAdmin team will give a tutorial on how to use phpMyAdmin. The idea is to showcase a few basic functionalities, but also some hidden gems and less known features.
 
 The purpose of this document is to define the structure of the tutorial.
 

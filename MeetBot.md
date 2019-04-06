@@ -3,7 +3,7 @@
 We run a MeetBot instance to make handling and logging of meetings easier. 
 It is connected as pmabot on the #phpmyadmin channel on the freenode network.
 
-We use OpenStack modified copy, see http://docs.openstack.org/infra/system-config/irc.html.
+We use OpenStack modified copy, see https://docs.openstack.org/infra/system-config/irc.html.
 
 See https://irc.phpmyadmin.net/meetbot/manual.html for detailed manual.
 

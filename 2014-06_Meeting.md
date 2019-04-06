@@ -15,7 +15,7 @@ Some examples:
 -   Joomla: they mention the not-for-profit company (Open Source Matters) and a range of years
 -   Drupal: "All Drupal code is Copyright 2001 - 2012 by the original authors."
 
-According to <http://www.gnu.org/licenses/gpl-howto.en.html> the Copyright notice should be in each file; I believe we talked about this with Conservancy but I'm not sure of the outcome.
+According to <https://www.gnu.org/licenses/gpl-howto.en.html> the Copyright notice should be in each file; I believe we talked about this with Conservancy but I'm not sure of the outcome.
 
 ### Meeting
 

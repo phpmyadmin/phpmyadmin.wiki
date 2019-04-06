@@ -4,12 +4,12 @@ For details about participating to Summer of Code for the phpMyAdmin project, pl
 
 Possible mentors are listed for each idea; however, *mentors generally do not wish to help a student drafting his proposal*. You can use the phpmyadmin-devel mailing list to ask *specific questions* about these ideas.
 
-For a general reference about Refactoring, see <http://en.wikipedia.org/wiki/Refactoring>.
+For a general reference about Refactoring, see <https://en.wikipedia.org/wiki/Code_Refactoring>.
 
 Automated testing
 -----------------
 
-phpMyAdmin already has some unittests and a start has been made with [selenium](http://seleniumhq.org/) tests. We would welcome someone who could create more test cases to increase the code-coverage of the test-suite. And further set up the necessary scripts to automate this.
+phpMyAdmin already has some unittests and a start has been made with [selenium](https://www.seleniumhq.org/) tests. We would welcome someone who could create more test cases to increase the code-coverage of the test-suite. And further set up the necessary scripts to automate this.
 
 Due to large amount of refactoring which will be ongoing, the major challenge here will be to keep up with changing code and also help others with creating tests.
 
