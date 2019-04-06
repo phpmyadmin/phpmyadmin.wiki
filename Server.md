@@ -35,4 +35,4 @@ Prices are per node in same order as in VPS table.
 VPS is always smallest one that fits our requirements for storage and memory.
 
 * Hetzner server is [PX61-NVMe](https://www.hetzner.com/dedicated-rootserver/px61-nvme) - 64GB RAM, 512GB NVMe storage, Quad core Xeon CPU.
-* OVH server has [several options](https://www.ovh.com/us/dedicated-servers/all_servers.xml); price is for 32GB RAM, 2TB SATA, Xeon CPU; 64GB increases the price by about 10USD
+* OVH server has [several options](https://www.ovh.com/world/dedicated-servers/prices/); price is for 32GB RAM, 2TB SATA, Xeon CPU; 64GB increases the price by about 10USD
