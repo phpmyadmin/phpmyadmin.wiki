@@ -7,7 +7,7 @@ recently some users reported problems with unzipping their downloads, from the f
 
 ------------------------------------------------------------------------
 
-<https://sourceforge.net/forum/message.php?msg_id=4120356>
+~~/sourceforge.net/forum/message.php?msg_id=4120356~~
 
 Folks, i finally found it ! I downloaded a "UTF-8 only" version of PMA (because today UTF-8 seems to be becoming everyday more common in data encoding). Now i have downloaded and installed the "all_languages" (non UTF8-only) version of PMA 2.9.2 and... it worked immediately.
 
@@ -15,12 +15,12 @@ I still don't know why the "UTF-8 only" doesn't work, nor what differences it ha
 
 ------------------------------------------------------------------------
 
-<https://sourceforge.net/forum/message.php?msg_id=4119330> :
+~~sourceforge.net/forum/message.php?msg_id=4119330~~ :
 
 I had the same problem as Luciano, and his fix to install the "all languages" version worked for me as well.
 
 ------------------------------------------------------------------------
 
-<https://sourceforge.net/tracker/index.php?func=detail&aid=1646297&group_id=23067&atid=377409>
+<https://sourceforge.net/p/phpmyadmin/support-requests/1000/>
 
 missing file...

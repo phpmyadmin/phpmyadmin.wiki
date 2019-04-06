@@ -17,7 +17,7 @@ If you want to participate in GSoC 2010 as a student, you should do your best to
     -   Clearly define deliverables, what things you indend to deliver in mid-term evaluation and on final one.
     -   Provide time line how you expect to provide us the code and documentation.
     -   It is okay to define optional deliverables also.
-    -   Submit it to [Google Summer of Code site](https://www.google-melange.com/) and subscribe to notifications on update of your proposal.
+    -   Submit it to [Google Summer of Code site](https://www.google-melange.com/archive/) and subscribe to notifications on update of your proposal.
 
 4.  Show your commitment to the project.
     -   Last years we had some problems with students keep up on the work.
@@ -33,6 +33,6 @@ Links
 
 -   [[GSoC 2010 Student Guide|GSoC_2010_Student_Guide]] - what you will have to do if you are accepted
 -   [[GSoC 2010 Ideas List|GSoC_2010_Ideas_List]] - what are ideas which you might use
--   [Summer of Code site](https://www.google-melange.com/)
+-   [Summer of Code site](https://www.google-melange.com/archive/)
 
 [[Category:Google Summer of Code 2010|Category:Google_Summer_of_Code_2010]]

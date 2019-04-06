@@ -7,7 +7,7 @@ Contest rules
 
 The rules for the contest are simple:
 
-1.  The theme needs to be submitted to our [themes tracker](https://sourceforge.net/tracker/?atid=689412&group_id=23067&func=browse) before midnight 13th February 2011 (GMT).
+1.  The theme needs to be submitted to our themes tracker before midnight 13th February 2011 (GMT).
 2.  The theme needs to have a license compatible with GNU GPL version 2 so that it can be included in our download kit.
 3.  The theme needs to be compatible with phpMyAdmin 3.4.
 

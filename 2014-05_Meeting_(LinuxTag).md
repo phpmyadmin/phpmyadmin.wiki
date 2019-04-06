@@ -50,7 +50,7 @@ Suggestions:
 -   FOSDEM 2015
     -   Usually in February in Belgium
     -   Various tracks, we could ask for a booth
-    -   The 2014 program: <https://fosdem.org/2014/>
+    -   The 2014 program: <https://archive.fosdem.org/2014/>
 
 <!-- -->
 

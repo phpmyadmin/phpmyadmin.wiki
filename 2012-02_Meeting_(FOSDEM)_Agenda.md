@@ -28,9 +28,9 @@ We could discuss the main new features or changes for 3.6 (and beyond), and whic
 
 Not sure about the fate of this feature. Have a look at
 
--   <https://sourceforge.net/tracker/?func=detail&aid=3441511&group_id=23067&atid=377408>
--   <https://sourceforge.net/tracker/?func=detail&aid=3201932&group_id=23067&atid=377408>
--   <https://sourceforge.net/tracker/?func=detail&aid=3052078&group_id=23067&atid=377408>
+-   <https://sourceforge.net/p/phpmyadmin/bugs/3479/>
+-   <https://sourceforge.net/p/phpmyadmin/bugs/3236/>
+-   ~~sourceforge.net/tracker/?func=detail&aid=3052078&group_id=23067&atid=377408~~
 
 --[Lem9](https://github.com/Lem9) 11:25, 16 January 2012 (CET)
 

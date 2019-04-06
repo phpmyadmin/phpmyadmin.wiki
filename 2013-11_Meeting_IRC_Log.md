@@ -21,7 +21,7 @@
 `ruleant:  only a bit more hassle, when commiting, you need to add an option`
 `Marc9:  Anyway I don't think we have a choice about this, do we?`
 `ruleant:  with a pull request, the commiter has to add the signed-off-by, the reviewer has to check if the signed-off-by is there`
-`nijel:  we can publicize this using contributor guidelines on github - `[`https://github.com/blog/1184-contributing-guidelines`](https://github.com/blog/1184-contributing-guidelines)
+`nijel:  we can publicize this using contributor guidelines on github - `[`https://github.blog/2012-09-17-contributing-guidelines/`](https://github.blog/2012-09-17-contributing-guidelines/)
 `Marc9:  nijel good idea`
 `madhuracj:  Yes, it sounds more effective than having it on our web or wiki`
 `Marc9:  So, anybody against using a DCO and signing the commit?`

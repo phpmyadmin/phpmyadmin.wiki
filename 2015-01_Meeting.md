@@ -32,7 +32,7 @@ A few ideas have come up:
 -   Discussing GSoC 2015: refining and prioritizing ideas.
 -   Feature request tracker clean up: which features to accept, which to reject, and assigning some order of what is most important.
 
-The [FOSDEM schedule](https://fosdem.org/2015/schedule/) has been posted, so team members are encouraged to look now to ease finding a time for the team meeting.
+The [FOSDEM schedule](https://archive.fosdem.org/2015/schedule/) has been posted, so team members are encouraged to look now to ease finding a time for the team meeting.
 
 Technical discussions
 ---------------------

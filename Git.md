@@ -463,8 +463,8 @@ Other documentation
 
 -   Git - SVN Crash Course <https://git-scm.com/course/svn.html>
 -   github has many useful tutorials: <https://help.github.com/>
--   Git tutorial: <https://www.kernel.org/pub/software/scm/git/docs/gittutorial.html>
--   Or just check <https://git-scm.com/documentation> for more details
+-   Git tutorial: <https://git-scm.com/docs/gittutorial>
+-   Or just check <https://git-scm.com/doc> for more details
 
 There are also several free books available if you want to read more, I'd recommend ~~progit.org~~
 

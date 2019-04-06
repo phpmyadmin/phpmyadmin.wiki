@@ -1,4 +1,4 @@
-List of ideas for Google Summer of Code 2011. This list is not definite, generally any big enough thing from [feature tracker](https://sourceforge.net/tracker/?group_id=23067&atid=377411&status=1) can be accepted. Our development efforts aim towards the release of phpMyAdmin 3.5.
+List of ideas for Google Summer of Code 2011. This list is not definite, generally any big enough thing from [feature tracker](https://sourceforge.net/p/phpmyadmin/feature-requests/) can be accepted. Our development efforts aim towards the release of phpMyAdmin 3.5.
 
 For details about participating to Summer of Code for the phpMyAdmin project, please refer to our [[GSoC 2011 Applicant Guide|GSoC_2011_Applicant_Guide]].
 

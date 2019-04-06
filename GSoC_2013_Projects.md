@@ -81,7 +81,7 @@ Co-mentor: [[User:Nijel|User:Nijel]]
 
 Blog: ~~ayushchd.com/gsoc2013~~
 
-Git: <https://www.github.com/ayushchd/phpmyadmin/>
+Git: <https://github.com/ayushchd/phpmyadmin/>
 
 Proposal: <https://www.google-melange.com/archive/gsoc/2013/orgs/phpmyadmin/projects/ayushchd.html>
 

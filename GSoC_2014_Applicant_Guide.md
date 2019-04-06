@@ -23,7 +23,7 @@ More details about developing phpMyAdmin are available at <https://www.phpmyadmi
 Be familiar with the GSoC timeline
 ----------------------------------
 
-Official GSoC information is available at <https://www.google-melange.com/>. The timeline on the Google site mentions important dates, in particular:
+Official GSoC information is available at <https://www.google-melange.com/archive/>. The timeline on the Google site mentions important dates, in particular:
 
 -   10 March 2014, 19:00 UTC: students start submitting their proposal for phpMyAdmin to the Google Melange site
 -   21 March 2014, 19:00 UTC: is the deadline for student applications
