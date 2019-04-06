@@ -28,7 +28,7 @@ You can see current results here:
 -   <https://travis-ci.org/phpmyadmin/website>
 -   <https://travis-ci.org/phpmyadmin/error-reporting-server>
 
-Coveralls
+Coveralls (not used any more)
 ---------
 
 [Coveralls](https://coveralls.io/) is a tool to show testsuite coverage. For us it shows results from Travis CI.
@@ -37,6 +37,15 @@ You can see current results here:
 
 -   <https://coveralls.io/github/phpmyadmin/phpmyadmin>
 -   <https://coveralls.io/github/phpmyadmin/error-reporting-server>
+
+Codecov (currenly in use)
+---------
+
+[Codecov](https://codecov.io/) is a tool to show testsuite coverage. For us it shows results from Travis CI.
+
+You can see current results here:
+
+-   <https://codecov.io/gh/phpmyadmin/phpmyadmin>
 
 Scrutinizer
 -----------
