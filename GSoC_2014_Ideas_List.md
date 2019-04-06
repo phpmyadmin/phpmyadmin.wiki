@@ -4,7 +4,7 @@ For details about participating in the Summer of Code for the phpMyAdmin project
 
 Possible mentors are listed for each idea; however, *mentors generally do not wish to help a student drafting his proposal*. You can use the phpmyadmin-devel mailing list to ask *specific questions* about these ideas.
 
-For a general reference about Refactoring, see <http://en.wikipedia.org/wiki/Refactoring>.
+For a general reference about Refactoring, see <https://en.wikipedia.org/wiki/Code_refactoring>.
 
 Automated testing
 -----------------
@@ -87,7 +87,7 @@ In some cases, the user interface has become awkward and could use improvement. 
 Some potential tasks for the project include:
 
 -   "Browse foreign values" should be a modal dialog
-    -   <http://sourceforge.net/p/phpmyadmin/feature-requests/1487/>
+    -   <https://sourceforge.net/p/phpmyadmin/feature-requests/1487/>
 -   Support for editing binary fields in hexadecimal
     -   <https://sourceforge.net/p/phpmyadmin/feature-requests/982/>
 -   Use aliases in SQL export for tables and columns
@@ -103,7 +103,7 @@ Some potential tasks for the project include:
 -   Possibility of disabling database expansion
     -   <https://sourceforge.net/p/phpmyadmin/feature-requests/1486/>
 -   Navigation state lost on reload
-    -   <http://sourceforge.net/p/phpmyadmin/feature-requests/1426/>
+    -   <https://sourceforge.net/p/phpmyadmin/feature-requests/1426/>
 -   Improved notification when attempting to insert invalid data \[for instance, when using the AES_ENCRYPT() function on a varchar(5) column\]. This would require PMA have knowledge of which functions map to which column types.
 
 Mentor: [[User: ibennetch|User:_ibennetch]]
