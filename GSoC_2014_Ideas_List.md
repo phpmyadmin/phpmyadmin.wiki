@@ -9,7 +9,7 @@ For a general reference about Refactoring, see <http://en.wikipedia.org/wiki/Ref
 Automated testing
 -----------------
 
-phpMyAdmin already has some unittests and a start has been made with [selenium](http://seleniumhq.org/) tests. We would welcome someone who could create more test cases to increase the [code-coverage](http://ci.phpmyadmin.net/job/phpMyAdmin/cloverphp) of the test-suite and further set up the necessary scripts to automate this.
+phpMyAdmin already has some unittests and a start has been made with [selenium](https://www.seleniumhq.org/) tests. We would welcome someone who could create more test cases to increase the code-coverage of the test-suite and further set up the necessary scripts to automate this.
 
 If you want to get started with something, look at incomplete tests in our testsuite and try to make them work.
 
@@ -131,8 +131,8 @@ It must be possible to examine a database's structure and propose changes that w
 
 More details at:
 
--   <http://www.alvechurchdata.co.uk/hints-and-tips/softnorm.html>
--   <http://en.wikipedia.org/wiki/Database_normalization>
+-   <https://www.alvechurchdata.co.uk/hints-and-tips/softnorm.html>
+-   <https://en.wikipedia.org/wiki/Database_normalization>
 -   <https://sourceforge.net/p/phpmyadmin/feature-requests/345/>
 
 Note that the principle of normalization is not universally accepted, see for example <http://lambda-the-ultimate.org/node/3762>.
