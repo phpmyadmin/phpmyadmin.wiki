@@ -1,4 +1,4 @@
-This page lists all Google Summer of Code 2014 projects at phpMyAdmin. You can follow the progress on aggregated feed at <http://planet.phpmyadmin.net/>.
+This page lists all Google Summer of Code 2014 projects at phpMyAdmin. You can follow the progress on aggregated feed at <https://planet.phpmyadmin.net/>.
 
 Interface Improvements - Ashutosh
 ---------------------------------
@@ -9,11 +9,11 @@ Student: **Ashutosh Dhundhara**
 
 Mentor: [[User:Lem9|User:Lem9]]
 
-Blog: <http://ashutoshdhundhara.wordpress.com/>
+Blog: <https://ashutoshdhundhara.wordpress.com/>
 
 Git: <https://github.com/ashutoshdhundhara/phpmyadmin>
 
-Proposal: <http://www.google-melange.com/gsoc/proposal/review/org/google/gsoc2014/ashutoshdhundhara/5629499534213120>
+Proposal: <https://www.google-melange.com/archive/gsoc/2014/orgs/phpmyadmin/projects/ashutoshdhundhara.html>
 
 User interface enhancements - Chirayu
 -------------------------------------
@@ -28,7 +28,7 @@ Blog: <https://chirayuchiripal.wordpress.com/>
 
 Git: <https://github.com/D-storm>
 
-Proposal: <http://www.google-melange.com/gsoc/proposal/review/org/google/gsoc2014/dstorm/5629499534213120>
+Proposal: <https://www.google-melange.com/archive/gsoc/2014/orgs/phpmyadmin/projects/dstorm.html>
 
 Alternate Link to Proposal: [[User Interface Enhancements|User:ChirayuChiripal/GSOC_2014_Proposal]]
 
@@ -41,11 +41,11 @@ Student: **Dhananjay Nakrani**
 
 Mentor: [[User:Nijel|User:Nijel]]
 
-Blog: <http://dhananjay92.wordpress.com/>
+Blog: <https://dhananjay92.wordpress.com/>
 
 Git: <https://github.com/dhananjay92/>
 
-Proposal: <http://www.google-melange.com/gsoc/proposal/review/org/google/gsoc2014/dhananjay92/5629499534213120>
+Proposal: <https://www.google-melange.com/archive/gsoc/2014/orgs/phpmyadmin/projects/dhananjay92.html>
 
 SQL Query Console - Edward
 --------------------------
@@ -56,11 +56,11 @@ Student: **Edward Cheng**
 
 Mentor: [[User:Nijel|User:Nijel]]
 
-Blog: <http://www.priedw.tk/>
+Blog: ~~www . priedw.tk~~
 
 Git: <https://github.com/whalewatching/phpmyadmin>
 
-Proposal: <http://www.google-melange.com/gsoc/proposal/review/org/google/gsoc2014/edwardcheng/5685265389584384>
+Proposal: <https://www.google-melange.com/archive/gsoc/2014/orgs/phpmyadmin/projects/edwardcheng.html>
 
 Structure Tools - Smita
 -----------------------
@@ -71,11 +71,11 @@ Student: **Smita Kumari**
 
 Mentor: [[User:Lem9|User:Lem9]]
 
-Blog: <http://smita786.blogspot.com/>
+Blog: <https://smita786.blogspot.com/>
 
 Git: <https://github.com/smita786/phpmyadmin>
 
-Proposal: <http://www.google-melange.com/gsoc/proposal/review/org/google/gsoc2014/smita786/5649050225344512>
+Proposal: <https://www.google-melange.com/archive/gsoc/2014/orgs/phpmyadmin/projects/smita786.html>
 
 Refactoring: Designer/schema integration - Yashodha
 ---------------------------------------------------
@@ -90,6 +90,6 @@ Blog:
 
 Git: <https://github.com/kb-yashodha/phpmyadmin>
 
-Proposal: <http://www.google-melange.com/gsoc/proposal/review/org/google/gsoc2014/kbyashodha/5629499534213120>
+Proposal: <https://www.google-melange.com/archive/gsoc/2014/orgs/phpmyadmin/projects/kbyashodha.html>
 
 [[Category:Google Summer of Code 2014|Category:Google_Summer_of_Code_2014]]
