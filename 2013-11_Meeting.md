@@ -5,14 +5,14 @@ DCO and Signed-Off-By when committing
 
 ### Agenda
 
-A transition to 'GPLv2 and later' is planned. To smooth the process, it could be useful, to start annotating new commits as already being GPLv2+. We could use the system used by the kernel developers, implementing a Developer Certificate Of Origin (DCO, see fe. [kernel DCO](http://elinux.org/Developer_Certificate_Of_Origin)) that mentions that a commit is released under GPLv2+ and adding Signed-Off-By to the commit to acknowledge this.
+A transition to 'GPLv2 and later' is planned. To smooth the process, it could be useful, to start annotating new commits as already being GPLv2+. We could use the system used by the kernel developers, implementing a Developer Certificate Of Origin (DCO, see fe. [kernel DCO](https://elinux.org/Developer_Certificate_Of_Origin)) that mentions that a commit is released under GPLv2+ and adding Signed-Off-By to the commit to acknowledge this.
 
 --[Ruleant](https://github.com/Ruleant) 23:26, 10 October 2013 (CEST)
 
 ### Meeting
 
 -   We'll ask the Conservancy to prepare a DCO; Dieter is willing to help them
--   When it's ready, we'll add a CONTRIBUTING file at the root directory, so that Github can show it to contributors (see <https://github.com/blog/1184-contributing-guidelines>)
+-   When it's ready, we'll add a CONTRIBUTING file at the root directory, so that Github can show it to contributors (see <https://github.blog/2012-09-17-contributing-guidelines/>)
 -   At some point, all contributors will need to add Signed-Off-By to their commits
 
 preparing for GSoC 2014
@@ -29,7 +29,7 @@ In preparation for GSoC 2014, we would need some ideas on the [[GSoC 2014 Ideas 
 -   We mention the importance of a strong ideas list to be chosen as an org
 -   For 2014 we will aim for five students so let's try to have at least eight ideas
 -   A good place to start is to go through the RFE list, but we could do a collective brainstorming session
--   The list should be ready by Feb 14 (see <http://www.google-melange.com/gsoc/events/google/gsoc2014>) but let's be proactive
+-   The list should be ready by Feb 14 (see ~~www . google-melange.com/gsoc/events/google/gsoc2014~~) but let's be proactive
 
 Trademarks
 ----------
