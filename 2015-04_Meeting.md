@@ -112,7 +112,7 @@ RFE-1628 need "display binary as hex/string" option in Settings UI
 
 -   <https://sourceforge.net/p/phpmyadmin/feature-requests/1628/>
 
--- [ChirayuChiripal](https://github.com/ChirayuChiripal) 22:41, 2 April 2015 (CEST)
+-- [ChirayuChiripal](https://github.com/D-storm) 22:41, 2 April 2015 (CEST)
 
 ### Meeting
 

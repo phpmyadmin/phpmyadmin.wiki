@@ -41,7 +41,7 @@ Links:
 
 \[1\] : <https://wiki.phpmyadmin.net/pma/Requirements>
 
---[Bansod_deven](https://github.com/Bansod_deven) 11:37 AM, 12 March 2016 (CET)
+--[Bansod_deven](https://github.com/devenbansod) 11:37 AM, 12 March 2016 (CET)
 
 ### Meeting
 

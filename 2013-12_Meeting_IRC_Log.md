@@ -15,7 +15,7 @@
 `Marc9: So, probably due to the new 4.0 URLs, it no longer works. Do we still feel that it's an important feature?`
 `ibennetch: I do think it's worth having`
 `chanaka777: Yes, me too`
-`nijel: simply if db/table was set, the proper content was loaded: `[`https://github.com/phpmyadmin/phpmyadmin/blob/QA_3_5/index.php#L49`](https://github.com/phpmyadmin/phpmyadmin/blob/QA_3_5/index.php#L49)
+`nijel: simply if db/table was set, the proper content was loaded: `[`github.com/phpmyadmin/phpmyadmin/blob/QA_3_5/index.php#L49`](github.com/phpmyadmin/phpmyadmin/blob/QA_3_5/index.php#L49)
 `nijel: I also think it's useful`
 `mynetx: Question being, how to fix it?`
 `nijel: I think setting target using similar logic would work - `[`https://github.com/phpmyadmin/phpmyadmin/blob/master/index.php#L36`](https://github.com/phpmyadmin/phpmyadmin/blob/master/index.php#L36)

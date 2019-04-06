@@ -15,7 +15,7 @@ There are some widely spread mistakes which you should avoid:
 Gettext in phpMyAdmin
 ---------------------
 
-Because of problems with native gettext implementation (see [[below|#Why_not_to_use_native_Gettext_in_PHP]]) phpMyAdmin uses an embedded copy of the [php-gettext](https://launchpad.net/php-gettext/) library.
+Because of problems with native gettext implementation (see [below](#why-not-to-use-native-gettext-in-php)) phpMyAdmin uses an embedded copy of the [php-gettext](https://launchpad.net/php-gettext/) library.
 
 In contrast to standard gettext, all calls have an extra underscore at the beginning. So the most important function for you is `__()` (yes, two underscores), which returns the translated version of a string (this is same as [function gettext in PHP](https://www.php.net/manual/en/function.gettext.php)). For example:
 

@@ -58,7 +58,7 @@ Mentor: [[User:Nijel|User:Nijel]]
 
 Blog: ~~www . priedw.tk~~
 
-Git: <https://github.com/whalewatching/phpmyadmin>
+Git: ~~github.com/whalewatching/phpmyadmin~~
 
 Proposal: <https://www.google-melange.com/archive/gsoc/2014/orgs/phpmyadmin/projects/edwardcheng.html>
 

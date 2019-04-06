@@ -26,7 +26,7 @@ Mentor: [[User:Lem9|User:Lem9]]
 
 Blog: <https://dan.ungureanu.me/gsoc-2015/>
 
-Git: <https://github.com/udan11/phpmyadmin>
+Git: ~~github.com/udan11/phpmyadmin~~
 
 Proposal: <https://www.google-melange.com/archive/gsoc/2015/orgs/phpmyadmin/projects/udan11.html>
 

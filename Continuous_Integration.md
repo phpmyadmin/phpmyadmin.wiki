@@ -35,8 +35,8 @@ Coveralls
 
 You can see current results here:
 
--   <https://coveralls.io/r/phpmyadmin/phpmyadmin>
--   <https://coveralls.io/r/phpmyadmin/error-reporting-server>
+-   <https://coveralls.io/github/phpmyadmin/phpmyadmin>
+-   <https://coveralls.io/github/phpmyadmin/error-reporting-server>
 
 Scrutinizer
 -----------

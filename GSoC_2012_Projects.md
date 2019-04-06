@@ -28,7 +28,7 @@ Mentor: [[User:Nijel|User:Nijel]]
 
 Blog: <https://alexukf.wordpress.com>
 
-Git: <https://github.com/alexukf/phpmyadmin/tree/plugins-and-OOP>
+Git: <https://github.com/amarin15/phpmyadmin/tree/plugins-and-OOP>
 
 Proposal: <https://www.google-melange.com/archive/gsoc/2012/orgs/phpmyadmin/projects/alexukf.html>
 

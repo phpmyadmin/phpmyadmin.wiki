@@ -111,7 +111,7 @@ Mentor: [[User:Lem9|User:Lem9]]
 
 Blog: <https://xmujay.wordpress.com/>
 
-Git: <https://github.com/xmujay/phpmyadmin.git>
+Git: <https://github.com/xmujay/phpmyadmin>
 
 Proposal: <https://www.google-melange.com/archive/gsoc/2013/orgs/phpmyadmin/projects/xmujay.html>
 

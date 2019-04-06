@@ -33,7 +33,7 @@ Users mailing list
 
 ### Agenda
 
-When we moved support to Stackoverflow (Sept 2013), we decided to keep the users list as a reference (https://sourceforge.net/p/phpmyadmin/mailman/phpmyadmin-users), but I suggest to delete it. I made an experiment by Googling for strings present on old threads of this list, and they are found in archives external to SourceForge.
+When we moved support to Stackoverflow (Sept 2013), we decided to keep the users list as a reference (~~sourceforge . net/p/phpmyadmin/mailman/phpmyadmin-users~~), but I suggest to delete it. I made an experiment by Googling for strings present on old threads of this list, and they are found in archives external to SourceForge.
 
 This list receives subscription requests to which we reply that the list is closed.
 

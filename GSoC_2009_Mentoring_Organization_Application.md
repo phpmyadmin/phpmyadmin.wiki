@@ -11,7 +11,7 @@ We would like to attract more developers to our team and bring new exciting feat
 
 ### What is the main public mailing list for your group?
 
-<https://lists.sourceforge.net/mailman/listinfo/phpmyadmin-users>
+<https://lists.phpmyadmin.net/mailman/listinfo/developers>
 
 ### What is the main IRC channel for your organization?
 
