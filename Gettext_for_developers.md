@@ -17,7 +17,7 @@ Gettext in phpMyAdmin
 
 Because of problems with native gettext implementation (see [[below|#Why_not_to_use_native_Gettext_in_PHP]]) phpMyAdmin uses an embedded copy of the [php-gettext](https://launchpad.net/php-gettext/) library.
 
-In contrast to standard gettext, all calls have an extra underscore at the beginning. So the most important function for you is `__()` (yes, two underscores), which returns the translated version of a string (this is same as [function gettext in PHP](http://cz.php.net/manual/en/function.gettext.php)). For example:
+In contrast to standard gettext, all calls have an extra underscore at the beginning. So the most important function for you is `__()` (yes, two underscores), which returns the translated version of a string (this is same as [function gettext in PHP](https://www.php.net/manual/en/function.gettext.php)). For example:
 
 ``` php
 echo __('This is a message');
@@ -32,7 +32,7 @@ Gettext also allows to get proper plurals in all languages. To use this, you nee
 printf(_ngettext('%d row', '%d rows', $rows), $rows);
 ```
 
-Which will return a properly localized string based on the value of $rows (different languages have different and sometimes quite complex rules for plurals). See [ngettext documentation](http://php.net/ngettext) for more details.
+Which will return a properly localized string based on the value of $rows (different languages have different and sometimes quite complex rules for plurals). See [ngettext documentation](https://www.php.net/ngettext) for more details.
 
 ### Comments for translators
 
