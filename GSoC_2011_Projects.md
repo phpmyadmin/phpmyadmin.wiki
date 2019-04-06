@@ -1,4 +1,4 @@
-This page lists all Google Summer of Code 2011 projects at phpMyAdmin. You can follow the progress on aggregated feed at <http://planet.phpmyadmin.net/>.
+This page lists all Google Summer of Code 2011 projects at phpMyAdmin. You can follow the progress on aggregated feed at <https://planet.phpmyadmin.net/>.
 
 OpenGIS support for phpMyAdmin
 ------------------------------
@@ -9,13 +9,13 @@ Student: **Madhura Jayaratne**
 
 Mentor: [[User:Nijel|User:Nijel]]
 
-Blog: <http://madhuracj.blogspot.com/>
+Blog: <https://madhuracj.blogspot.com/>
 
-Git: <http://repo.or.cz/w/phpmyadmin/madhuracj.git>
+Git: <https://repo.or.cz/w/phpmyadmin/madhuracj.git>
 
-Proposal: <http://www.google-melange.com/gsoc/proposal/review/google/gsoc2011/madhura_cj/1>
+Proposal: <https://www.google-melange.com/archive/gsoc/2011/orgs/phpmyadmin/projects/madhura_cj.html>
 
-Demo: <http://demo.phpmyadmin.net/gsoc-madhura>
+Demo: ~~demo.phpmyadmin.net/gsoc-madhura~~
 
 Zoom-search
 -----------
@@ -26,13 +26,13 @@ Student: **Ammar Yasir**
 
 Mentor: [[User:Lem9|User:Lem9]]
 
-Blog: <http://ammaryasirr.blogspot.com/>
+Blog: <https://ammaryasirr.blogspot.com/>
 
-Git: <http://repo.or.cz/w/phpmyadmin/ammaryasirr.git>
+Git: <https://repo.or.cz/w/phpmyadmin/ammaryasirr.git>
 
-Proposal: <http://www.google-melange.com/gsoc/proposal/review/google/gsoc2011/ammar_yasir/1>
+Proposal: <https://www.google-melange.com/archive/gsoc/2011/orgs/phpmyadmin/projects/ammar_yasir.html>
 
-Demo: <http://demo.phpmyadmin.net/gsoc-ammar>
+Demo: ~~demo.phpmyadmin.net/gsoc-ammar~~
 
 Browse-mode Improvements ++
 ---------------------------
@@ -43,13 +43,13 @@ Student: **Aris Feryanto**
 
 Mentor: [[User:Lem9|User:Lem9]]
 
-Blog: <http://arispma.wordpress.com/>
+Blog: <https://arispma.wordpress.com/>
 
-Git: <http://repo.or.cz/w/phpmyadmin/arisferyanto.git>
+Git: <https://repo.or.cz/w/phpmyadmin/arisferyanto.git>
 
-Proposal: <http://www.google-melange.com/gsoc/proposal/review/google/gsoc2011/arisferyanto/1>
+Proposal: <https://www.google-melange.com/archive/gsoc/2011/orgs/phpmyadmin/projects/arisferyanto.html>
 
-Demo: <http://demo.phpmyadmin.net/gsoc-aris>
+Demo: ~~demo.phpmyadmin.net/gsoc-aris~~
 
 Drizzle support
 ---------------
@@ -62,11 +62,11 @@ Mentor: [[User:Ruleant|User:Ruleant]]
 
 Blog: <http://crackpl.eu/blog/>
 
-Git: <http://repo.or.cz/w/phpmyadmin/crack.git>
+Git: <https://repo.or.cz/w/phpmyadmin/crack.git>
 
-Proposal: <http://www.google-melange.com/gsoc/proposal/review/google/gsoc2011/pprzybylski/1>
+Proposal: <https://www.google-melange.com/archive/gsoc/2011/orgs/phpmyadmin/projects/pprzybylski.html>
 
-Demo: <http://demo.phpmyadmin.net/gsoc-piotr>
+Demo: ~~demo.phpmyadmin.net/gsoc-piotr~~
 
 AJAXify phpMyAdmin Interface
 ----------------------------
@@ -77,13 +77,13 @@ Student: **Thilanka Kaushalya**
 
 Mentor: [[User:Lem9|User:Lem9]]
 
-Blog: <http://coders-view.blogspot.com/>
+Blog: <https://coders-view.blogspot.com/>
 
-Git: <http://repo.or.cz/w/phpmyadmin/thilanka.git>
+Git: <https://repo.or.cz/w/phpmyadmin/thilanka.git>
 
-Proposal: <http://www.google-melange.com/gsoc/proposal/review/google/gsoc2011/lgtkaushalya/1>
+Proposal: <https://www.google-melange.com/archive/gsoc/2011/orgs/phpmyadmin/projects/lgtkaushalya.html>
 
-Demo: <http://demo.phpmyadmin.net/gsoc-thilanka>
+Demo: ~~demo.phpmyadmin.net/gsoc-thilanka~~
 
 Support for Procedures: Creating a user friendly interface for the manipulation of routines, triggers and events in phpMyAdmin
 ------------------------------------------------------------------------------------------------------------------------------
@@ -94,13 +94,13 @@ Student: **Rouslan Placella**
 
 Mentor: [[User:Nijel|User:Nijel]]
 
-Blog: <http://roccivic.blogspot.com/>
+Blog: ~~roccivic.blogspot.com~~
 
-Git: <http://repo.or.cz/w/phpmyadmin/roccivic.git>
+Git: <https://repo.or.cz/w/phpmyadmin/roccivic.git>
 
-Proposal: <http://www.google-melange.com/gsoc/proposal/review/google/gsoc2011/roccivic/1>
+Proposal: <https://www.google-melange.com/archive/gsoc/2011/orgs/phpmyadmin/projects/roccivic.html>
 
-Demo: <http://demo.phpmyadmin.net/gsoc-rouslan>
+Demo: ~~demo.phpmyadmin.net/gsoc-rouslan~~
 
 Query statistics & charts for the status page
 ---------------------------------------------
@@ -111,13 +111,13 @@ Student: **Tyron Madlener**
 
 Mentor: [[User:Nijel|User:Nijel]]
 
-Blog: <http://tyronx.blogspot.com/>
+Blog: <https://tyronx.blogspot.com/>
 
-Git: <http://repo.or.cz/w/phpmyadmin/tyronm.git>
+Git: <https://repo.or.cz/w/phpmyadmin/tyronm.git>
 
-Proposal: <http://www.google-melange.com/gsoc/proposal/review/google/gsoc2011/tyron/1>
+Proposal: <https://www.google-melange.com/archive/gsoc/2011/orgs/phpmyadmin/projects/tyron.html>
 
-Demo: <http://demo.phpmyadmin.net/gsoc-tyron>
+Demo: ~~demo.phpmyadmin.net/gsoc-tyron~~
 
 phpMyAdmin Automated Testing
 ----------------------------
@@ -130,10 +130,10 @@ Mentor: [[User:Helmo|User:Helmo]]
 
 Blog: <http://zsv.org.ua/>
 
-Git: <https://gitorious.org/phpmyadmin>
+Git: ~~gitorious.org/phpmyadmin~~
 
-Proposal: <http://www.google-melange.com/gsoc/proposal/review/google/gsoc2011/zarubin/1>
+Proposal: ~~https://www.google-melange.com/archive/gsoc/2011/orgs/phpmyadmin/projects/zarubin.html~~
 
-Demo: <http://demo.phpmyadmin.net/gsoc-zarubin>
+Demo: ~~demo.phpmyadmin.net/gsoc-zarubin~~
 
 [[Category:Google Summer of Code 2011|Category:Google_Summer_of_Code_2011]]
