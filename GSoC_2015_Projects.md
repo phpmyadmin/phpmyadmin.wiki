@@ -74,7 +74,7 @@ Student: **Deven Bansod**
 
 Mentor: [[User:Ibennetch|User:Ibennetch]]
 
-Blog: <http://devenbansod.wordpress.com/>
+Blog: <https://devenbansod.wordpress.com/>
 
 Git: <https://github.com/devenbansod/phpmyadmin>
 
