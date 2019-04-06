@@ -132,7 +132,7 @@ Blog: <http://zsv.org.ua/>
 
 Git: ~~gitorious.org/phpmyadmin~~
 
-Proposal: ~~https://www.google-melange.com/archive/gsoc/2011/orgs/phpmyadmin/projects/zarubin.html~~
+Proposal: ~~www . google-melange.com/archive/gsoc/2011/orgs/phpmyadmin/projects/zarubin.html~~
 
 Demo: ~~demo.phpmyadmin.net/gsoc-zarubin~~
 
