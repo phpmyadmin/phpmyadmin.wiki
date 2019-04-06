@@ -1,4 +1,4 @@
-This page lists all Google Summer of Code 2013 projects at phpMyAdmin. You can follow the progress on aggregated feed at <http://planet.phpmyadmin.net/>.
+This page lists all Google Summer of Code 2013 projects at phpMyAdmin. You can follow the progress on aggregated feed at <https://planet.phpmyadmin.net/>.
 
 AJAX error reporting
 --------------------
@@ -11,14 +11,14 @@ Mentor: [[User:Roccivic|User:Roccivic]]
 
 Co-mentor: [[User:Ruleant|User:Ruleant]]
 
-Blog: <http://m0hamedashraf.wordpress.com/>
+Blog: <https://m0hamedashraf.wordpress.com/>
 
 Git:
 
 -   <https://github.com/m0hamed/phpmyadmin> (client side)
 -   <https://github.com/m0hamed/phpmyadmin-error-reporting-server> (server side)
 
-Proposal: <https://www.google-melange.com/gsoc/proposal/review/google/gsoc2013/m0hamed/16001>
+Proposal: <https://www.google-melange.com/archive/gsoc/2013/orgs/phpmyadmin/projects/m0hamed.html>
 
 Updated Schedule:
 
@@ -52,11 +52,11 @@ Student: **Adam Kang**
 
 Mentor: [[User:Nijel|User:Nijel]]
 
-Blog: <http://adamgsoc.blogspot.com/>
+Blog: <https://adamgsoc.blogspot.com/>
 
 Git: <https://github.com/adamgsoc2013>
 
-Proposal: <https://www.google-melange.com/gsoc/proposal/review/google/gsoc2013/adam_kang/1>
+Proposal: <https://www.google-melange.com/archive/gsoc/2013/orgs/phpmyadmin/projects/adam_kang.html>
 
 Automated Testing - Ayush
 -------------------------
@@ -79,11 +79,11 @@ Mentor: [[User:Madhuracj|User:Madhuracj]]
 
 Co-mentor: [[User:Nijel|User:Nijel]]
 
-Blog: <http://www.ayushchd.com/gsoc2013/>
+Blog: ~~ayushchd.com/gsoc2013~~
 
 Git: <http://www.github.com/ayushchd/phpmyadmin/>
 
-Proposal: <https://www.google-melange.com/gsoc/proposal/review/google/gsoc2013/ayushchd/1>
+Proposal: <https://www.google-melange.com/archive/gsoc/2013/orgs/phpmyadmin/projects/ayushchd.html>
 
 Interface improvements
 ----------------------
@@ -94,11 +94,11 @@ Student: **Kasun Chathuranga**
 
 Mentor: [[User:Ibennetch|User:Ibennetch]]
 
-Blog: <http://kasunstechblog.blogspot.com/>
+Blog: <https://kasunstechblog.blogspot.com/>
 
 Git: <https://github.com/kasunchathuranga/phpmyadmin>
 
-Proposal: <https://www.google-melange.com/gsoc/proposal/review/google/gsoc2013/kasunchathu/1>
+Proposal: <https://www.google-melange.com/archive/gsoc/2013/orgs/phpmyadmin/projects/kasunchathu.html>
 
 Re-factoring: server view
 -------------------------
@@ -109,11 +109,11 @@ Student: **Bin Zu**
 
 Mentor: [[User:Lem9|User:Lem9]]
 
-Blog: <http://xmujay.wordpress.com/>
+Blog: <https://xmujay.wordpress.com/>
 
 Git: <https://github.com/xmujay/phpmyadmin.git>
 
-Proposal: <https://www.google-melange.com/gsoc/proposal/review/google/gsoc2013/xmujay/27004>
+Proposal: <https://www.google-melange.com/archive/gsoc/2013/orgs/phpmyadmin/projects/xmujay.html>
 
 Updated schedule:
 
@@ -155,7 +155,7 @@ Updated schedule:
 
 <!-- -->
 
--   Sept 16 - Sept 23: Buffers & Some other refator & Final evaluations
+-   Sept 16 - Sept 23: Buffers & Some other refactor & Final evaluations
 
 Refactoring: SQL Executor, Column's Structure Manipulation
 ----------------------------------------------------------
@@ -166,10 +166,10 @@ Student: **Supun Nakandala**
 
 Mentor: [[User:Lem9|User:Lem9]]
 
-Blog: <http://scnakandala.blogspot.com/>
+Blog: <https://scnakandala.blogspot.com/>
 
 Git: <https://github.com/scnakandala/phpmyadmin.git>
 
-Proposal: <https://www.google-melange.com/gsoc/proposal/review/google/gsoc2013/scnakandala/1>
+Proposal: <https://www.google-melange.com/archive/gsoc/2013/orgs/phpmyadmin/projects/scnakandala.html>
 
 [[Category:Google Summer of Code 2013|Category:Google_Summer_of_Code_2013]]
