@@ -1,7 +1,7 @@
-In [[phpMyAdmin|phpMyAdmin]] you can keep a history log of executed [[SQL|SQL]] statements called **SQL history**. This requires you set up [[pmadb|pmadb]].
+In [[phpMyAdmin|phpMyAdmin]] you can keep a history log of executed [[SQL|SQL]] statements called **SQL history**. This requires you set up pmadb.
 
-Requires: [[Config\#pmadb|Config#pmadb]], [[Config\#history|Config#history]]
+Requires: [pmadb](https://docs.phpmyadmin.net/en/latest/config.html#cfg_Servers_pmadb), [history](https://docs.phpmyadmin.net/en/latest/config.html#cfg_Servers_history)
 
-See also: [[Config\#QueryHistoryDB|Config#QueryHistoryDB]], [[Config\#QueryWindowDefTab|Config#QueryWindowDefTab]], [[Config\#QueryHistoryMax|Config#QueryHistoryMax]]
+See also: [QueryHistoryDB](https://docs.phpmyadmin.net/en/latest/config.html#cfg_QueryHistoryDB), [QueryHistoryMax](https://docs.phpmyadmin.net/en/latest/config.html#cfg_QueryHistoryMax)
 
 [[Category:Feature|Category:Feature]]

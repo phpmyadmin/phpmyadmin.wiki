@@ -1,19 +1,19 @@
 You can test any action on current [[phpMyAdmin|phpMyAdmin]] versions on our demo servers.
 
-You have full control over MySQL. Log in as **`root`** without a password (all released themes are available). You can [[support this server by donating|PmaWiki:Site_support#Wiki_and_demo_server_donations]]. You can play with MySQL example databases on this server.
+You have full control over MySQL. Log in as **`root`** without a password (all released themes are available). You can [support this server by donating](https://www.phpmyadmin.net/donate/). You can play with MySQL example databases on this server.
 
 Official demos
 --------------
 
 -   <https://demo.phpmyadmin.net/> - demos overview
 -   [[config authentication|auth_types#config]], no need to login
-    -   <https://demo.phpmyadmin.net/master-config/> - latest development version ([[master|master]])
-    -   <https://demo.phpmyadmin.net/master-config-nopmadb/> - latest development version ([[master|master]]) without [[pmadb|pmadb]]
+    -   <https://demo.phpmyadmin.net/master-config/> - latest development version ([master](https://github.com/phpmyadmin/phpmyadmin/branches))
+    -   <https://demo.phpmyadmin.net/master-config-nopmadb/> - latest development version ([master](https://github.com/phpmyadmin/phpmyadmin/branches)) without [pmadb](https://docs.phpmyadmin.net/en/latest/config.html#cfg_Servers_pmadb)
 -   [[cookie authentication|auth_types#cookie]], login as `root` with empty password (or any user you create).
-    -   <https://demo.phpmyadmin.net/master/> - latest development version ([[master|master]])
+    -   <https://demo.phpmyadmin.net/master/> - latest development version ([master](https://github.com/phpmyadmin/phpmyadmin/branches))
     -   <https://demo.phpmyadmin.net/STABLE/> - latest released stable version
 -   [[http authentication|auth_types#http]], login as `root` with empty password (or any user you create).
-    -   <https://demo.phpmyadmin.net/master-http/> - latest development version ([[master|master]])
+    -   <https://demo.phpmyadmin.net/master-http/> - latest development version ([master](https://github.com/phpmyadmin/phpmyadmin/branches))
 
 Technical details
 -----------------
