@@ -58,15 +58,16 @@ First you need to update your installed plug-ins. Go to the Plugin Manager <http
 
 Then you need to install additional plugins for Jenkins
 
--   Git plugin (to get sources from git repo) [1](https://wiki.jenkins-ci.org/display/JENKINS/Git+Plugin)
--   Clover or Clover PHP Plugin (for processing PHPUnit logs) [2](https://wiki.jenkins-ci.org/display/JENKINS/Clover+Plugin), [3](https://wiki.jenkins-ci.org/display/JENKINS/Clover+PHP+Plugin)
--   HTML Publisher Plugin (for publishing PHPUnit html reports) [4](https://wiki.jenkins-ci.org/display/JENKINS/HTML+Publisher+Plugin)
--   Checkstyle Plugin (for processing PHP_CodeSniffer logs) [5](https://wiki.jenkins-ci.org/display/JENKINS/Checkstyle+Plugin)
--   Violations (for processing checkstyle and pmd logs) [6](https://wiki.jenkins-ci.org/display/JENKINS/Violations)
--   PMD Plugin (for processing pmd logs) [7](https://wiki.jenkins-ci.org/display/JENKINS/PMD+Plugin)
--   DRY Plugin (for processing phpcpd logs) [8](https://wiki.jenkins-ci.org/display/JENKINS/DRY+Plugin)
--   JDepend Plugin (for processing PHP_Depend logs) [9](https://wiki.jenkins-ci.org/display/JENKINS/JDepend+Plugin)
--   xUnit Plugin (for processing phpunit logs in junit format) [10](https://wiki.jenkins-ci.org/display/JENKINS/xUnit+Plugin)
+-   Git plugin (to get sources from git repo) [1](https://wiki.jenkins.io/display/JENKINS/Git+Plugin)
+-   Clover or Clover PHP Plugin (for processing PHPUnit logs) [2](https://wiki.jenkins.io/display/JENKINS/Clover+Plugin), [3](https://wiki.jenkins.io/display/JENKINS/Clover+PHP+Plugin)
+-   HTML Publisher Plugin (for publishing PHPUnit html reports) [4](https://wiki.jenkins.io/display/JENKINS/HTML+Publisher+Plugin)
+-   Checkstyle Plugin (for processing PHP_CodeSniffer logs) [5](https://wiki.jenkins.io/display/JENKINS/Checkstyle+Plugin)
+
+-   Violations (for processing checkstyle and pmd logs) [6](https://wiki.jenkins.io/display/JENKINS/Violations)
+-   PMD Plugin (for processing pmd logs) [7](https://wiki.jenkins.io/display/JENKINS/PMD+Plugin)
+-   DRY Plugin (for processing phpcpd logs) [8](https://wiki.jenkins.io/display/JENKINS/DRY+Plugin)
+-   JDepend Plugin (for processing PHP_Depend logs) [9](https://wiki.jenkins.io/display/JENKINS/JDepend+Plugin)
+-   xUnit Plugin (for processing phpunit logs in junit format) [10](https://wiki.jenkins.io/display/JENKINS/xUnit+Plugin)
 
 You can install this plugins using Jenkins web interface
 
