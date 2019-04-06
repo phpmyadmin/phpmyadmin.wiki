@@ -6,13 +6,13 @@ Official demos
 --------------
 
 -   <https://demo.phpmyadmin.net/> - demos overview
--   [[config authentication|auth_types#config]], no need to login
+-   [config authentication](https://docs.phpmyadmin.net/en/latest/setup.html#config-authentication-mode), no need to login
     -   <https://demo.phpmyadmin.net/master-config/> - latest development version ([master](https://github.com/phpmyadmin/phpmyadmin/branches))
     -   <https://demo.phpmyadmin.net/master-config-nopmadb/> - latest development version ([master](https://github.com/phpmyadmin/phpmyadmin/branches)) without [pmadb](https://docs.phpmyadmin.net/en/latest/config.html#cfg_Servers_pmadb)
--   [[cookie authentication|auth_types#cookie]], login as `root` with empty password (or any user you create).
+-   [cookie authentication](https://docs.phpmyadmin.net/en/latest/setup.html#cookie-authentication-mode), login as `root` with empty password (or any user you create).
     -   <https://demo.phpmyadmin.net/master/> - latest development version ([master](https://github.com/phpmyadmin/phpmyadmin/branches))
     -   <https://demo.phpmyadmin.net/STABLE/> - latest released stable version
--   [[http authentication|auth_types#http]], login as `root` with empty password (or any user you create).
+-   [http authentication](https://docs.phpmyadmin.net/en/latest/setup.html#http-authentication-mode), login as `root` with empty password (or any user you create).
     -   <https://demo.phpmyadmin.net/master-http/> - latest development version ([master](https://github.com/phpmyadmin/phpmyadmin/branches))
 
 Technical details
