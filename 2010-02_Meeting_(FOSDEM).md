@@ -7,7 +7,7 @@ I already opened this topic on devel mailing list, but with no clear outcome.
 
 --[Nijel](https://github.com/Nijel) 23:12, 20 January 2010 (CET)
 
-Not that I want to start discussing it before the meeting, but I suggest reading this: <http://www.brandonsavage.net/why-subversion-still-beats-git/>
+Not that I want to start discussing it before the meeting, but I suggest reading this: <https://www.brandonsavage.net/why-subversion-still-beats-git/>
 
 --[Lem9](https://github.com/Lem9) 13:23, 21 January 2010 (CET)
 
@@ -54,7 +54,7 @@ Preserving a fast and intuitive interface
 Our competition
 ---------------
 
-What can we learn from our competition, for example [Adminer](http://www.adminer.org/) or [SQLBuddy](http://www.sqlbuddy.com/releasenotes/).
+What can we learn from our competition, for example [Adminer](https://www.adminer.org/) or [SQLBuddy](http://www.sqlbuddy.com/).
 
 --[Nijel](https://github.com/Nijel) 13:36, 21 January 2010 (CET)
 
