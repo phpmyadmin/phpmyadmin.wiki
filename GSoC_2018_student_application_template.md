@@ -2,29 +2,33 @@ Please keep the titles, the text is there just for description and you can delet
 
 Name
 ----
+
 What's your name?
 
 Location
 --------
+
 Where do you live? Which time zone?
 
 Education
 ---------
+
 What are you studying?
 
 Email / IRC / Jabber
 --------------------
+
 Where can we contact you?
 
 WWW / Blog
 ----------
-Do you have a home page or a blog?
 
+Do you have a home page or a blog?
 
 Synopsis
 --------
-A short description of your project.
 
+A short description of your project.
 
 Benefits to the users
 ---------------------
