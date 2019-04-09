@@ -3,32 +3,26 @@ Please keep the titles, the text is there just for description and you can delet
 Name
 ----
 
-Mohmed Mostafa
 
 Location
 --------
 
-Cairo, Egypt
 
 Education
 ---------
 
-MIS, In SHA Academy.
 
 Email / IRC / Jabber
 --------------------
-powerismynickname2016@gmail.com
-powermostafa50015@gmail.com
+
 
 WWW / Blog
 ----------
 
-No
 
 Synopsis
 --------
 
-Want to use All features we need on bootstrap to make the best UI.
 
 Benefits to the users
 ---------------------
