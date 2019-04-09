@@ -3,32 +3,32 @@ Please keep the titles, the text is there just for description and you can delet
 Name
 ----
 
-What's your name?
+Mohmed Mostafa
 
 Location
 --------
 
-Where do you live? Which time zone?
+Cairo, Egypt
 
 Education
 ---------
 
-What are you studying?
+MIS, In SHA Academy.
 
 Email / IRC / Jabber
 --------------------
-
-Where can we contact you?
+powerismynickname2016@gmail.com
+powermostafa50015@gmail.com
 
 WWW / Blog
 ----------
 
-Do you have a home page or a blog?
+No
 
 Synopsis
 --------
 
-A short description of your project.
+Want to use All features we need on bootstrap to make the best UI.
 
 Benefits to the users
 ---------------------
