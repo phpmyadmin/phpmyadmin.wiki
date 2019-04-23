@@ -1,7 +1,6 @@
-About l10n.cihar.com
---------------------
+phpMyAdmin uses [Weblate](https://weblate.org/) for localization. It is using [free tier](https://weblate.org/hosting/free/) and the service is operated by former phpMyAdmin project admin Michal Čihař.
 
-The translation server at <https://l10n.cihar.com/> runs [Weblate](https://weblate.org/) and allows people to contribute to translations using easy to use web based interface. All changes are automatically done in all branches and commited to Git repository with correct authorship.
+It allows people to contribute to translations using easy to use web based interface. All changes are automatically done in all branches and commited to Git repository with correct authorship.
 
 Merging changes
 ---------------
@@ -13,9 +12,9 @@ Git repository
 
 All repositories are also exported using git server:
 
-[`git://l10n.cihar.com/phpmyadmin-master.git`](git://l10n.cihar.com/phpmyadmin-master.git)
-[`git://l10n.cihar.com/phpmyadmin-4-0.git`](git://l10n.cihar.com/phpmyadmin-4-0.git)
-[`git://l10n.cihar.com/phpmyadmin-documentation.git`](git://l10n.cihar.com/phpmyadmin-documentation.git)
+* `https://hosted.weblate.org/git/phpmyadmin/master/`
+* `https://hosted.weblate.org/git/phpmyadmin/4-8/`
+* `https://hosted.weblate.org/git/phpmyadmin/documentation/`
 
 Merging different branches
 --------------------------
@@ -27,13 +26,15 @@ Conflict resolution
 
 In case po files can not be automatically merged, you need to manually fix possible conflicts:
 
-`git remote add weblate `[`git://l10n.cihar.com/phpmyadmin-master.git`](git://l10n.cihar.com/phpmyadmin-master.git)
-`git remote update weblate`
-`git checkout origin/master`
-`git merge weblate/master`
-`# Fix merge conflicts`
-`git commit`
-`git push`
+```
+git remote add weblate https://hosted.weblate.org/git/phpmyadmin/master/
+git remote update weblate
+git checkout origin/master
+git merge weblate/master
+# Fix merge conflicts
+git commit
+git push
+```
 
 Adding a new translation
 ------------------------
