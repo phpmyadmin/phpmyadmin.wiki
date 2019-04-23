@@ -19,7 +19,7 @@ All repositories are also exported using git server:
 Merging different branches
 --------------------------
 
-See [[Git\#Merging_translations|Git#Merging_translations]].
+See [[Git\#Merging_translations|Git#merging-translations]].
 
 Conflict resolution
 -------------------
@@ -46,5 +46,3 @@ To instead manually add a file, you can edit the file manually, or use msginit:
 ```
 msginit po/phpmyadmin.pot -l my --no-translator -o po/my.po
 ```
-
-[[Category:Devel|Category:Devel]] [[Category:Translating|Category:Translating]]
