@@ -25,6 +25,7 @@ Hosted server
 -   error reporting server - <https://reports.phpmyadmin.net/>
 -   mail server handling aliases
 -   mailing lists - <https://lists.phpmyadmin.net/>
+-   more information: <https://github.com/phpmyadmin/private/blob/master/server.rst>
 
 Read the docs
 -------------
