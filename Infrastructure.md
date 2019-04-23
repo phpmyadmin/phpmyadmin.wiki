@@ -3,43 +3,46 @@ This page documents which infrastructure does phpMyAdmin project use and respons
 Sourceforge.net
 ---------------
 
-**Admin**: lem9, nijel
+**Admin**: nijel, ibennetch
 
--   phpmyadmin.net website - <https://www.phpmyadmin.net/>
--   issue trackers - <https://sourceforge.net/projects/phpmyadmin/>
--   mailing lists - <https://sourceforge.net/p/phpmyadmin/mailman/>
+-   legacy project location, not used
 
 Github.com
 ----------
 
-**Admin**: lem9, nijel
+**Admin**: nijel, ibennetch
 
--   Git repositories and pull requests - <https://github.com/phpmyadmin/>
+-   Git repositories, issues and pull requests - <https://github.com/phpmyadmin/>
 
 Hosted server
 -------------
 
-**Admin**: nijel
+**Admin**: nijel, ibennetch
 
--   wiki - <https://wiki.phpmyadmin.net/>
+-   phpmyadmin.net website - <https://www.phpmyadmin.net/>
 -   demo server - <https://demo.phpmyadmin.net/>
 -   CI server - <https://ci.phpmyadmin.net/>
 -   error reporting server - <https://reports.phpmyadmin.net/>
--   translations - <https://hosted.weblate.org/>
 -   mail server handling aliases
+-   mailing lists - <https://lists.phpmyadmin.net/>
 
 Read the docs
 -------------
 
-**Admin**: nijel
+**Admin**: nijel, ibennetch
 
 -   browsable documentation - <https://docs.phpmyadmin.net/>
 
 Gandi
 -----
 
-**Admin**: nijel, lem9
+**Admin**: nijel, ibennetch
 
 -   DNS and domain name
 
-[[Category:Devel|Category:Devel]]
+CDN77
+-----
+
+**Admin**: nijel, ibennetch
+
+- CDN for website and downloads
