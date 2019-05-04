@@ -1,1 +1,0 @@
-Jangan perna ragu untuk maju
