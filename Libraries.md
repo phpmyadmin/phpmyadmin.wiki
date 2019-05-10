@@ -29,19 +29,20 @@ Releasing
 Releasing is done solely by git tags, which are then shown as releases in the
 Packagist repository.
 
-For historical reasons, there are two tagging schemes used by those packages.
-The SQL parser uses ``v1.2.3`` style tags, while other packages ``1.2``.
+For historical reasons, there are had been two tagging schemes used by those packages.
+The SQL parser used ``v1.2.3`` style tags, while other packages ``1.2``.
+
+These have been standardized; beginning with SQL parser 5.0.0 there is no 'v' prefix.
+The other libraries will add a "patch" level with their future releases, as well.
 
 To create new release simply create new GPG signed tag and push it to the repository:
 
-    # SQL parser
-    git tag -s -m "Version 1.2.3" "v1.2.3"
-
-    # Other libs
-    git tag -s -m "Version 1.2" "1.2"
+    git tag -s -m "Version 1.2.5" "1.2.5"
 
     # Push tag
     git push --tags
+
+* See <https://lists.phpmyadmin.net/pipermail/developers/2019-January/020890.html> and the related conversation thread.
 
 Embedded copies
 ---------------
