@@ -1,1 +1,0 @@
-$cfg['Servers'][$i]['pmadb'] = null;
