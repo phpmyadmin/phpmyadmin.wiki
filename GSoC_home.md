@@ -1,3 +1,13 @@
+# 2020
+* [[GSoC_2020_applicant_guide]]
+* [[GSoC_2020_ideas_list]]
+* [[GSoC_2020_student_application_template]]
+* [[GSoC_2020_student_guide]]
+* [[GSoC_2020_mentoring_organization_profile]]
+* [[GSoC_2020_mentoring_organization_application]]
+* [[GSoC_student_letters]]
+* [[GSoC_after_the_summer]]
+
 # 2019
 * [[GSoC_2019_applicant_guide]]
 * [[GSoC_2019_ideas_list]]
