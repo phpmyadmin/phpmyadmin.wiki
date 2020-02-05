@@ -7,28 +7,12 @@ Possible mentors are listed for each idea; however, *mentors generally do not wi
 For a general reference about Refactoring, see <https://en.wikipedia.org/wiki/Code_Refactoring>.
 
 On this page:
-* [Convert the UI to Bootstrap](#convert-the-ui-to-boostrap)
 * [Error reporting server](#error-reporting-server)
 * [Introduce modern JS features and tools to phpMyAdmin codebase](#introduce-modern-js-features-and-tools-to-phpmyadmin-codebase)
 * [General improvements](#general-improvements)
 * [Refactoring and improving Designer](#refactoring-and-improving-designer)
 * [Your idea](#your-idea)
 
-
-***
-
-Convert the UI to Bootstrap
----------------------------
-
-phpMyAdmin has recently added Bootstrap 4 support. The goal of this project is to convert the existing user interface to the Bootstrap format, not to redesign the interface neither create a theme with Bootstrap style.
-
-For each step of your project, it should be possible to merge it to the master branch, so take this into consideration when planning.
-
-The buttons have already been converted to Bootstrap, see [#14792](https://github.com/phpmyadmin/phpmyadmin/pull/14792).
-
-Experience with HTML and CSS is desired and experience with [Bootstrap](https://getbootstrap.com/) and [Sass](https://sass-lang.com/) is welcome.
-
-Possible mentors: [Maurício Meneghini Fauth](https://github.com/mauriciofauth/)
 
 ***
 
@@ -40,7 +24,7 @@ There are many small enhancements in the bug tracker which are too small to make
 * [Bugs](https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
 * [Enhancements](https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
 
-Possible mentors:
+Possible mentors: [Maurício Meneghini Fauth](https://github.com/mauriciofauth/)
 
 ***
 
