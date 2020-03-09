@@ -51,7 +51,7 @@ Branches in Git
 
 -   **master** — All new features are developed in the master branch.
 -   **STABLE** — This contains the current stable release; usually the most up-to-date version of phpMyAdmin that's commonly available. This is merged during the release process from the QA branch and is intended for users to automatically pull the most recent release. There is no reason to commit a fix specifically to this branch.
--   **QA** — Bug fix releases are created from the QA branches (e.g. all 4.1.x releases are made from QA_4_1 branch). QA is regularly merged in to master.
+-   **QA** — Bug fix releases are created from the QA branches (e.g. all 5.0.x releases are made from QA_5_0 branch). QA is regularly merged in to master.
 -   **MAINT** — Security or minor bug releases, when needed, are created in a MAINT branch, (e.g. MAINT_4_1_1 for 4.1.1 release). These are generally created only as needed from the RELEASE tags.
 -   See [[Git]] for tips for using Git
 
@@ -69,13 +69,6 @@ Indentation
 
 -   Use an indent of 4 spaces, with no tabs.
 -   See [PEAR identation rules](https://pear.php.net/manual/en/standards.indenting.php) for more details.
--   If you're using vim as an editor, tabs will automatically be converted into 4 spaces by the directive on top of each file in the phpMyAdmin codebase :
-
-` /* vim: set expandtab sw=4 ts=4 sts=4: */`
-
-Make sure to add this to your .vimrc to make it work :
-
-` set modeline`
 
 Unit testing
 ------------

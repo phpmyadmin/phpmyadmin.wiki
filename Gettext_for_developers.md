@@ -64,7 +64,7 @@ Adding and updating messages is allowed.
 
 ### when preparing a future stable
 
-(f.e. 4.0-alpha/rc)
+(f.e. 5.1-alpha/rc)
 
 Once the preparation starts to make current development branch ready for stable, the window for adding new and changing existing messages closes. This to allow the translators to get all translations ready for the next major/minor (stable) release :
 
@@ -74,7 +74,7 @@ Once the preparation starts to make current development branch ready for stable,
 
 ### current stable
 
-(f.e. QA_4_0)
+(f.e. QA_5_0)
 
 -   no new translatable strings
 -   no updates that changes the content/meaning of a translatable string
