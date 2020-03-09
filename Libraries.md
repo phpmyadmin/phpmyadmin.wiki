@@ -10,12 +10,16 @@ Currently there are following:
 * [motranslator](https://github.com/phpmyadmin/motranslator)
 * [ShapeFile](https://github.com/phpmyadmin/shapefile)
 * [SQL parser](https://github.com/phpmyadmin/sql-parser)
+* [Twig i18n extension](https://github.com/phpmyadmin/twig-i18n-extension)
+* [Coding standard](https://github.com/phpmyadmin/coding-standard)
 
 All these are maintained as [[Composer]] packages:
 
 * [motranslator](https://packagist.org/packages/phpmyadmin/motranslator)
 * [ShapeFile](https://packagist.org/packages/phpmyadmin/shapefile)
 * [SQL parser](https://packagist.org/packages/phpmyadmin/sql-parser)
+* [Twig i18n extension](https://packagist.org/packages/phpmyadmin/twig-i18n-extension)
+* [Coding standard](https://packagist.org/packages/phpmyadmin/coding-standard)
 
 Development
 -----------
