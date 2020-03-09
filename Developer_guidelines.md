@@ -37,8 +37,8 @@ File names
 ----------
 
 -   The file names should match purpose of the code
--   In top level directory, there are scripts for user interface, starting with prefix indicating scope of actions (eg. `db_*` for database, `table_*` for table and `server_*` for server wide operations).
--   In the libraries directory, each file should contain single class and should be named according to it (there is still some legacy code which does not follow this).
+-   In top level directory, there are scripts for user interface.
+-   In the libraries directory, each file should contain single class and should be named according to it.
 
 
 Git setup
@@ -59,7 +59,7 @@ Coding style
 ------------
 
 -   Please stick with PEAR coding style and please try to keep your code as simple as possible: beginners are using phpMyAdmin as an example application.
--   To verify coding style you can install PHP_CodeSniffer and validate your code using `phpcs` `--standard=PMAStandard` `file.php`, see [phpMyAdmin coding standard](https://github.com/phpmyadmin/coding-standard) for more details.
+-   To verify coding style you can run phpcs to validate your code using `composer run phpcs` `file.php`, see [phpMyAdmin coding standard](https://github.com/phpmyadmin/coding-standard) for more details.
 -   As far as possible, we want the scripts to be HTML 5 and CSS 2 compliant on one hand, they fit the [PEAR coding standards](https://pear.php.net/manual/en/standards.php) on the other hand. Please pay attention to this.
 -   The exception from PEAR coding standards is not wrapping long translated strings - it cause further complication to translators (embedded new lines in strings).
 -   Variables used for phpMyAdmin Configuration Storage should use underscores; i.e. `table_info` not `bookmarktable`.
