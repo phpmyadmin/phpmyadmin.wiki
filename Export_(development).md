@@ -1,31 +1,24 @@
-[[E|Category:Devel]]
-
 The major difference from the [[import plugins|Import_(development)]] is that there are several functions which each export some piece of the data. See one of the existing plugins for a working example.
 
 The following is a skeleton of an export plug-in:
 
 
-
-
 ```php
 <?php
-/* vim: set expandtab sw=4 ts=4 sts=4: */
 /**
  * [Name] export plugin for phpMyAdmin
  *
  * @package    PhpMyAdmin-Export
  * @subpackage [Name]
  */
-if (! defined('PHPMYADMIN')) {
-    exit;
-}
+declare(strict_types=1);
 
 /**
  * Handles the export for the [Name] format
  *
  * @package PhpMyAdmin-Export
  */
-class Export[Name] extends PMA\libraries\plugins\ExportPlugin
+class Export[Name] extends PhpMyAdmin\Plugins\ExportPlugin
 {
     /**
      * optional - declare variables and descriptions
@@ -72,7 +65,7 @@ class Export[Name] extends PMA\libraries\plugins\ExportPlugin
      */
     protected function setProperties()
     {
-        $exportPluginProperties = new PMA\libraries\properties\plugins\ExportPluginProperties();
+        $exportPluginProperties = new PhpMyAdmin\Properties\Plugins\ExportPluginProperties();
         $exportPluginProperties->setText('[name]');             // the name of your plug-in
         $exportPluginProperties->setExtension('[ext]');         // extension this plug-in can handle
         $exportPluginProperties->setOptionsText(__('Options'));
@@ -80,12 +73,12 @@ class Export[Name] extends PMA\libraries\plugins\ExportPlugin
         // create the root group that will be the options field for
         // $exportPluginProperties
         // this will be shown as "Format specific options"
-        $exportSpecificOptions = new PMA\libraries\properties\options\groups\OptionsPropertyRootGroup(
+        $exportSpecificOptions = new PhpMyAdmin\Properties\Options\Groups\OptionsPropertyRootGroup(
             "Format Specific Options"
         );
 
         // general options main group
-        $generalOptions = new PMA\libraries\properties\options\groups\OptionsPropertyMainGroup(
+        $generalOptions = new PhpMyAdmin\Properties\Options\Groups\OptionsPropertyMainGroup(
             "general_opts"
         );
 
@@ -97,7 +90,7 @@ class Export[Name] extends PMA\libraries\plugins\ExportPlugin
         // size - size of text element
         // len  - maximal size of input
         // values - possible values of the item
-        $leaf = new PMA\libraries\properties\options\items\RadioPropertyItem(
+        $leaf = new PhpMyAdmin\Properties\Options\Items\RadioPropertyItem(
             "structure_or_data"
         );
         $leaf->setValues(
@@ -199,7 +192,7 @@ class Export[Name] extends PMA\libraries\plugins\ExportPlugin
         return true;
     }
 
-    // optional - implement other methods defined in PMA\libraries\plugins\ExportPlugin.class.php:
+    // optional - implement other methods defined in PhpMyAdmin\Plugins\ExportPlugin.class.php:
     //  - exportRoutines()
     //  - exportStructure()
     //  - getTableDefStandIn()
@@ -208,7 +201,7 @@ class Export[Name] extends PMA\libraries\plugins\ExportPlugin
     // optional - implement other private methods in order to avoid
     // having huge methods or avoid duplicate code. Make use of them
     // as well as of the getters and setters declared both here
-    // and in the PMA\libraries\plugins\ExportPlugin class
+    // and in the PhpMyAdmin\Plugins\ExportPlugin class
 
 
     // optional:
@@ -261,5 +254,3 @@ class Export[Name] extends PMA\libraries\plugins\ExportPlugin
 }
 ?>
 ```
-
-Use the `PMA_exportOutputHandler` function to export data in each stage.
