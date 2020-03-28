@@ -19,15 +19,14 @@ authSetUser()
 -------------
 
 After provided credentials are successfully verified against MySQL, this function is called. It needs to store the credentials to be available for further usage. At least it has to do following:
-
-`   $GLOBALS['cfg']['Server']['user']     = $GLOBALS['PHP_AUTH_USER'];`
-`   $GLOBALS['cfg']['Server']['password'] = $GLOBALS['PHP_AUTH_PW'];`
+```php
+$GLOBALS['cfg']['Server']['user']     = $GLOBALS['PHP_AUTH_USER'];
+$GLOBALS['cfg']['Server']['password'] = $GLOBALS['PHP_AUTH_PW'];
+```
 
 But it might also store login information in cookies or whatever other storage.
 
 authFails()
 -----------
 
-Called when authentication against MySQL fails. At the end it should call `auth()`, but meanwhile it could check for cause of failure (check `libraries/plugins/auth/AuthenticationCookie.class.php` for example) and show some meaningful error messages to user.
-
-[[A|Category:Devel]]
+Called when authentication against MySQL fails. At the end it should call `auth()`, but meanwhile it could check for cause of failure (check `libraries/classes/Plugins/Auth/AuthenticationCookie.php` for example) and show some meaningful error messages to user.
