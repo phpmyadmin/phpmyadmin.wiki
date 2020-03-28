@@ -1,7 +1,7 @@
 Basics
 ------
 
-To implement your own authentication scheme, all you need is to write a PHP class for handling it, place it as `libraries/plugins/auth/Authentication[Name].class.php` and select its use in configuration.
+To implement your own authentication scheme, all you need is to write a PHP class for handling it, place it as `libraries/classes/Plugins/Auth/Authentication[Name].php` and select its use in configuration.
 
 The class needs to implement following methods:
 
