@@ -44,14 +44,14 @@ If you successfully configured your testing environment, you can start running t
 -   You can run test from command line specifying the configuration file.
 
 ```
-$ cd $PHPMYADMIN_SOURCES`
+$ cd $PHPMYADMIN_SOURCES
 $ ./vendor/bin/phpunit -c phpunit.xml.nocoverage
 ```
 
 -   If you are also interested in the code coverage report, run this command. It will take much longer and will use quite a lot memory :
 
 ```
-$ cd $PHPMYADMIN_SOURCES`
+$ cd $PHPMYADMIN_SOURCES
 $ ./vendor/bin/phpunit -c phpunit.xml.dist
 ```
 
