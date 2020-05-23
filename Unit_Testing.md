@@ -1,4 +1,4 @@
-**This is a first draft...feel free to elaborate.**
+**Feel free to elaborate.**
 
 phpMyAdmin has two types of unit tests build on [PHPUnit](https://phpunit.de/):
 
@@ -6,8 +6,9 @@ phpMyAdmin has two types of unit tests build on [PHPUnit](https://phpunit.de/):
 -   Browser scenarios (run via [Selenium RC](https://www.seleniumhq.org/), introduced in phpMyAdmin 3.3)
 
 We also use [BrowserStack](https://www.browserstack.com) for additional browser tests, which can be run through
-Travis or [locally](https://www.browserstack.com/local-testing#command-line). Some additional information
-is available in the phpMyAdmin file `.test/README.rst`.
+Travis or [locally](https://www.browserstack.com/local-testing#command-line).
+
+Some additional information is available in the phpMyAdmin file [test/README.rst](https://github.com/phpmyadmin/phpmyadmin/blob/master/test/README.rst).
 
 PHP Unit
 --------
@@ -18,7 +19,7 @@ See: [[TestingEnvironment|TestingEnvironment]]
 
 ### Configuration files
 
-**tests/bootstrap.php**
+**test/bootstrap-dist.php**
 
 This file runs before starting test and contain all general code that should
 run before tests. You generally don't need to touch it as it does all global
@@ -26,9 +27,8 @@ setup needed to run testsuite.
 
 **phpunit.xml**
 
-phpUnit configuation located in file `phpunit.xml.dist`,
-`phpunit.xml.nocoverage` or `phpunit.xml.hhvm`. In this file located all
-configuration related for automated testing
+phpUnit configuation located in file `phpunit.xml.dist` or `phpunit.xml.nocoverage`.
+In this file located all configuration related for automated testing
 
 -   Organization of TestSuites
 -   Selenium browsers configuration
@@ -43,16 +43,57 @@ You can run PHPUnit test from command line for whole suite.
 
 ```
 $ cd <pma_dir>
-$ ./vendor/bin/phpunit -c phpunit.xml.nocoverage 
+$ ./vendor/bin/phpunit --no-coverage
 
-PHPUnit 3.5.13 by Sebastian Bergmann.
-...............................................................  63 / 317 ( 19%)
-.............SSSSS............................................. 126 / 317 ( 39%)
-............................................................... 189 / 317 ( 59%)
-............................................................... 252 / 317 ( 79%)
-............................................................SSS 315 / 317 ( 99%)
-SS
-Time: 4 seconds, Memory: 28.50Mb
+PHPUnit 9.1.4 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 7.4.6 with Xdebug 2.9.5
+Configuration: /mnt/Dev/@phpmyadmin/theREALphpMyAdminREPO/phpunit.xml
+
+.............................................................   61 / 2440 (  2%)
+.............................................................  122 / 2440 (  5%)
+.............................................................  183 / 2440 (  7%)
+...............WW............................................  244 / 2440 ( 10%)
+.............................................................  305 / 2440 ( 12%)
+.............................................................  366 / 2440 ( 15%)
+.............................................................  427 / 2440 ( 17%)
+.............................................................  488 / 2440 ( 20%)
+.............................................................  549 / 2440 ( 22%)
+.............................................................  610 / 2440 ( 25%)
+.............................................................  671 / 2440 ( 27%)
+..........................................S..................  732 / 2440 ( 30%)
+.............................................................  793 / 2440 ( 32%)
+.................................W...........................  854 / 2440 ( 35%)
+.............................................................  915 / 2440 ( 37%)
+.............................................................  976 / 2440 ( 40%)
+............................................................. 1037 / 2440 ( 42%)
+............................................................. 1098 / 2440 ( 45%)
+............................................................. 1159 / 2440 ( 47%)
+............................................................. 1220 / 2440 ( 50%)
+............................................................. 1281 / 2440 ( 52%)
+............................................................. 1342 / 2440 ( 55%)
+............................................................. 1403 / 2440 ( 57%)
+............................................................. 1464 / 2440 ( 60%)
+............................................................. 1525 / 2440 ( 62%)
+............................................................. 1586 / 2440 ( 65%)
+............................................................. 1647 / 2440 ( 67%)
+............................................................. 1708 / 2440 ( 70%)
+............................................................. 1769 / 2440 ( 72%)
+............................................................. 1830 / 2440 ( 75%)
+............................................................. 1891 / 2440 ( 77%)
+............................................................. 1952 / 2440 ( 80%)
+............................................................. 2013 / 2440 ( 82%)
+............................................................. 2074 / 2440 ( 85%)
+............................................................. 2135 / 2440 ( 87%)
+............................................................. 2196 / 2440 ( 90%)
+............................................................. 2257 / 2440 ( 92%)
+............................................................. 2318 / 2440 ( 95%)
+............................................................. 2379 / 2440 ( 97%)
+SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS 2440 / 2440 (100%)
+
+
+Time: 00:10.703, Memory: 176.50 MB
+
 ```
 
 You can also exclude some tests groups, for example:
@@ -76,15 +117,10 @@ You can filter specific test to run:
 Test Class structure
 --------------------
 
-TODO: link to phpdoc ?
-
 The following class hierarchy is used:
 
--   PHPUnit_Framework_TestCase
-    -   PHPUnit_Extensions_SeleniumTestCase
-        -   PmaSeleniumTestCase
-            -   PmaSeleniumLoginTest
-    -   PmaTestCase
-        -   PmaMessageTest
-
-[[Unit testing|Category:Devel]]
+-   `PHPUnit\Framework\TestCase`
+    -   `PhpMyAdmin\Tests\Selenium\TestBase`
+        -   test cases ...
+    -   `PhpMyAdmin\Tests\AbstractTestCase`
+        -   test cases ...
