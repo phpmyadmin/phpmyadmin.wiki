@@ -2,9 +2,9 @@ This page will contain info on setting up a test environment.
 
 ### Prerequisites.
 
--   PHP 5.5 (or later) but PHP 7.0 (or later) is highly recommended
+-   PHP 7.1 (or later) is highly recommended
 -   Xdebug 2.1.0 (or later) is highly recommended
--   PHP Unit 4.1 (or later)
+-   PHP Unit 8.1 (or later)
 
 Installing PHPUnit
 ------------------
@@ -57,4 +57,3 @@ $ ./vendor/bin/phpunit -c phpunit.xml.dist
 
 Currently Unit Tests under heavy development. Details can be found on the [[Unit_Testing]] page.
 
-[[Testing environment|Category:Devel]]
