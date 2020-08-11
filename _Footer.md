@@ -1,1 +1,0 @@
-una base de datos llamada 'phpmyadmin' y configure el almacenamiento de configuración en phpMyAdmin.
