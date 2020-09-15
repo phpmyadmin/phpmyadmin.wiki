@@ -182,7 +182,6 @@ git push --force
 |
 ```
 
-
 ## Usefull commands
 
 - `yarn install` (npm like tool) to install JS modules
@@ -196,3 +195,42 @@ git push --force
 - `yarn run js-lint` To list JS coding standard errors
 - `yarn run css-lint --fix` To auto-fix and list JS coding standard errors
 - `yarn run css-lint` To list CSS coding standard errors
+
+
+## Example branching model
+
+```
+master branch (enhancements)
+
+    +
+    |
+    |
+    |   QA_5_0 (bug fixes)
+    |
+    <-----+    Merge QA_4_9 into master
+    |     |
+    |     |
+    |     |
+    |     |
+    |     <-----+ Merge QA_4_9 into QA_5_0
+    |     |     |
+    |     |     |
+    |     |     |
+    |     |     |
+    |     |     |
+    |     |     |
+    |     |     |
+    |     |     |
+    |     |     |
+    |     |     |
+    |     |     |
+    |     |     |
+    |     |     |
+    |     |     |
+    |     |     |
+    |     |     |
+    |     |     |
+    +     +     +
+
+              QA_4_9 branch (security fixes)
+```
