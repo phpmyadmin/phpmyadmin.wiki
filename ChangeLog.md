@@ -11,8 +11,8 @@ Example:
 
 Prefix:
 
--   - is bugfix or change to existing code
--   + is new feature
+-   `-` is bugfix or change to existing code
+-   `+` is new feature
 
 Reference to tracker item: (optional)
 
@@ -24,4 +24,3 @@ Description:
 -   Please keep it short and to the point
 -   Please include more detailed description in the Git commit message
 
-[[ChangeLog|Category:Devel]]
