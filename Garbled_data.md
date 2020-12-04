@@ -85,7 +85,7 @@ in short: tell MySQL the correct charset of the data, and convert it to the char
 Doing this inside MySQL requires the following steps for every affected column
 
 1.  Set the charset of the affected columns to BINARY, this removes any charset information from the column without changing (re-coding) the content
-2.  Set the charset of the affected columns to the charset the content is encoded, this sets the new charset for the column, again without chaning (re-coding) the content
+2.  Set the charset of the affected columns to the charset the content is encoded, this sets the new charset for the column, again without changing (re-coding) the content
 3.  \[Optional\] Set the charset of the concerning columns to the designated charset, this re-codes the content to the new charset
 
 f.e. if you have stored UTF-8 encoded text in a latin1 column
