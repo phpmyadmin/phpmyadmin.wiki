@@ -101,7 +101,7 @@ Adding new messages is only allowed in the development branch (master) (see [[ab
 Messages from JavaScript
 ------------------------
 
-For use in JavaScript, export your message in `js/messages.php` and use `PMA_messages` array to get message strings.
+For use in JavaScript, export your message in `libraries/classes/Controllers/JavaScriptMessagesController.php` and use `Messages` object to get message strings.
 
 For String formatting you may want to include jquery.sprintf.js and use the $.sprintf() it supplies.
 
