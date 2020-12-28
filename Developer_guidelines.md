@@ -105,7 +105,7 @@ Except from "borrowed" libraries like PHPExcel and tcpdf, we do not put author n
 -   over time, code gets modified so marking that some block of code was authored by X becomes misleading
 -   the source-code revision control (git for us) already tracks authorship (line by line)
 -   the author does not "own" the code; he may be more familiar with it but team members can modify it (and the community can propose patches)
--   significant authors are credited our documentation.
+-   significant authors are credited in our documentation.
 
 phpMyAdmin project and Software Freedom Conservancy
 ---------------------------------------------------
