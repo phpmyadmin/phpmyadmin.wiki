@@ -136,10 +136,10 @@ Why not to use native Gettext in PHP
 Major reasons:
 
 -   We would need to use only system supported locales and figure out their names (eg. use cs_CZ.UTF-8 instead of cs only)
--   Changes is the .mo file lead to PHP crash (last tested with PHP 7.0.3)
+-   Changes in the .mo file lead to PHP crash (last tested with PHP 7.0.3)
 
 Gettext does not deal with file changes while it is running. As it was designed for standalone applications, it is not that big deal, because when you update the application, you will want to start using the new version. You'll have to restart it and translation files are loaded as well. But, in case of web applications this is a big issue because the webserver is usually running all the time and you don't want to restart it on every web application change.
 
-Also changing the translation files causes PHP to crash, what is something we don't want to cause.
+Also changing the translation files causes PHP to crash, which is something we don't want to cause.
 
 [[Category:Devel|Category:Devel]] [[Category:Translating|Category:Translating]]
