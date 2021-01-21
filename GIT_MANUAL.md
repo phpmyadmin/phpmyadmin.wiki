@@ -20,11 +20,13 @@ I assume you did follow the operation above or it will not work.
 Find the branch to sync.
 I will assume it is `QA_5_0` for this tutorial.
 
+I will also assume `origin` is the name for your fork. See `git remote -v` to find out.
+
 And then run:
 - `git fetch --all --prune`
-- `git checkout origin/QA_5_0`
+- `git checkout -b QA_5_0`
 - `git reset --hard phpmyadmin/QA_5_0`
-- `git push --force`
+- `git push origin --force`
 
 This operation will reset your branch to the last commit of the main repository.
 
