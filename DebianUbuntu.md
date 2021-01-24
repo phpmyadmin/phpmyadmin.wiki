@@ -24,10 +24,10 @@ apt-get install -t buster-backports php-twig
 You can now install phpMyAdmin normally:
 
 ```
-apt-get install phpmyadmin
+apt-get install -t buster-backports phpmyadmin
 ```
 
-# PPA
+# Ubnutu PPA
 
 There is a Ubuntu PPA maintained by phpMyAdmin team members. Using it is simple:
 
@@ -38,4 +38,9 @@ sudo apt-get install phpmyadmin
 ```
 
 # Manually
+
 Finally, you can always perform a [manual installation](https://docs.phpmyadmin.net/en/latest/setup.html#quick-install).
+
+# Packaging status
+
+[![Packaging status](https://repology.org/badge/vertical-allrepos/phpmyadmin.svg)](https://repology.org/project/phpmyadmin/versions)
