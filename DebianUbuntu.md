@@ -5,6 +5,15 @@ Most Debian and Ubuntu versions have official packages that can be installed wit
 If you are using a version that does not have phpMyAdmin included, or wish to use
 a newer version, you have several alternatives available.
 
+Tagged issues for packaging are: [there](https://github.com/phpmyadmin/phpmyadmin/issues?q=label%3Apackaging)
+
+# Related issues and comments on install methods
+
+This are comments and issues related to installing phpMyAdmin from different sources:
+- Debian buster-backports ([15236#issuecomment-615954993](https://github.com/phpmyadmin/phpmyadmin/issues/15236#issuecomment-615954993]))
+- Ubuntu PPA on Debian ([16065#issuecomment-609035410](https://github.com/phpmyadmin/phpmyadmin/issues/16065#issuecomment-609035410]))
+- Ubuntu PPA ([15515#issuecomment-552211446](https://github.com/phpmyadmin/phpmyadmin/issues/15515#issuecomment-552211446]))
+
 # Buster backports
 
 To install from buster-backports, create a new apt sources file, `/etc/apt/sources.list.d/buster-backports.list`, and add this line:
