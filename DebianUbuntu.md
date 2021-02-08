@@ -36,7 +36,7 @@ You can now install phpMyAdmin normally:
 apt-get install -t buster-backports phpmyadmin
 ```
 
-# Ubnutu PPA
+# Ubuntu PPA
 
 There is a Ubuntu PPA maintained by phpMyAdmin team members. Using it is simple:
 
