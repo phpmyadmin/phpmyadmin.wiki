@@ -68,4 +68,6 @@ file_put_contents(
 
 ### Send us the profiles
 
+*They normally contain no private data* (only the queries could be in the files)
+
 They are in `{phpMyAdmin}/build/profiles/`
