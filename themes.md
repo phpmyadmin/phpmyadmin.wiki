@@ -1,5 +1,11 @@
 [[phpMyAdmin|phpMyAdmin]] look can be customised using themes, see [[FAQ 2.7|FAQ_2.7]] how to use them.
 
+Themes are distributed on <https://www.phpmyadmin.net/themes> or you can make your own changes locally.
+
+We try to document any changes in [[Theme_Changes]] to make ongoing theme development easier.
+
+# Theme per server
+
 Here is a little tutorial how to set up themes per server. I'm not sure if this is the right way to go but works for me. As an Example take an phpMyAdmin Installation that has three server configured in config.inc.php
 
     $i=0;
