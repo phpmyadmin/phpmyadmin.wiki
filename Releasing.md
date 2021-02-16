@@ -47,4 +47,11 @@ Pre-release versions
 When creating a pre-release version, such as -alpha1 or -rc2, we create a Git tag but of course don't move up STABLE. Typically, we create the `QA_` branch before the release of -beta1,
 to reduce the inclusion of new, untested features.
 
+Docker
+------
+
+To release a new Docker image in our own repository, for each type (apache, fpm-alpine, fpm) edit the Dockerfile to change ENV VERSION. Create the tagged release with `git tag -a 5.0.0 -m "5.0.0"` and don't forget to push origin --tags.
+
+For the official Docker Hub build, the workflow is a little more complex and requires submitting a pull request to their repository.
+
 [[Category:Devel|Category:Devel]]
