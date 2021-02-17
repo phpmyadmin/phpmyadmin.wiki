@@ -28,7 +28,7 @@ Possible mentors: [William Desportes](https://github.com/williamdes) and [Maurí
 
 ***
 
-Replace jQuery plugins
+Replace jQuery UI and other jQuery plugins
 --------------------
 
 Most of jQuery plugins that phpMyAdmin uses are not maintained anymore.
