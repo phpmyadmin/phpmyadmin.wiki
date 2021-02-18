@@ -1,3 +1,6 @@
+# 2021
+* [[GSoC_2021_ideas_list]]
+
 # 2020
 * [[GSoC_2020_applicant_guide]]
 * [[GSoC_2020_ideas_list]]
@@ -58,7 +61,7 @@
 * [[GSoC_2015_Aftermatch]]
 * [[GSoC_2015_After_the_Summer]]
 
-#2014
+# 2014
 * [[GSoC_2014_Student_Letters]]
 * [[GSoC_2014_Student_Guide]]
 * [[GSoC_2014_Student_Application_Template]]
