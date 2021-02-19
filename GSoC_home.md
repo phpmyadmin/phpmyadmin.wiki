@@ -1,5 +1,10 @@
 # 2021
+* [[GSoC_2021_applicant_guide]]
 * [[GSoC_2021_ideas_list]]
+* [[GSoC_2021_student_application_template]]
+* [[GSoC_2021_student_guide]]
+* [[GSoC_2021_mentoring_organization_profile]]
+* [[GSoC_2021_mentoring_organization_application]]
 
 # 2020
 * [[GSoC_2020_applicant_guide]]
