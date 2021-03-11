@@ -1,6 +1,8 @@
 Microhistory
 ------------
 
+> This feature was removed by https://github.com/phpmyadmin/phpmyadmin/pull/16725.
+
 ### Overview
 
 Another new feature in pma 4.0 is the introduction of a microhistory functionality. It is limited compared to native browser history and at the time of writing can hold up to 6 pages (although with some optimisations this number could be doubled).
