@@ -1,10 +1,20 @@
 # How to use xhprof to send samples to the phpMyAdmin team
 
-## Install the pecl `xhprof` extension
+## Install the `xhprof` extension using pecl
 
 ```sh
 pecl update-channels
 pecl install xhprof
+```
+
+## Install the `xhprof` extension using apt
+
+(You may need to add the DEB sury repo: https://gist.github.com/janus57/37b079a383dd0507149bd94fd35053d1)
+
+```sh
+apt install php-xhprof
+# More specific
+apt install php8.0-xhprof
 ```
 
 ## Detect where ini files are loaded
