@@ -51,6 +51,41 @@ sudo apt-get install phpmyadmin
 
 Finally, you can always perform a [manual installation](https://docs.phpmyadmin.net/en/latest/setup.html#quick-install).
 
+<!--
+Build the package in source only mode for upload to builders: gbp buildpackage -sa -S
+Upload the built source: dput debian-master ../phpmyadmin_5.1.1+dfsg1-4_source.changes
+
+cat ~/.dput.cf 
+[mentors]
+fqdn = mentors.debian.net
+incoming = /upload
+method = https
+allow_unsigned_uploads = 0
+progress_indicator = 2
+# Allow uploads for UNRELEASED packages
+#allowed_distributions = .*
+
+[debian-master]
+fqdn = ftp.upload.debian.org
+incoming = /pub/UploadQueue/
+method = ftp
+login = anonymous
+allow_dcut              = 1
+allow_unsigned_uploads  = 0
+progress_indicator      = 2
+
+[debian-backports]
+# https://lists.debian.org/debian-devel-announce/2013/03/msg00007.html
+fqdn			= ftp.upload.debian.org
+method			= ftp
+incoming		= /pub/UploadQueue/
+login			= anonymous
+allow_dcut		= 1
+allow_unsigned_uploads  = 0
+progress_indicator      = 2
+
+-->
+
 # Packaging status
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/phpmyadmin.svg)](https://repology.org/project/phpmyadmin/versions)
