@@ -100,7 +100,7 @@ class XhProfProfiling
         $metaPath = $buildXhprofs . $this->requestUuid . '_metadata.json';
         $metadata = [
             'route' => $route,
-            'method' => $_SERVER['REQUEST_METHOD'] ?? 'apache2 bug',
+            'method' => $_SERVER['REQUEST_METHOD'] ?? 'php ini bug',
             'params' => [
                 'GET' => $_GET,
                 'POST' => $_POST,
