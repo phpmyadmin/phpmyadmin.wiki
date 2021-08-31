@@ -52,31 +52,69 @@ Examples:
 ### Add this to the start of the file after `declare(strict_types=1);`
 
 ```php
-xhprof_enable(XHPROF_FLAGS_CPU | XHPROF_FLAGS_MEMORY);
-```
 
-### Add this at the file end
+class XhProfProfiling
+{
+    private $requestUuid;
 
-```php
+    public function __construct()
+    {
+        $this->requestUuid = uniqid() . '.' .  date('c');
+        if (! extension_loaded('xhprof')) {
+            $this->log('The xhprof extension is not enabled');
+            return;
+        }
 
-$xhprofData = xhprof_disable();
-$buildXhprofs = __DIR__ . '/build/profiles/';
-if (! is_dir($buildXhprofs)) {
-    mkdir($buildXhprofs, 0777, true);
+        xhprof_enable(XHPROF_FLAGS_CPU | XHPROF_FLAGS_MEMORY);
+        $this->log('Loaded xhprof');
+    }
+
+    public function log(string $msg): void
+    {
+        error_log('[' . $this->requestUuid . '] ' . $msg);
+    }
+
+    public function __destruct()
+    {
+        global $route;
+
+        if (! extension_loaded('xhprof')) {
+            return;
+        }
+
+        $buildXhprofs = __DIR__ . '/profiles/';
+        if (! is_dir($buildXhprofs)) {
+            mkdir($buildXhprofs, 0777, true);
+        }
+
+        $xhprofData = xhprof_disable();
+        $xhprofData = serialize($xhprofData);
+
+        $profilePath = $buildXhprofs . $this->requestUuid . '_capture.xhprof';
+        $wrote = file_put_contents($profilePath, $xhprofData);
+        $this->log('Wrote xhprof profile to "' . $profilePath . '": '. (($wrote === false) ? 'no' : 'yes'));
+
+        $metaPath = $buildXhprofs . $this->requestUuid . '_metadata.json';
+        $metadata = (string) json_encode([
+            'route' => $route,
+            'method' => $_SERVER['REQUEST_METHOD'] ?? 'apache2 bug',
+            'params' => [
+                'GET' => $_GET,
+                'POST' => $_POST,
+                'COOKIES' => $_COOKIE,
+            ]
+        ], JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES);
+        $wrote = file_put_contents($metaPath, $metadata);
+        $this->log('Wrote metadata to "' . $metaPath . '": '. (($wrote === false) ? 'no' : 'yes'));
+    }
 }
 
-$xhprofData = serialize($xhprofData);
-// Set this to another value if you profile only one host
-$serverHost = str_replace('.', '_', $_SERVER['HTTP_HOST']);
-
-$url = str_replace('/', '|', rawurldecode($route));
-file_put_contents(
-    $buildXhprofs . uniqid() . '.pma_--' . $serverHost . '-' . $url . '--_capture.xhprof',
-    $xhprofData
-);
+$keepMeInMemory = new XhProfProfiling();
 ```
 
-### Send us the profiles
+### Send us the profiles and metadata files
+
+Please check that the metadata files have nothing private
 
 *They normally contain no private data* (only the queries could be in the files)
 
