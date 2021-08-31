@@ -55,13 +55,15 @@ Examples:
 
 class XhProfProfiling
 {
+    /** @var string */
     private $requestUuid;
 
     public function __construct()
     {
-        $this->requestUuid = uniqid() . '.' .  date('c');
+        $this->requestUuid = uniqid() . '.' . date('c');
         if (! extension_loaded('xhprof')) {
             $this->log('The xhprof extension is not enabled');
+
             return;
         }
 
@@ -71,7 +73,8 @@ class XhProfProfiling
 
     public function log(string $msg): void
     {
-        error_log('[' . $this->requestUuid . '] ' . $msg);
+        // Enable this to print logs to error logs
+        // error_log('[' . $this->requestUuid . '] ' . $msg);
     }
 
     public function __destruct()
@@ -82,7 +85,7 @@ class XhProfProfiling
             return;
         }
 
-        $buildXhprofs = __DIR__ . '/profiles/';
+        $buildXhprofs = __DIR__ . '/build/profiles/';
         if (! is_dir($buildXhprofs)) {
             mkdir($buildXhprofs, 0777, true);
         }
@@ -92,20 +95,40 @@ class XhProfProfiling
 
         $profilePath = $buildXhprofs . $this->requestUuid . '_capture.xhprof';
         $wrote = file_put_contents($profilePath, $xhprofData);
-        $this->log('Wrote xhprof profile to "' . $profilePath . '": '. (($wrote === false) ? 'no' : 'yes'));
+        $this->log('Wrote xhprof profile to "' . $profilePath . '": ' . ($wrote === false ? 'no' : 'yes'));
 
         $metaPath = $buildXhprofs . $this->requestUuid . '_metadata.json';
-        $metadata = (string) json_encode([
+        $metadata = [
             'route' => $route,
             'method' => $_SERVER['REQUEST_METHOD'] ?? 'apache2 bug',
             'params' => [
                 'GET' => $_GET,
                 'POST' => $_POST,
                 'COOKIES' => $_COOKIE,
-            ]
-        ], JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES);
+            ],
+        ];
+
+        // Replace tokens with "*"
+        $ssoValue = $GLOBALS['cfg']['Server']['SignonSession'] ?? 'n/a';
+        foreach (['phpMyAdmin', 'phpMyAdmin_https', $ssoValue] as $key) {
+            if (! isset($metadata['params']['COOKIES'][$key])) {
+                continue;
+            }
+
+            $metadata['params']['COOKIES'][$key] = str_repeat('*', strlen($metadata['params']['COOKIES'][$key]));
+        }
+        foreach (array_keys($metadata['params']) as $key) {
+            if (! isset($metadata['params'][$key]['token'])) {
+                continue;
+            }
+
+            $metadata['params'][$key]['token'] = str_repeat('*', strlen($metadata['params'][$key]['token']));
+        }
+
+        $metadata = (string) json_encode($metadata, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES);
+
         $wrote = file_put_contents($metaPath, $metadata);
-        $this->log('Wrote metadata to "' . $metaPath . '": '. (($wrote === false) ? 'no' : 'yes'));
+        $this->log('Wrote metadata to "' . $metaPath . '": ' . ($wrote === false ? 'no' : 'yes'));
     }
 }
 
