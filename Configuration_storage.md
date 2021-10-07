@@ -1,0 +1,1 @@
+More up to date information is now available in documentation at https://docs.phpmyadmin.net/en/latest/setup.html#phpmyadmin-configuration-storage.
