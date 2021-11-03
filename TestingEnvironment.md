@@ -1,59 +1,133 @@
-This page will contain info on setting up a test environment.
+1. [About the tests](#about-the-tests)
+2. [PHP tests](#php-tests)
+3. [Selenium tests](#selenium-tests)
+   1. [Configuring Selenium](#configuring-selenium) 
+   2. [Running Selenium tests](#running-selenium-tests)
+4. [JavaScript tests](#javascript-tests)
 
-### Prerequisites.
+## About the tests
 
--   PHP 7.1 (or later) is highly recommended
--   Xdebug 2.1.0 (or later) is highly recommended
--   PHP Unit 8.1 (or later)
+All tests are located in the [`test`](https://github.com/phpmyadmin/phpmyadmin/tree/master/test) directory, and it has
+the following structure:
 
-Installing PHPUnit
-------------------
+- `test` All testing related files
+  - `classes` PHP unit tests
+  - `javascript` JavaScript unit tests
+  - `selenium` Selenium tests
+  - `test_data` Files used by tests
 
-Running `composer install` in phpMyAdmin root will give you all needed tools. 
-See [[Composer]] for more information about using composer.
+## PHP tests
 
-Please refer to <https://phpunit.de/manual/current/en/installation.html>
-for PHPUnit installation instructions.
+[PHPUnit](https://phpunit.de/) is the tool that phpMyAdmin uses to run the tests written in PHP. To execute all
+tests, run the following command in your terminal:
 
-Installing Selenium
--------------------
+```
+vendor/bin/phpunit
+```
 
--   Download a distribution archive of [Selenium Server](https://www.seleniumhq.org/download/)
--   Unzip the distribution archive and copy selenium-server-standalone-2.9.0.jar (check the version suffix) to /usr/local/bin, for instance
--   Start the Selenium Server server by running java -jar /usr/local/bin/selenium-server-standalone-2.9.0.jar
-    -   This can be on a totally different computer, e.g. a machine that has a specific browser available.
-- All needed PHP libraries are already installed using [[Composer](https://getcomposer.org)]
+To disable the code coverage report, run this command. It will be faster and will use less memory to execute the tests.
+
+```
+vendor/bin/phpunit --no-coverage
+```
+
+You can also run a single test file:
+
+```
+vendor/bin/phpunit --no-coverage test/classes/Dbal/DatabaseNameTest.php
+```
+
+## Selenium tests
+
+For the end-to-end testing, phpMyAdmin uses [Selenium](https://www.selenium.dev/).
 
 ### Configuring Selenium
 
--   Please refer to **test/README.rst**.
+If your browser is not natively in English, you should have to add this in `config.inc.php`:
 
-### Configuring phpMyAdmin for Selenium
-
--   If your browser is not natively in English, you will probably have to add this in **config.inc.php**:
-
-`$cfg['Lang'] = 'en';`
-
-otherwise, tests that are looking for a specific English message will fail.
-
-Running phpMyAdmin Tests
-------------------------
-
-If you successfully configured your testing environment, you can start running the phpMyAdmin Test Suite. All the tests are in the test/ folder
-
--   You can run test from command line specifying the configuration file.
-
-```
-$ cd $PHPMYADMIN_SOURCES
-$ ./vendor/bin/phpunit -c phpunit.xml.nocoverage
+```php
+$cfg['Lang'] = 'en';
 ```
 
--   If you are also interested in the code coverage report, run this command. It will take much longer and will use quite a lot memory :
+Otherwise, tests that are looking for a specific English message will fail.
+
+The following environment variables configure where testsuite connects:
+
+- `TESTSUITE_USER`
+
+  Username to connect on the interface located at `TESTSUITE_URL`
+- `TESTSUITE_PASSWORD`
+
+  Password to connect on the interface located at `TESTSUITE_URL`
+- `TESTSUITE_DATABASE_PREFIX`
+
+  Database prefix to use for testing (Avoid database grouping characters like `_`).
+- `TESTSUITE_URL`
+
+  URL where tested phpMyAdmin is available.
+
+Additionally, you need to configure link to Selenium and browsers. You can either set up Selenium locally or use
+[BrowserStack](https://www.browserstack.com/) automated testing.
+
+For local setup, define following:
+
+- `TESTSUITE_SELENIUM_HOST`
+
+  Host where Selenium is running.
+- `TESTSUITE_SELENIUM_PORT`
+
+  Port where to connect.
+- `TESTSUITE_SELENIUM_BROWSER`
+
+  Browser to use for testing inside Selenium.
+
+With BrowserStack, set following:
+
+- `TESTSUITE_BROWSERSTACK_USER`
+
+  BrowserStack username.
+- `TESTSUITE_BROWSERSTACK_KEY`
+
+  BrowserStack access key.
+
+For example, you can use following setup in `phpunit.xml`:
+
+```xml
+<php>
+    <env name="TESTSUITE_USER" value="selenium_user"/>
+    <env name="TESTSUITE_PASSWORD" value="selenium_password"/>
+    <env name="TESTSUITE_DATABASE_PREFIX" value="test"/>
+    <env name="TESTSUITE_URL" value="http://localhost/phpmyadmin/" />
+    <env name="TESTSUITE_SELENIUM_HOST" value="127.0.0.1" />
+    <env name="TESTSUITE_SELENIUM_PORT" value="4444" />
+</php>
+```
+
+### Running Selenium tests
+
+To be able to run the Selenium tests, you need to have webserver, database and Selenium running.
+
+To start the [Selenium Server](https://www.selenium.dev/downloads/), you should run the following in a dedicated
+terminal:
+- Selenium 3
+  ```
+  java -jar selenium-server-standalone-3.141.59.jar
+  ```
+- Selenium 4
+  ```
+  java -jar selenium-server-4.0.0.jar standalone
+  ```
+
+After starting the Selenium Server, you can run the following command to execute all Selenium tests:
 
 ```
-$ cd $PHPMYADMIN_SOURCES
-$ ./vendor/bin/phpunit -c phpunit.xml.dist
+vendor/bin/phpunit --no-coverage --testsuite selenium
 ```
 
-Currently Unit Tests under heavy development. Details can be found on the [[Unit_Testing]] page.
+## JavaScript tests
 
+[Jest](https://jestjs.io/) is the tool that phpMyAdmin uses to test the JavaScript files. You can run it with the following command:
+
+```
+yarn run test
+```
