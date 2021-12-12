@@ -60,7 +60,7 @@ class XhProfProfiling
 
     public function __construct()
     {
-        $this->requestUuid = uniqid() . '.' . date('c');
+        $this->requestUuid = uniqid() . '.' . str_replace('+', '-', date('c'));
         if (! extension_loaded('xhprof')) {
             $this->log('The xhprof extension is not enabled');
 
