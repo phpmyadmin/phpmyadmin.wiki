@@ -93,6 +93,8 @@ class XhProfProfiling
         $xhprofData = xhprof_disable();
         $xhprofData = serialize($xhprofData);
 
+        $this->requestUuid .= str_replace('/', '--', $route);
+
         $profilePath = $buildXhprofs . $this->requestUuid . '_capture.xhprof';
         $wrote = file_put_contents($profilePath, $xhprofData);
         $this->log('Wrote xhprof profile to "' . $profilePath . '": ' . ($wrote === false ? 'no' : 'yes'));
