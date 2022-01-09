@@ -11,6 +11,7 @@ Tagged issues for packaging are: [there](https://github.com/phpmyadmin/phpmyadmi
 
 This are comments and issues related to installing phpMyAdmin from different sources:
 - Debian buster-backports ([15236#issuecomment-615954993](https://github.com/phpmyadmin/phpmyadmin/issues/15236#issuecomment-615954993))
+- Debian bullseye-backports ([15236#issuecomment-1008320995](https://github.com/phpmyadmin/phpmyadmin/issues/15236#issuecomment-1008320995))
 - Ubuntu PPA on Debian ([16065#issuecomment-609035410](https://github.com/phpmyadmin/phpmyadmin/issues/16065#issuecomment-609035410))
 - Ubuntu PPA ([15515#issuecomment-552211446](https://github.com/phpmyadmin/phpmyadmin/issues/15515#issuecomment-552211446))
 - Ubuntu PPA on old Ubuntu versions (current supported versions: bionic, eoan) ([16065#issuecomment-609035410](https://github.com/phpmyadmin/phpmyadmin/issues/16065#issuecomment-609035410))
