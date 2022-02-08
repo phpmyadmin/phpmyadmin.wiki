@@ -16,7 +16,7 @@ On this page:
 
 ## Create a page to manage the bookmarked queries
 
-It's possible to bookmark any query that is executed. However, is easy to manage the bookmarked queries. The idea is to create a page to manage all bookmarked queries.
+It's possible to bookmark any query that is executed. However, is not easy to manage the bookmarked queries. The idea is to create a page to manage all bookmarked queries.
 
 Possible mentors: [Maurício Meneghini Fauth](https://github.com/mauriciofauth)
 
