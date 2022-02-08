@@ -1,3 +1,6 @@
+# 2022
+* [[GSoC_2022_ideas_list]]
+
 # 2021
 * [[GSoC_2021_applicant_guide]]
 * [[GSoC_2021_ideas_list]]
