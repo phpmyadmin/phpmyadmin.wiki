@@ -14,7 +14,7 @@ This are comments and issues related to installing phpMyAdmin from different sou
 - Debian bullseye-backports ([15236#issuecomment-1008320995](https://github.com/phpmyadmin/phpmyadmin/issues/15236#issuecomment-1008320995))
 - Ubuntu PPA on Debian ([16065#issuecomment-609035410](https://github.com/phpmyadmin/phpmyadmin/issues/16065#issuecomment-609035410))
 - Ubuntu PPA ([15515#issuecomment-552211446](https://github.com/phpmyadmin/phpmyadmin/issues/15515#issuecomment-552211446))
-- Ubuntu PPA on old Ubuntu versions (current supported versions: bionic, eoan) ([16065#issuecomment-609035410](https://github.com/phpmyadmin/phpmyadmin/issues/16065#issuecomment-609035410))
+- Ubuntu PPA on old Ubuntu versions (current supported versions: bionic, eoan, focal, impish) ([16065#issuecomment-609035410](https://github.com/phpmyadmin/phpmyadmin/issues/16065#issuecomment-609035410))
 
 # Buster backports
 
@@ -87,6 +87,34 @@ progress_indicator      = 2
 
 -->
 
+
 # Packaging status
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/phpmyadmin.svg)](https://repology.org/project/phpmyadmin/versions)
+
+## Testing the Ubuntu PPA package with docker
+
+Run an interactive container: `docker run --rm -p 8091:80 -it ubuntu:impish bash`
+
+```sh
+apt update
+# Install the "add-apt-repository" command
+apt install software-properties-common -y
+# Add the phpMyAdmin PPA
+add-apt-repository ppa:phpmyadmin/ppa
+# Install phpMyAdmin
+apt install phpmyadmin -y
+# Install PHP for apache2
+apt install libapache2-mod-php -y
+# Start apache2
+service apache2 start
+# Browse the page http://127.0.0.1:8091/phpmyadmin/
+# Advanced testing
+apt install mariadb-server -y
+# Start MariaDB
+service mariadb start
+# Set root password to "public" for login
+mariadb -e "SET PASSWORD FOR 'root'@'localhost' = PASSWORD('public');"
+# Login on the page http://127.0.0.1:8091/phpmyadmin/
+# Enjoy !
+```
