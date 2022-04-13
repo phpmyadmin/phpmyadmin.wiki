@@ -17,7 +17,7 @@ apt install php-xhprof
 apt install php8.0-xhprof
 ```
 
-## Detect where ini files are loaded
+## Detect where ini files are loaded for the CLI
 
 Run `php --ini` and it will say `Scan for additional .ini files in`
 
@@ -29,10 +29,15 @@ Loaded Configuration File:         /etc/php/7.4/cli/php.ini
 Scan for additional .ini files in: /etc/php/7.4/cli/conf.d
 ```
 
-## Activate the extension
+## Activate the extension (for the CLI)
 
 Run `echo 'extension=xhprof.so' > /etc/php/7.4/cli/conf.d/docker-php-ext-xhprof.ini` to activate the extension.
-Note: `/etc/php/7.4/cli/conf.d` is the path given by `php --ini`
+Note: `/etc/php/7.4/cli/conf.d` is a path given by `php --ini`
+
+## Activate the extension (for the php-pfm)
+
+Run `echo 'extension=xhprof.so' > /etc/php/7.4/fpm/conf.d/docker-php-ext-xhprof.ini` to activate the extension.
+Note: `/etc/php/7.4/fpm/conf.d` is a path given by `phpinfo();` on a web page in the "Scan this dir for additional .ini files" line
 
 ## Restart your web-server
 
