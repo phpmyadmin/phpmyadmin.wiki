@@ -65,7 +65,8 @@ Finally, you can always perform a [manual installation](https://docs.phpmyadmin.
 
 <!--
 Build the package in source only mode for upload to builders: gbp buildpackage -sa -S
-Upload the built source: dput debian-master ../phpmyadmin_5.1.1+dfsg1-4_source.changes
+Upload the built source: dput debian-master ../phpmyadmin_5.1.3+dfsg1-1_source.changes
+Upload the built source to the PPA: dput ppa:phpmyadmin/ppa ../phpmyadmin_5.1.3+dfsg1-1+jammy1_source.changes
 
 cat ~/.dput.cf 
 [mentors]
