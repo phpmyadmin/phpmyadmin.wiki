@@ -183,8 +183,4 @@ mysql -uroot -ppublic public < /tmp/sakila-schema.sql
 mysql -uroot -ppublic public < /tmp/sakila-data.sql
 # Cleanup
 rm /tmp/*.sql
-
-
-
-php -r '$zip_obj = new ZipArchive;$zip_obj->open("/tmp/sample-database.zip");$zip_obj->extractTo("/tmp/");'
 ```
