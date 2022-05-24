@@ -104,7 +104,9 @@ progress_indicator      = 2
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/phpmyadmin.svg)](https://repology.org/project/phpmyadmin/versions)
 
-## Testing the Ubuntu PPA package with docker
+## Testing packages
+
+### Testing the Ubuntu PPA package with docker
 
 Run an interactive container: `docker run --rm -p 8091:80 -it ubuntu:impish bash`
 
@@ -114,6 +116,30 @@ apt update
 apt install software-properties-common -y
 # Add the phpMyAdmin PPA
 add-apt-repository ppa:phpmyadmin/ppa
+# Follow the instructions of "Install and test the package"
+```
+
+### Testing the Debian package with docker (from Debian testing)
+
+Run an interactive container: `docker run --rm -p 8091:80 -it debian:testing bash`
+
+```sh
+apt update
+# Follow the instructions of "Install and test the package"
+```
+
+### Testing the Debian package with docker (from Debian sid)
+
+Run an interactive container: `docker run --rm -p 8091:80 -it debian:sid bash`
+
+```sh
+apt update
+# Follow the instructions of "Install and test the package"
+```
+
+### Install and test the package
+
+```sh
 # Install phpMyAdmin
 apt install phpmyadmin -y
 # Install PHP for apache2
@@ -121,12 +147,44 @@ apt install libapache2-mod-php -y
 # Start apache2
 service apache2 start
 # Browse the page http://127.0.0.1:8091/phpmyadmin/
+```
+
+#### Advanced testing
+
+```sh
 # Advanced testing
 apt install mariadb-server -y
 # Start MariaDB
 service mariadb start
+# Create a database named "public"
+mariadb -e "CREATE DATABASE public;"
 # Set root password to "public" for login
 mariadb -e "SET PASSWORD FOR 'root'@'localhost' = PASSWORD('public');"
 # Login on the page http://127.0.0.1:8091/phpmyadmin/
 # Enjoy !
+```
+
+#### Adding data
+
+From: https://github.com/phpmyadmin/scripts/tree/master/demo/sql
+
+```sh
+# Download data
+php -r "file_put_contents('/tmp/world.sql', file_get_contents('https://raw.githubusercontent.com/phpmyadmin/scripts/master/demo/sql/world.sql'));"
+php -r "file_put_contents('/tmp/world_borders.sql', file_get_contents('https://raw.githubusercontent.com/phpmyadmin/scripts/master/demo/sql/world_borders.sql'));"
+php -r "file_put_contents('/tmp/opengis.sql', file_get_contents('https://raw.githubusercontent.com/phpmyadmin/scripts/master/demo/sql/opengis.sql'));"
+php -r "file_put_contents('/tmp/sakila-schema.sql', file_get_contents('https://raw.githubusercontent.com/phpmyadmin/scripts/master/demo/sql/sakila-db/sakila-schema.sql'));"
+php -r "file_put_contents('/tmp/sakila-data.sql', file_get_contents('https://raw.githubusercontent.com/phpmyadmin/scripts/master/demo/sql/sakila-db/sakila-data.sql'));"
+# Inject the data
+mysql -uroot -ppublic public < /tmp/world.sql
+mysql -uroot -ppublic public < /tmp/world_borders.sql
+mysql -uroot -ppublic public < /tmp/opengis.sql
+mysql -uroot -ppublic public < /tmp/sakila-schema.sql
+mysql -uroot -ppublic public < /tmp/sakila-data.sql
+# Cleanup
+rm /tmp/*.sql
+
+
+
+php -r '$zip_obj = new ZipArchive;$zip_obj->open("/tmp/sample-database.zip");$zip_obj->extractTo("/tmp/");'
 ```
