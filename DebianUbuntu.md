@@ -28,6 +28,10 @@ This are comments and issues related to installing phpMyAdmin from different sou
 
 I am unable to upload new changes, Ubuntu rejects them (date of the rejection: 12/02/2022) **because the versions are ended**.
 
+```
+Rejected: eoan is obsolete and will not accept new uploads.
+```
+
 - `bionic` (blocked at 5.1.1, last upload: 2021-06-18)
 - `eoan` (blocked at 4.9.5, last upload: 2020-03-26)
 
