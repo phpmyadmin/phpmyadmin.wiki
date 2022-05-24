@@ -16,9 +16,21 @@ This are comments and issues related to installing phpMyAdmin from different sou
 - Ubuntu PPA ([15515#issuecomment-552211446](https://github.com/phpmyadmin/phpmyadmin/issues/15515#issuecomment-552211446))
 - Ubuntu PPA on old Ubuntu versions (current supported versions: focal, impish) ([16065#issuecomment-609035410](https://github.com/phpmyadmin/phpmyadmin/issues/16065#issuecomment-609035410))
 
-## Ubuntu `bionic` and `eoan`
+## Ubuntu PPA support
 
-I am unable to upload new changes, Ubuntu rejects them (date: 12/02/2022):
+### List
+
+- `jammy` (last update: 5.1.4 - 2022-05-25)
+- `impish` (last update: 5.1.4 - 2022-05-25)
+- `focal` (last update: 5.1.4 - 2022-05-25)
+
+### Old distros
+
+I am unable to upload new changes, Ubuntu rejects them (date of the rejection: 12/02/2022) **because the versions are ended**.
+
+- `bionic` (blocked at 5.1.1, last upload: 2021-06-18)
+- `eoan` (blocked at 4.9.5, last upload: 2020-03-26)
+
 
 ```
 Rejected:
