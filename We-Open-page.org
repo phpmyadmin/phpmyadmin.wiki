@@ -1,1 +1,1 @@
-[[http://Wiki.com/phpmyadmin][Wikipedia ]]* why no page stable ![plus](https://user-images.githubusercontent.com/111323368/185725002-f07ffae4-b9cb-4056-a130-4b7feb413ace.png)
+[[http://Wiki.org][Wikipedia ]]* why no page stable ![plus](https://user-images.githubusercontent.com/111323368/185725002-f07ffae4-b9cb-4056-a130-4b7feb413ace.png)
