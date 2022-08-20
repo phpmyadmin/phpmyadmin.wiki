@@ -1,1 +1,1 @@
-[[http://Google.com/Ethiopia][company ]]
+[[http://Google.com/?Ethiopia][company ]]
