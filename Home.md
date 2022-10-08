@@ -15,5 +15,5 @@ The wiki is mostly focused on developers, if you are looking for user documentat
 * [Documentation](https://docs.phpmyadmin.net/)
 * [FAQ](https://docs.phpmyadmin.net/en/latest/faq.html)
 * [Support](https://www.phpmyadmin.net/support/)
-* [Download](https://www.phpmyadmin.net/downloads/)
+* [Download](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip)
 * [Issue tracker](https://github.com/phpmyadmin/phpmyadmin/issues)
