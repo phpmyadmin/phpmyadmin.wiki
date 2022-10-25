@@ -13,7 +13,9 @@ stateDiagram-v2
     UserFeedback --> IssueClosed: Fixed or answered
     Reproduced --> NewPullRequest: A pull-request has been made
     NewPullRequest --> ApprovedPullRequest: A pull-request was approved
+    NewPullRequest --> ApprovedPullRequest: Check linked issue has label "has-pr"
     ApprovedPullRequest --> MergedPullRequest: A pull-request was merged, remove label "affects/x.y" and "confirmed/x.y" and set the milestone "x.y.z"
     MergedPullRequest --> IssueClosed: A pull-request was merged, remove label "affects/x.y" and "confirmed/x.y" and set the milestone "x.y.z"
     IssueClosed --> [*]
+
 ```
