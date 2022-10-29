@@ -29,10 +29,28 @@ The [following issues](https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Ais
 is:issue is:closed no:milestone -label:question -label:invalid -label:duplicate -label:"waiting on upstream" -label:infrastructure -label:packaging -label:documentation -label:undecided sort:updated-desc  updated:>=2021-12-31 created:>=2021-01-01 
 ```
 
+##### Needing triage
+
+The following issues: [need triage](https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Aopen+no%3Alabel+is%3Aissue)
+
 #### Pull-requests
 
 The [following pull-requests](https://github.com/phpmyadmin/phpmyadmin/pulls?q=is%3Apr+is%3Aclosed+no%3Amilestone+-label%3Ainvalid+-label%3Aduplicate+is%3Amerged+created%3A%3E%3D2019-09-31) should have a milestone:
 ```
 is:pr is:closed no:milestone -label:invalid -label:duplicate is:merged created:>=2019-09-31
 ```
+
+##### Needing review by @williamdes
+
+```
+is:open is:pr review-requested:williamdes archived:false org:phpmyadmin draft:false
+```
+[@williamdes PR review requests](https://github.com/pulls?q=is%3Aopen+is%3Apr+review-requested%3Awilliamdes+archived%3Afalse+org%3Aphpmyadmin+draft%3Afalse)
+
+##### Needing review by @mauriciofauth
+
+```
+is:open is:pr review-requested:mauriciofauth archived:false org:phpmyadmin draft:false
+```
+[@mauriciofauth PR review requests](https://github.com/pulls?q=is%3Aopen+is%3Apr+review-requested%3Awilliamdes+archived%3Afalse+org%3Aphpmyadmin+)
 
