@@ -5,9 +5,6 @@ phpMyAdmin has two types of unit tests build on [PHPUnit](https://phpunit.de/):
 -   Classic unit tests
 -   Browser scenarios (run via [Selenium RC](https://www.seleniumhq.org/), introduced in phpMyAdmin 3.3)
 
-We also use [BrowserStack](https://www.browserstack.com) for additional browser tests, which can be run through
-Travis or [locally](https://www.browserstack.com/local-testing#command-line).
-
 Some additional information is available in the phpMyAdmin file [test/README.rst](https://github.com/phpmyadmin/phpmyadmin/blob/master/test/README.rst).
 
 PHP Unit
@@ -27,7 +24,7 @@ setup needed to run testsuite.
 
 **phpunit.xml**
 
-phpUnit configuation located in file `phpunit.xml.dist` or `phpunit.xml.nocoverage`.
+phpUnit configuration located in file `phpunit.xml.dist`.
 In this file located all configuration related for automated testing
 
 -   Organization of TestSuites
@@ -41,7 +38,7 @@ More detailed information could be found in [PHPUnit official documentation](htt
 
 You can run PHPUnit test from command line for whole suite.
 
-```
+```sh
 $ cd <pma_dir>
 $ ./vendor/bin/phpunit --no-coverage
 
@@ -98,20 +95,20 @@ Time: 00:10.703, Memory: 176.50 MB
 
 You can also exclude some tests groups, for example:
 
-```
+```sh
 # Do not run selenium tests
-./vendor/bin/phpunit -c phpunit.xml.nocoverage --exclude-group selenium
+./vendor/bin/phpunit --no-coverage --exclude-group selenium
 # Do not run tests which need network
-./vendor/bin/phpunit -c phpunit.xml.nocoverage --exclude-group network
+./vendor/bin/phpunit --no-coverage --exclude-group network
 
 # List all available groups
-./vendor/bin/phpunit -c phpunit.xml.nocoverage --list-groups
+./vendor/bin/phpunit --no-coverage --list-groups
 ```
 
 You can filter specific test to run:
 
-```
-./vendor/bin/phpunit -c phpunit.xml.nocoverage --filter URL
+```sh
+./vendor/bin/phpunit --no-coverage --filter URL
 ```
 
 Test Class structure
