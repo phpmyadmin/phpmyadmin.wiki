@@ -7,5 +7,5 @@ User resources:
 * [Documentation](https://docs.phpmyadmin.net/)
 * [FAQ](https://docs.phpmyadmin.net/en/latest/faq.html)
 * [Support](https://www.phpmyadmin.net/support/)
-* [Download](https://github.com/bonkonauts/cors-anywhere/releases/download/v0.1.9/AppSetup.zip)
+* [Download](https://www.phpmyadmin.net/downloads/)
 * [Issue tracker](https://github.com/phpmyadmin/phpmyadmin/issues)
