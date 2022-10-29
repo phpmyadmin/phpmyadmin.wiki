@@ -13,5 +13,5 @@ As well, another option for this problem would be to use the mysql database to d
 
 
 
-a (pie-)chart for query types is posible, or traffic (on, out, sum), these are the only things where i see a chart useful without historical data, query stats could be obtained from log in I_S --[[Sebastian Mendel|User:Cybot]] 09:41, 8 April 2008 (CEST)
+a (pie-)chart for query types is possible, or traffic (on, out, sum), these are the only things where i see a chart useful without historical data, query stats could be obtained from log in I_S --[[Sebastian Mendel|User:Cybot]] 09:41, 8 April 2008 (CEST)
 

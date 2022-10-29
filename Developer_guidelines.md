@@ -92,7 +92,7 @@ Join mailing list
 Document the code
 -----------------
 
--   Use inline documenation.
+-   Use inline documentation.
 -   PHP-Doc compatible for PHP.
 -   JS-Doc compatible for JavaScript.
 -   End user documentation, see [[Documentation]]
@@ -110,7 +110,7 @@ Except from "borrowed" libraries like PHPExcel and tcpdf, we do not put author n
 phpMyAdmin project and Software Freedom Conservancy
 ---------------------------------------------------
 
-phpMyAdmin is member project of Software Freedom Conservancy, 
+phpMyAdmin is member project of Software Freedom Conservancy,
 here are some documents which apply when asking for reimbursements:
 
 - [[Membership]]

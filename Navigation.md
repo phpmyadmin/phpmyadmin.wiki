@@ -62,13 +62,13 @@ As another example, with the default tree separators, if we are trying to expand
 
 actual path: 'root.sakila_backup.tables.film__actor' virtual path: 'root.sakila_.backup.Tables.film__.actor'
 
-If no grouping has occured of the tree has occured, both paths will be identical, except for the parts that point to container, in the above case "Tables" as in the virtual paths container names are localised.
+If no grouping has occured of the tree has occurred, both paths will be identical, except for the parts that point to container, in the above case "Tables" as in the virtual paths container names are localised.
 
 During operations of refreshing the navigation, multiple pairs may be sent to the server, one for each node that has been expanded in the tree.
 
 ### How the fast filter works
 
-The implementation of the fast filter has two parts: immediate client side filtering as the user types and additional asynchronous filtering if the user presses Enter. The former is quite straight-foward: a jQuery function that recursively transverses the navigation tree and hides all nodes that don't match the query string. The latter is a bit more complex. Sometimes there may be more than one page with nodes in a branch of the tree and the results that we may be looking for may be on a page that is not loaded. Therefore if the user presses 'Enter', ajax requests are sent to the server to see if this is the case and, if so, the results are updated with the new ones from the server.
+The implementation of the fast filter has two parts: immediate client side filtering as the user types and additional asynchronous filtering if the user presses Enter. The former is quite straight-forward: a jQuery function that recursively transverses the navigation tree and hides all nodes that don't match the query string. The latter is a bit more complex. Sometimes there may be more than one page with nodes in a branch of the tree and the results that we may be looking for may be on a page that is not loaded. Therefore if the user presses 'Enter', ajax requests are sent to the server to see if this is the case and, if so, the results are updated with the new ones from the server.
 
 All of this functionality is handled in the 'js/navigation.js' file, specifically in the PMA_fastFilter object. The event handlers are bound to all fast filter input boxes on page load.
 
@@ -90,6 +90,6 @@ In order to refresh the navigation, the navigation tree is transversed backwards
 
 ### Resizing/scrolling
 
-The resizing and scrolling of the navigation panel is implemeted in the ResizeHandler and ScrollHandler objects in the 'js/navigation.js' file. Both objects are almost self-contained and only rely on jQuery and the mousewheel plugin.
+The resizing and scrolling of the navigation panel is implemented in the ResizeHandler and ScrollHandler objects in the 'js/navigation.js' file. Both objects are almost self-contained and only rely on jQuery and the mousewheel plugin.
 
 [[Category:Devel|Category:Devel]]

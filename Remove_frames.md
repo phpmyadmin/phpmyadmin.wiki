@@ -3,7 +3,7 @@ This page is a concept, a rough idea. It is a proposal of how the page loading c
 Background
 ----------
 
-Until phpMyAdmin 3, html frames were used to seperate the navigation pane from the main pane. Removing frames is on the roadmap for [[phpMyAdmin 4|phpMyAdmin_4]].
+Until phpMyAdmin 3, html frames were used to separate the navigation pane from the main pane. Removing frames is on the roadmap for [[phpMyAdmin 4|phpMyAdmin_4]].
 
 Definitions
 -----------
@@ -29,7 +29,7 @@ Concept
 
 ### Refreshing/browsing
 
-Clicking on a link in the navigation frame, or clicking on a link in the breadcrumb or tabs, would reload the main pane : data, but also updating of breadcrumb and tabs, using Javascript, AJAX and/or [AHAH](https://www.xfront.com/microformats/AHAH.html) Opening a file from a direct link, or opening a link in seperate browser tab, would reload the entire html page (navigation + main)
+Clicking on a link in the navigation frame, or clicking on a link in the breadcrumb or tabs, would reload the main pane : data, but also updating of breadcrumb and tabs, using Javascript, AJAX and/or [AHAH](https://www.xfront.com/microformats/AHAH.html) Opening a file from a direct link, or opening a link in separate browser tab, would reload the entire html page (navigation + main)
 
 Implementation
 --------------

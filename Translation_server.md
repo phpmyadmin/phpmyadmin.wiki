@@ -1,6 +1,6 @@
 phpMyAdmin uses [Weblate](https://weblate.org/) for localization. It is using [free tier](https://weblate.org/hosting/free/) and the service is operated by former phpMyAdmin project admin Michal Čihař.
 
-It allows people to contribute to translations using easy to use web based interface. All changes are automatically done in all branches and commited to Git repository with correct authorship.
+It allows people to contribute to translations using easy to use web based interface. All changes are automatically done in all branches and committed to Git repository with correct authorship.
 
 Merging changes
 ---------------
@@ -26,7 +26,7 @@ Conflict resolution
 
 In case po files can not be automatically merged, you need to manually fix possible conflicts:
 
-```
+```sh
 git remote add weblate https://hosted.weblate.org/git/phpmyadmin/master/
 git remote update weblate
 git checkout origin/master
@@ -43,6 +43,6 @@ Weblate is able to automatically add a new translation when requested by a user.
 
 To instead manually add a file, you can edit the file manually, or use msginit:
 
-```
+```sh
 msginit po/phpmyadmin.pot -l my --no-translator -o po/my.po
 ```
