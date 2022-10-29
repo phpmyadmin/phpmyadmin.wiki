@@ -19,3 +19,20 @@ stateDiagram-v2
     IssueClosed --> [*]
 
 ```
+
+### Sorting out filters
+
+#### Issues
+
+The [following issues](https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Aissue+is%3Aclosed+no%3Amilestone+-label%3Aquestion+-label%3Ainvalid+-label%3Aduplicate+-label%3A%22waiting+on+upstream%22+-label%3Ainfrastructure+-label%3Apackaging+-label%3Adocumentation+-label%3Aundecided+sort%3Aupdated-desc++updated%3A%3E%3D2021-12-31+created%3A%3E%3D2021-01-01+) should have a milestone:
+```
+is:issue is:closed no:milestone -label:question -label:invalid -label:duplicate -label:"waiting on upstream" -label:infrastructure -label:packaging -label:documentation -label:undecided sort:updated-desc  updated:>=2021-12-31 created:>=2021-01-01 
+```
+
+#### Pull-requests
+
+The [following pull-requests](https://github.com/phpmyadmin/phpmyadmin/pulls?q=is%3Apr+is%3Aclosed+no%3Amilestone+-label%3Ainvalid+-label%3Aduplicate+is%3Amerged+created%3A%3E%3D2021-01-01) should have a milestone:
+```
+is:pr is:closed no:milestone -label:invalid -label:duplicate is:merged created:>=2021-01-01 
+```
+
