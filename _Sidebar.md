@@ -2,6 +2,8 @@ Popular destinations:
 * [[Team meetings|Meetings]]
 * [[GSoC home|GSoC_home]]
 * [[Developer guidelines|Developer_guidelines]]
+* [[How to install on Debian and Ubuntu|DebianUbuntu]]
+* [[Issue and pull-request management|Issue-and-pull-request-management]]
 
 User resources:
 * [Documentation](https://docs.phpmyadmin.net/)
