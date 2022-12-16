@@ -20,21 +20,20 @@ This are comments and issues related to installing phpMyAdmin from different sou
 
 ### List
 
-- `jammy` (last update: 5.1.4 - 2022-05-25)
-- `impish` (last update: 5.1.4 - 2022-05-25)
-- `focal` (last update: 5.1.4 - 2022-05-25)
+- ~~18.04 - LTS - `bionic` (blocked at 5.1.1, last upload: 2021-06-18), ended 04/2023~~
+- ~~19.10 - `eoan` (blocked at 4.9.5, last upload: 2020-03-26), closed: 07/2020~~
+- 20.04 - LTS - `focal` (last update: 5.1.4 - 2022-05-25) - closes 07/2023
+- ~~21.10 - LTS `impish` (last update: 5.1.4 - 2022-05-25) - closed 07/2022~~
+- 22.04 - LTS `jammy` (last update: 5.1.4 - 2022-05-25) - closes 04/2025
+- 22.10 - `kinetic` (to be done)
 
 ### Old distros
 
-I am unable to upload new changes, Ubuntu rejects them (date of the rejection: 12/02/2022) **because the versions are ended**.
+I am unable to upload new changes, Ubuntu rejects them (date of the rejection: 12/02/2022) **because the versions are ended/closed**.
 
 ```
 Rejected: eoan is obsolete and will not accept new uploads.
 ```
-
-- `bionic` (blocked at 5.1.1, last upload: 2021-06-18)
-- `eoan` (blocked at 4.9.5, last upload: 2020-03-26)
-
 
 ```
 Rejected:
