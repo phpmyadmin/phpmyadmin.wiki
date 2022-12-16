@@ -18,11 +18,16 @@ This are comments and issues related to installing phpMyAdmin from different sou
 
 ## Ubuntu PPA support
 
-### List
+⚠️ Will 5.2 be supported, the answer is yes: soon. Packaging is in progress.
+
+About 2FA/U2F support: https://github.com/phpmyadmin/phpmyadmin/issues/16779
+Fido U2F is supported since recently.
+
+### Distro list
 
 - ~~18.04 - LTS - `bionic` (blocked at 5.1.1, last upload: 2021-06-18), ended 04/2023~~
 - ~~19.10 - `eoan` (blocked at 4.9.5, last upload: 2020-03-26), closed: 07/2020~~
-- 20.04 - LTS - `focal` (last update: 5.1.4 - 2022-05-25) - closes 07/2023
+- 20.04 - LTS - `focal` (last update: 5.1.4 - 2022-12-17) - closes 07/2023
 - ~~21.10 - LTS `impish` (last update: 5.1.4 - 2022-05-25) - closed 07/2022~~
 - 22.04 - LTS `jammy` (last update: 5.1.4 - 2022-05-25) - closes 04/2025
 - 22.10 - `kinetic` (to be done)
@@ -33,17 +38,15 @@ I am unable to upload new changes, Ubuntu rejects them (date of the rejection: 1
 
 ```
 Rejected: impish is obsolete and will not accept new uploads.
-Rejected:
-bionic is obsolete and will not accept new uploads.
-Rejected:
-eoan is obsolete and will not accept new uploads.
+Rejected: bionic is obsolete and will not accept new uploads.
+Rejected: eoan is obsolete and will not accept new uploads.
 ```
 
 # Bullseye backports
 
 To install from Debian `bullseye-backports`, create a new apt sources file, `/etc/apt/sources.list.d/bullseye-backports.list`, and add this line:
 
-```
+```deb
 deb http://deb.debian.org/debian bullseye-backports main
 ```
 
@@ -51,7 +54,7 @@ Then run `apt-get update` to refresh the package cache.
 
 You can now install phpMyAdmin normally:
 
-```
+```sh
 apt-get install -t bullseye-backports phpmyadmin
 ```
 
@@ -59,7 +62,7 @@ apt-get install -t bullseye-backports phpmyadmin
 
 To install from buster-backports, create a new apt sources file, `/etc/apt/sources.list.d/buster-backports.list`, and add this line:
 
-```
+```deb
 deb http://deb.debian.org/debian buster-backports main
 ```
 
@@ -67,13 +70,13 @@ Then run `apt-get update` to refresh the package cache.
 
 Because Buster comes with an older version of php-twig, you probably have to manually install the backports version:
 
-```
+```sh
 apt-get install -t buster-backports php-twig
 ```
 
 You can now install phpMyAdmin normally:
 
-```
+```sh
 apt-get install -t buster-backports phpmyadmin
 ```
 
@@ -81,7 +84,7 @@ apt-get install -t buster-backports phpmyadmin
 
 There is a Ubuntu PPA maintained by phpMyAdmin team members. Using it is simple:
 
-```
+```sh
 sudo add-apt-repository ppa:phpmyadmin/ppa
 sudo apt-get update
 sudo apt-get install phpmyadmin
