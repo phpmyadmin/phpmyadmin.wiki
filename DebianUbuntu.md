@@ -139,10 +139,11 @@ progress_indicator      = 2
 
 ### Testing the Ubuntu PPA package with docker
 
-Run an interactive container: `docker run --rm -p 8091:80 -it ubuntu:impish bash`
+Run an interactive container: `docker run --rm -p 8091:80 -p 8092:443 -it ubuntu:jammy bash`
 
 ```sh
 apt update
+apt upgrade -y
 # Install the "add-apt-repository" command
 apt install software-properties-common -y
 # Add the phpMyAdmin PPA
