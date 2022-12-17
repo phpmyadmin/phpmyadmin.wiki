@@ -42,6 +42,44 @@ Rejected: bionic is obsolete and will not accept new uploads.
 Rejected: eoan is obsolete and will not accept new uploads.
 ```
 
+### How to install
+
+#### On a non LTS Ubuntu version or on Debian or without `add-apt-repository`
+
+Example for: `jammy` (LTS supported until 04/2025)
+
+```sh
+# Optionally cleanup old PPA versions
+sudo rm -v /etc/apt/sources.list.d/phpmyadmin-ubuntu-ppa-*.list
+# Add required packages
+apt-get -y install apt-transport-https ca-certificates curl
+# Fetch the GPG key and dearmor it
+curl -fsSL "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x42636ff8dae547240e01a1ca2ea3055293cb3f45" | sudo gpg --dearmor -o /usr/share/keyrings/phpmyadmin-ppa.gpg
+# Add the source
+sudo sh -c 'echo "deb [signed-by=/usr/share/keyrings/phpmyadmin-ppa.gpg] https://ppa.launchpadcontent.net/phpmyadmin/ppa/ubuntu jammy main" > /etc/apt/sources.list.d/phpmyadmin-ubuntu-ppa-jammy.list'
+# Update
+apt update
+# Check ("Version:" should contain "+jammy")
+apt info phpmyadmin
+# Install
+apt install phpmyadmin
+```
+
+### With `add-apt-repository` (you should be using a LTS Ubuntu version !)
+
+```sh
+# Install the "add-apt-repository" command
+sudo apt-get install software-properties-common -y
+# Add the phpMyAdmin PPA
+sudo add-apt-repository ppa:phpmyadmin/ppa
+# Update
+apt update
+# Check ("Version:" should contain "+jammy" or another name related to your ubuntu version)
+apt info phpmyadmin
+# Install
+apt install phpmyadmin
+```
+
 # Bullseye backports
 
 To install from Debian `bullseye-backports`, create a new apt sources file, `/etc/apt/sources.list.d/bullseye-backports.list`, and add this line:
