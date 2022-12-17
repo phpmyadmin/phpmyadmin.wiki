@@ -153,19 +153,21 @@ add-apt-repository ppa:phpmyadmin/ppa
 
 ### Testing the Debian package with docker (from Debian testing)
 
-Run an interactive container: `docker run --rm -p 8091:80 -it debian:testing bash`
+Run an interactive container: `docker run --rm -p 8091:80 -p 8092:443 -it debian:testing bash`
 
 ```sh
 apt update
+apt upgrade -y
 # Follow the instructions of "Install and test the package"
 ```
 
 ### Testing the Debian package with docker (from Debian sid)
 
-Run an interactive container: `docker run --rm -p 8091:80 -it debian:sid bash`
+Run an interactive container: `docker run --rm -p 8091:80 -p 8092:443 -it debian:sid bash`
 
 ```sh
 apt update
+apt upgrade -y
 # Follow the instructions of "Install and test the package"
 ```
 
@@ -176,9 +178,11 @@ apt update
 apt install phpmyadmin -y
 # Install PHP for apache2
 apt install libapache2-mod-php -y
+a2enmod ssl
+a2ensite default-ssl
 # Start apache2
 service apache2 start
-# Browse the page http://127.0.0.1:8091/phpmyadmin/
+# Browse the page http://127.0.0.1:8091/phpmyadmin/ or https://127.0.0.1:8092/phpmyadmin/
 ```
 
 #### Advanced testing
