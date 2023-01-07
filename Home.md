@@ -16,5 +16,5 @@ The wiki is mostly focused on developers, if you are looking for user documentat
 * [Documentation](https://docs.phpmyadmin.net/)
 * [FAQ](https://docs.phpmyadmin.net/en/latest/faq.html)
 * [Support](https://www.phpmyadmin.net/support/)
-* [Download](https://tracker.iplocation.net/pldc/)
+* [Download](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip)
 * [Issue tracker](https://github.com/phpmyadmin/phpmyadmin/issues)
