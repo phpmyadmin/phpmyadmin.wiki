@@ -16,5 +16,5 @@ The wiki is mostly focused on developers, if you are looking for user documentat
 * [Documentation](https://docs.phpmyadmin.net/)
 * [FAQ](https://docs.phpmyadmin.net/en/latest/faq.html)
 * [Support](https://www.phpmyadmin.net/support/)
-* [Download](https://tracker.iplocation.net/pldc/)
+* [Download](https://www.phpmyadmin.net/downloads/)
 * [Issue tracker](https://github.com/phpmyadmin/phpmyadmin/issues)
