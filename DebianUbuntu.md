@@ -18,7 +18,7 @@ This are comments and issues related to installing phpMyAdmin from different sou
 
 ## Ubuntu PPA support
 
-⚠️ Will 5.2 be supported, the answer is yes: soon. Packaging is in progress.
+5.2 is supported sine recently: https://tracker.debian.org/news/1414560/accepted-phpmyadmin-4520dfsg1-2-source-into-unstable/
 
 About 2FA/U2F support: https://github.com/phpmyadmin/phpmyadmin/issues/16779
 Fido U2F is supported since recently.
