@@ -1,3 +1,11 @@
+# 2023
+* [[GSoC 2023 applicant guide]]
+* [[GSoC 2023 ideas list]]
+* [[GSoC 2023 student application template]]
+* [[GSoC 2023 student guide]]
+* [[GSoC 2023 mentoring organization profile]]
+* [[GSoC 2023 mentoring organization application]]
+
 # 2022
 * [[GSoC_2022_ideas_list]]
 
