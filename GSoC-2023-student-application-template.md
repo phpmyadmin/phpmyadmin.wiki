@@ -1,4 +1,4 @@
-Please keep the titles, the text is there just for description and you can delete it from your application. You can find more detailed information in our [applicant guide](GSoC_2021_applicant_guide).
+Please keep the titles, the text is there just for description and you can delete it from your application. You can find more detailed information in our [applicant guide](GSoC-2023-applicant-guide).
 
 Name
 ----
@@ -68,7 +68,7 @@ Have you ever contributed to an open source project, if so, to which project(s)?
 phpMyAdmin contributions
 ------------------------
 
-Show us what you have contributed to phpMyAdmin so far. Please note that not providing any patch before GSoC, you most likely won't be accepted (see our [applicant guide](GSoC_2021_applicant_guide)).
+Show us what you have contributed to phpMyAdmin so far. Please note that not providing any patch before GSoC, you most likely won't be accepted (see our [applicant guide](GSoC-2023-applicant-guide)).
 
 Favorite phpMyAdmin feature
 ---------------------------
@@ -79,5 +79,3 @@ phpMyAdmin improvement
 ----------------------
 
 What feature or improvement would make phpMyAdmin even better?
-
-[[Category:Google Summer of Code 2021|Category:Google_Summer_of_Code_2021]]
