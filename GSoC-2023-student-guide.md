@@ -1,6 +1,6 @@
-What to do if you have been accepted as a student for Google Summer of Code 2021?
+What to do if you have been accepted as a student for Google Summer of Code 2023?
 
-If you are looking for information about applying to GSoC, please look at [GSoC 2021 Applicant Guide](GSoC_2021_applicant_guide).
+If you are looking for information about applying to GSoC, please look at [[GSoC 2023 applicant guide]].
 
 Communicate
 -----------
@@ -81,5 +81,3 @@ Links
 <!-- -->
 
 -   [Coding guidelines](Coding_guidelines) - Guidelines about coding for phpMyAdmin
-
-[[Category:Google Summer of Code 2021|Category:Google_Summer_of_Code_2021]]
