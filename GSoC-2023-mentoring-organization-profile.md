@@ -1,100 +1,93 @@
-*This is a draft of the application that the phpMyAdmin project will send to Google to apply as a mentoring organization. Students should most likely look at the [applicant guide](GSoC-2023-applicant-guide).*
+*This is a draft of the application that the phpMyAdmin project will send to Google to apply as a mentoring organization. Contributors should most likely look at the [applicant guide](GSoC-2023-applicant-guide).*
 
 Website URL
 -----------
 
 https://www.phpmyadmin.net
 
-Tagline \[80 chars\]
---------------------
-
-A web interface for MariaDB/MySQL written in PHP
-
 Logo (PNG, minimum 256px tall)
 ------------------------------
 
 \[I used `pma_logo2004_ill10.ai`, which I loaded in to Inkscape to export a 300dpi PNG\]
+
+Tagline \[80 chars\]
+--------------------
+
+A web interface for MariaDB/MySQL written in PHP
 
 Primary Open Source license
 ---------------------------
 
 GNU General Public License version 2.0 (GPL-2.0)
 
-Organization category
+What year was your project started?
+-----------------------------------
+
+1998
+
+Link to your source code location
+---------------------------------
+
+https://github.com/phpmyadmin/phpmyadmin/
+
+Organization categories
 ---------------------
 
-Data and Databases
+- Data and Databases
+- End user applications
 
-Tags
-----
-
-### Technology tags
-
-*Enter keywords for the primary specific technologies your organization uses. Examples: Python, Javascript, MySQL, Hadoop, OpenGL, Arduino*
-
--   php
--   mysql
--   bootstrap
--   JavaScript
-
-### Topic tags
-
-*Enter keywords for general topics that describe your organization. Examples: Vision, Robotics, Cloud, Graphics, Web, Real time*
-
--   mysql
--   developer
--   administrator
--   web applications
--   database
-
-Enter the URL of your Ideas List page
---------------------------------------
+Ideas list URL
+--------------
 
 https://github.com/phpmyadmin/phpmyadmin/wiki/GSoC-2023-ideas-list
 
-Short description \[180 chars, markdown permitted\]
----------------------------------------------------
+Organization Technologies
+-------------------------
+
+- mysql
+- mariadb
+- php
+- javascript
+- bootstrap
+
+Organization Topics
+-------------------
+
+- web application
+- database
+- mysql
+- developer
+- administrator
+
+Organization Description
+------------------------
 
 We're developing phpMyAdmin, a MariaDB/MySQL web interface. It supports most MySQL features, is widely used by database administrators, and is well supported by hosting providers.
 
-Long description \[2000 chars, markdown permitted\]
----------------------------------------------------
-
 phpMyAdmin is a free and open source tool written in PHP intended to handle the administration of MariaDB and MySQL with the use of a web browser. It can perform various tasks such as creating, modifying or deleting databases, tables, fields or rows; executing SQL statements; or managing users and permissions.
 
-Application instructions
-------------------------
 
-Students are expected to submit some code as part of the application process to show that they have an understanding of the project. Mentors and other project members will help coach students through submitting a proper pull request, for students who are unfamiliar with the Github workflow.
+Contributor Guidance
+--------------------
 
-Students are strongly encouraged to introduce themselves on the [developers mailing list](https://lists.phpmyadmin.net/mailman/listinfo/developers) and/or [Gitter channel](https://gitter.im/phpmyadmin/GSoC). Nearly all project development discussion is handled through this mailing list, so it's helpful to subscribe and discuss your planned implementation.
+https://github.com/phpmyadmin/phpmyadmin/wiki/GSoC-2023-student-application-template
 
-Finally, submit your application through the Google site, and keep an eye out for mentor comments or questions. If the mentors have questions, concerns, or need any clarification they will ask through the GSoC site. Please use the application questions from the [student application template](https://github.com/phpmyadmin/phpmyadmin/wiki/GSoC-2023-student-application-template).
+Direct Communication Methods
+----------------------------
 
-Full application instructions are also posted on our [GSoC wiki page](https://github.com/phpmyadmin/phpmyadmin/wiki/GSoC_home).
-
-### Proposal tags
-
-* These are tags which students will be able to select from when submitting their proposals. It may be helpful to use this to group proposals in to categories by project.
-
--   code
--   mailing list
--   google
-
-Contact information
--------------------
-
-Provide links to web pages describing how students can reach us through two of these three methods:
--  Chat (IRC)
--  Mailing list
+- Email
   - https://lists.phpmyadmin.net/mailman/listinfo/developers
--  General email
+- Chat
+  - https://app.element.io/#/room/#phpmyadmin:matrix.org
+- Chat
+  - https://gitter.im/phpmyadmin/GSoC
+- Email
   - developers@phpmyadmin.net
 
-*I did not include IRC as we have not been very active their lately.*
+Social Media
 
-Optionally provide links for:
--  Twitter
+- Facebook
+  - https://www.facebook.com/pmyadmin
 
--  Blog URL
-  - https://planet.phpmyadmin.net/
+*Note I did not include Twitter or https://planet.phpmyadmin.net/ because we have not been very active on them lately*
+

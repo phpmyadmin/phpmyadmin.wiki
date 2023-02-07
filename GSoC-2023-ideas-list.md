@@ -2,7 +2,7 @@ List of ideas for Google Summer of Code 2023. Our development efforts aim toward
 
 For details about participating in the Summer of Code for the phpMyAdmin project, please refer to our [[GSoC 2023 applicant guide]].
 
-Possible mentors are listed for each idea; however, *mentors generally do not wish to help a student drafting his proposal*. You can use the phpmyadmin-devel mailing list to ask *specific questions* about these ideas.
+Possible mentors are listed for each idea; however, *mentors generally do not wish to help a contributor drafting their proposal*. You can use the phpmyadmin-devel mailing list to ask *specific questions* about these ideas.
 
 For a general reference about Refactoring, see <https://en.wikipedia.org/wiki/Code_Refactoring>.
 

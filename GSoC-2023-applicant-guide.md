@@ -1,11 +1,11 @@
-If you want to participate in GSoC as a student under the phpMyAdmin project, you should do your best to persuade us that you are the best candidate.
+If you want to participate in GSoC as a contributor under the phpMyAdmin project, you should do your best to persuade us that you are the best candidate.
 
 Hopefully, your involvement will continue after GSoC. Refer to [GSoC after the summer](GSoC_after_the_summer) to see what could happen.
 
 Have time during summer
 -----------------------
 
-You are supposed to work on the project for a specific number of hours (approximately 17.5 hours per week for 10 weeks). This is reduced from previous years, and while we certainly understand that students have other coursework, jobs, or recreation, we expect students to fullfill the Google timeline. Please don't apply if you aren't going to be able to devote the required time.
+You are supposed to work on the project for a specific number of hours (approximately 17.5 hours per week for 10 weeks). This is reduced from previous years, and while we certainly understand that students have other coursework, jobs, or recreation, we expect contributors to fullfill the Google timeline. Please don't apply if you aren't going to be able to devote the required time.
 
 Also please check the [GSoC timeline](https://developers.google.com/open-source/gsoc/timeline) so that it won't collide much with your exams.
 
@@ -18,7 +18,7 @@ We accept only people who have already contributed some code to phpMyAdmin and a
 
 The preferred way to make a contribution is to fork our code on Github (see [[Git#forking-on-github]]), fix some bug or implement a feature, and open a pull request. You will receive feedback on your code, most likely with suggestions for improvements and you can improve your knowledge of tools we use and our coding standards before GSoC starts.
 
-In addition to the Google deadline for the submission of your project proposal/application, the deadline for submitting your patch(es) is a week later (see [Be familiar with the GSoC timeline](#be-familiar-with-the-gsoc-timeline) below). We will evaluate student patches as part of our student ranking process.
+In addition to the Google deadline for the submission of your project proposal/application, the deadline for submitting your patch(es) is a week later (see [Be familiar with the GSoC timeline](#be-familiar-with-the-gsoc-timeline) below). We will evaluate contributor patches as part of our contributor ranking process.
 
 More details about developing phpMyAdmin are available at <https://www.phpmyadmin.net/contribute/>. See also issues tagged as [Good first issue](https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) or [Help wanted](https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22).
 
@@ -28,10 +28,10 @@ Be familiar with the GSoC timeline
 Official GSoC information is available at <https://developers.google.com/open-source/gsoc/timeline>. The timeline on the Google site mentions important dates, in particular:
 
 -   22 February 2023: List of accepted mentoring organizations published
--   20 March 2023: students start submitting their proposal for phpMyAdmin to the Google site
--    4 April 2023: Google's deadline for student applications
+-   20 March 2023: contributors start submitting their proposal for phpMyAdmin to the Google site
+-    4 April 2023: Google's deadline for contributor applications
 -   13 April 2023: (phpMyAdmin deadline) applicants should have submitted at least one patch (see "Get involved" above); this is mandatory for our team to evaluate the proposals (note that the code is not required to be **merged**, since we get some backlog on pull requests during this time).
--    4 May 2023: Accepted student proposals announced
+-    4 May 2023: Accepted contributor proposals announced
 
 Write a good proposal
 ---------------------
@@ -66,4 +66,4 @@ Links
 -   [[GSoC 2023 student guide]] - what you will have to do if you are accepted
 -   [[GSoC 2023 ideas list]] - ideas you might use to propose a project
 -   [Summer of Code site](https://summerofcode.withgoogle.com/)
--   [The DOs and DON’Ts of Google Summer of Code: Student Edition](https://opensource.googleblog.com/2011/03/dos-and-donts-of-google-summer-of-code.html)) - Some tips for students who want to take part in GSoC
+-   [The DOs and DON’Ts of Google Summer of Code: Student Edition](https://opensource.googleblog.com/2011/03/dos-and-donts-of-google-summer-of-code.html)) - Some tips for contributors who want to take part in GSoC
