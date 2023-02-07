@@ -25,13 +25,13 @@ More details about developing phpMyAdmin are available at <https://www.phpmyadmi
 Be familiar with the GSoC timeline
 ----------------------------------
 
-Official GSoC information is available at <https://summerofcode.withgoogle.com/>. The timeline on the Google site mentions important dates, in particular:
+Official GSoC information is available at <https://developers.google.com/open-source/gsoc/timeline>. The timeline on the Google site mentions important dates, in particular:
 
--    9 March 2021: List of accepted mentoring organizations published
--   29 March 2021: students start submitting their proposal for phpMyAdmin to the Google site
--   13 April 2021: Google's deadline for student applications
--   10 May   2021: (phpMyAdmin deadline) applicants should have submitted at least one patch (see "Get involved" above); this is mandatory for our team to evaluate the proposals (note that the code is not required to be **merged**, since we get some backlog on pull requests during this time).
--   17 May   2021: Accepted student proposals announced
+-   22 February 2023: List of accepted mentoring organizations published
+-   20 March 2023: students start submitting their proposal for phpMyAdmin to the Google site
+-    4 April 2023: Google's deadline for student applications
+-   13 April 2023: (phpMyAdmin deadline) applicants should have submitted at least one patch (see "Get involved" above); this is mandatory for our team to evaluate the proposals (note that the code is not required to be **merged**, since we get some backlog on pull requests during this time).
+-    4 May 2023: Accepted student proposals announced
 
 Write a good proposal
 ---------------------
