@@ -1,4 +1,4 @@
-*This is a draft of the application that the phpMyAdmin project will send to Google to apply as a mentoring organization. Students should most likely look at the [applicant guide](GSoC_2021_applicant_guide).*
+*This is a draft of the application that the phpMyAdmin project will send to Google to apply as a mentoring organization. Students should most likely look at the [applicant guide](GSoC-2023-applicant-guide).*
 
 Why does your org want to participate in Google Summer of Code?
 ---------------------------------------------------------------
@@ -85,4 +85,3 @@ https://github.com/phpmyadmin/
 Anything else we should know?
 -----------------------------
 
-[[Category:Google Summer of Code 2021|Category:Google_Summer_of_Code_2021]]
