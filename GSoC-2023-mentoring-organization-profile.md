@@ -1,4 +1,4 @@
-*This is a draft of the application that the phpMyAdmin project will send to Google to apply as a mentoring organization. Students should most likely look at the [applicant guide](GSoC_2021_applicant_guide).*
+*This is a draft of the application that the phpMyAdmin project will send to Google to apply as a mentoring organization. Students should most likely look at the [applicant guide](GSoC-2023-applicant-guide).*
 
 Website URL
 -----------
@@ -35,7 +35,6 @@ Tags
 -   php
 -   mysql
 -   bootstrap
--   cakephp
 -   JavaScript
 
 ### Topic tags
@@ -51,7 +50,7 @@ Tags
 Enter the URL of your Ideas List page
 --------------------------------------
 
-https://github.com/phpmyadmin/phpmyadmin/wiki/GSoC_2019_ideas_list
+https://github.com/phpmyadmin/phpmyadmin/wiki/GSoC-2023-ideas-list
 
 Short description \[180 chars, markdown permitted\]
 ---------------------------------------------------
@@ -70,7 +69,7 @@ Students are expected to submit some code as part of the application process to 
 
 Students are strongly encouraged to introduce themselves on the [developers mailing list](https://lists.phpmyadmin.net/mailman/listinfo/developers) and/or [Gitter channel](https://gitter.im/phpmyadmin/GSoC). Nearly all project development discussion is handled through this mailing list, so it's helpful to subscribe and discuss your planned implementation.
 
-Finally, submit your application through the Google site, and keep an eye out for mentor comments or questions. If the mentors have questions, concerns, or need any clarification they will ask through the GSoC site. Please use the application questions from the [student application template](https://github.com/phpmyadmin/phpmyadmin/wiki/GSoC_2021_student_application_template).
+Finally, submit your application through the Google site, and keep an eye out for mentor comments or questions. If the mentors have questions, concerns, or need any clarification they will ask through the GSoC site. Please use the application questions from the [student application template](https://github.com/phpmyadmin/phpmyadmin/wiki/GSoC-2023-student-application-template).
 
 Full application instructions are also posted on our [GSoC wiki page](https://github.com/phpmyadmin/phpmyadmin/wiki/GSoC_home).
 
@@ -99,5 +98,3 @@ Optionally provide links for:
 
 -  Blog URL
   - https://planet.phpmyadmin.net/
-
-[[Category:Google Summer of Code 2021|Category:Google_Summer_of_Code_2021]]
