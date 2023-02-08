@@ -29,7 +29,7 @@ Fido U2F is supported since recently.
 - ~~19.10 - `eoan` (blocked at 4.9.5, last upload: 2020-03-26), closed: 07/2020~~ (deleted all packages from the PPA on 17/12/2022)
 - 20.04 - LTS - `focal` (last update: 5.1.4 - 2022-12-17) - closes 07/2023
 - ~~21.10 - LTS `impish` (last update: 5.1.4 - 2022-05-25) - closed 07/2022~~ (outdated packages still available)
-- 22.04 - LTS `jammy` (last update: 5.1.4 - 2022-05-25) - closes 04/2025
+- 22.04 - LTS `jammy` (pending update: from 5.1.4 to 5.2.1 - 2023-02-09) - closes 04/2025
 - 22.10 - `kinetic` not a LTS, use the PPA for jammy.
 
 ### Old distros
