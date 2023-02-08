@@ -222,8 +222,6 @@ apt upgrade -y
 ```sh
 # Install phpMyAdmin
 apt install phpmyadmin -y
-# Install PHP for apache2
-apt install libapache2-mod-php -y
 a2enmod ssl
 a2ensite default-ssl
 # Start apache2
