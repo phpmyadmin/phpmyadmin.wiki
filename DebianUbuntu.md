@@ -50,7 +50,7 @@ Rejected: eoan is obsolete and will not accept new uploads.
 
 - White screen/Error 500 when you use an older PHP version on Ubuntu 20 due to a packaging mistake, more on this situation here: https://github.com/phpmyadmin/phpmyadmin/issues/17523#issuecomment-1139443175
 
-## Why does it support only PHP 8.0+
+## Why does the PPA only support PHP 8.0+
 
 Because there is weird issues in Ubuntu with symfony packages.
 
