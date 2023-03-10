@@ -38,9 +38,9 @@ The following issues: [need triage](https://github.com/phpmyadmin/phpmyadmin/iss
 - [for master branch](https://github.com/phpmyadmin/phpmyadmin/pulls?q=is%3Apr+is%3Aopen+base%3Amaster+)
 - [not for master branch](https://github.com/phpmyadmin/phpmyadmin/pulls?q=is%3Apr+is%3Aopen+-base%3Amaster+)
 
-The [following pull-requests](https://github.com/phpmyadmin/phpmyadmin/pulls?q=is%3Apr+is%3Aclosed+no%3Amilestone+-label%3Ainvalid+-label%3Aduplicate+is%3Amerged+created%3A%3E%3D2019-09-31) should have a milestone:
+The [following pull-requests](https://github.com/phpmyadmin/phpmyadmin/pulls?q=is%3Apr+no%3Amilestone+-label%3Ainvalid+-label%3Aduplicate+is%3Aclosed+is%3Amerged+created%3A%3E%3D2019-11-01) should have a milestone:
 ```
-is:pr is:closed no:milestone -label:invalid -label:duplicate is:merged created:>=2019-09-31
+is:pr no:milestone -label:invalid -label:duplicate is:closed is:merged created:>=2019-11-01
 ```
 
 ##### Needing review by @williamdes
