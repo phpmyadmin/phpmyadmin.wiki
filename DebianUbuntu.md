@@ -139,6 +139,10 @@ sudo add-apt-repository ppa:phpmyadmin/ppa
 sudo apt-get update
 sudo apt-get install phpmyadmin
 ```
+## Documentation links to check from time to time
+
+- https://help.ubuntu.com/community/phpMyAdmin (last checked: 03-2023 by @williamdes)
+- https://doc.ubuntu-fr.org/phpmyadmin (last checked: quick check on 03-2023 by @williamdes)
 
 # Manually
 
