@@ -22,6 +22,8 @@ In addition to the Google deadline for the submission of your project proposal/a
 
 More details about developing phpMyAdmin are available at <https://www.phpmyadmin.net/contribute/>. See also issues tagged as [Good first issue](https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) or [Help wanted](https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22).
 
+Note that code should be written by the applicant; submissions should not be created using automated, machine–learning, or AI tools. Those tools have practical uses in the software development field, but their use goes against the purpose of GSoC and are not suitable for submission. The project team or mentorship group will gladly discuss exceptions _in advance_.
+
 Be familiar with the GSoC timeline
 ----------------------------------
 
