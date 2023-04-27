@@ -29,7 +29,7 @@ More informations about versions: https://endoflife.date/ubuntu
 
 - ~~18.04 - ❌⬇️ LTS - `bionic` (blocked at 5.1.1, last upload: 2021-06-18), ended 04/2023~~ (outdated packages still available)
 - ~~19.10 - ❌⬇️ `eoan` (blocked at 4.9.5, last upload: 2020-03-26), closed: 07/2020~~ (deleted all packages from the PPA on 17/12/2022)
-- 20.04 - ✅ LTS - `focal` (last update: 5.1.4 - 2022-12-17, needs an update) - closes 07/2023
+- 20.04 - ✅ LTS - `focal` (last update: 5.2.1 - 2023-04-27) - closes 07/2023
 - ~~21.10 - ❌⬇️ LTS `impish` (last update: 5.1.4 - 2022-05-25) - closed 07/2022~~ (outdated packages still available)
 - 22.04 - ✅ LTS `jammy` (last update: 5.2.1 - 2023-02-09) - closes 04/2025
 - 22.10 - ⬆️ `kinetic` not a LTS, use the PPA for jammy.
@@ -251,6 +251,10 @@ service mariadb start
 mariadb -e "CREATE DATABASE public;"
 # Set root password to "public" for login
 mariadb -e "SET PASSWORD FOR 'root'@'localhost' = PASSWORD('public');"
+# ALTER USER 'root'@'localhost' IDENTIFIED BY 'public';
+# ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password by 'public';
+# CREATE USER 'new_user'@'localhost' IDENTIFIED BY 'password';
+# CREATE USER 'test'@'%' IDENTIFIED BY 'public';
 # Login on the page http://127.0.0.1:8091/phpmyadmin/
 # Enjoy !
 ```
