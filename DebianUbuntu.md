@@ -82,7 +82,19 @@ echo "Connected successfully";
 
 ## Why does the PPA only support PHP 8.0+
 
-Because there is weird issues in Ubuntu with symfony packages.
+TLDR: Because there is weird issues in Ubuntu with symfony packages.
+
+Because Ubuntu developers decided to patch the symfony packages for PHP 8.0 support ahead of upstream symfony.
+
+Ref: https://git.launchpad.net/ubuntu/+source/symfony/commit/?id=17c9b948dbb832d87573e3e67703982675f03ed9
+
+That makes the original require PHP 8.0 instead of [7.2](https://github.com/symfony/dependency-injection/blob/5.2/composer.json#L19) (because the PHP 8 syntax is not PHP 7 compatible).
+They did think it would not be a problem because they shipped PHP 8 in the Ubuntu version. But people tend to use different versions of PHP than the one shipped with Ubuntu. For example by using [packages.sury.org](https://packages.sury.org/php/README.txt).
+
+You need to know that actually there is no way for a PHP library to limit it's usage to a certain PHP version. It depends on PHP and that's all. Knowing that you can install the symfony libraries on PHP 5 for example and it will (probably) not work !
+So phpMyAdmin supports PHP 7.2 but if a library has been twisted (on Ubuntu only !) the phpMyAdmin package ends up being affected by this twist. And has to require another minimal version of PHP (on Ubuntu only !).
+
+That's a lot of nonsense (@williamdes's own point of view, think on your own). The way that things are packaged on Ubuntu/Debian is that each dependency of a certain project is contains in another **separate** package. Making us (the phpMyAdmin team) unable to patch the code of our vendors. Anyway it's bad to patch vendors. You will find them in `/usr/share/php/` in separate folders.
 
 ### How to install
 
