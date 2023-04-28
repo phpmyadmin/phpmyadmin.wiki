@@ -53,6 +53,33 @@ Rejected: eoan is obsolete and will not accept new uploads.
 
 - White screen/Error 500 when you use an older PHP version on Ubuntu 20 due to a packaging mistake, more on this situation here: https://github.com/phpmyadmin/phpmyadmin/issues/17523#issuecomment-1139443175
 
+- Fails to connect: "mysqli::real_connect(): (HY000/2002): Permission denied"
+  - One solution is: https://github.com/phpmyadmin/phpmyadmin/issues/16516#issuecomment-1527266762
+  - Or use the test script below at `/var/www/html/test.php` and delete it after testing !
+
+<details><summary>test script</summary>
+<p>
+
+```php
+<?php
+$servername = "127.0.0.1";// Also try "localhost"
+$username = "root";
+$password = "public";
+
+// Create connection
+$conn = new mysqli($servername, $username, $password);
+
+// Check connection
+if ($conn->connect_error) {
+  die("Connection failed: " . $conn->connect_error);
+}
+echo "Connected successfully";
+```
+
+</p>
+</details>
+
+
 ## Why does the PPA only support PHP 8.0+
 
 Because there is weird issues in Ubuntu with symfony packages.
