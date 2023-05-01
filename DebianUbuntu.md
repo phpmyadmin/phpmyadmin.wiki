@@ -13,7 +13,7 @@ This are comments and issues related to installing phpMyAdmin from different sou
 - Debian [buster-backports](https://packages.debian.org/source/buster-backports/phpmyadmin) ([15236#issuecomment-615954993](https://github.com/phpmyadmin/phpmyadmin/issues/15236#issuecomment-615954993))
 - Debian [bullseye-backports](https://packages.debian.org/source/bullseye-backports/phpmyadmin) (last-update: 03/2023 to 5.2.1) ([15236#issuecomment-1008320995](https://github.com/phpmyadmin/phpmyadmin/issues/15236#issuecomment-1008320995)) ([15236#issuecomment-1008320995](https://github.com/phpmyadmin/phpmyadmin/issues/15236#issuecomment-1008320995)) ([15236#issuecomment-1008320995](https://github.com/phpmyadmin/phpmyadmin/issues/15236#issuecomment-1491648242))
 - Ubuntu PPA on Debian -> scroll down to [On Debian or without `add-apt-repository`](#on-a-non-lts-ubuntu-version-or-on-debian-or-without-add-apt-repository)
-- Ubuntu PPA on Ubuntu LTS (current supported versions: focal, jammy) -> scroll down to [How to install](#how-to-install)
+- Ubuntu PPA on Ubuntu LTS (current supported versions: focal, jammy) -> scroll down to [How to install/Ubuntu LTS](#with-add-apt-repository-you-should-be-using-a-lts-ubuntu-version-)
 - Ubuntu PPA on other/old/non LTS Ubuntu versions (current supported versions: focal, jammy) -> scroll down to [On non LTS Ubuntu](#on-a-non-lts-ubuntu-version-or-on-debian-or-without-add-apt-repository)
 
 ## [Ubuntu PPA](https://launchpad.net/~phpmyadmin/+archive/ubuntu/ppa) support
@@ -122,6 +122,8 @@ apt install phpmyadmin
 ```
 
 ### With `add-apt-repository` (you should be using a LTS Ubuntu version !)
+
+<a name="ubuntu-lts">
 
 Ref: ([15515#issuecomment-552211446](https://github.com/phpmyadmin/phpmyadmin/issues/15515#issuecomment-552211446))
 
