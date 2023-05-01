@@ -12,11 +12,11 @@ Tagged issues for packaging are: [there](https://github.com/phpmyadmin/phpmyadmi
 This are comments and issues related to installing phpMyAdmin from different sources:
 - Debian [buster-backports](https://packages.debian.org/source/buster-backports/phpmyadmin) ([15236#issuecomment-615954993](https://github.com/phpmyadmin/phpmyadmin/issues/15236#issuecomment-615954993))
 - Debian [bullseye-backports](https://packages.debian.org/source/bullseye-backports/phpmyadmin) (last-update: 03/2023 to 5.2.1) ([15236#issuecomment-1008320995](https://github.com/phpmyadmin/phpmyadmin/issues/15236#issuecomment-1008320995)) ([15236#issuecomment-1008320995](https://github.com/phpmyadmin/phpmyadmin/issues/15236#issuecomment-1008320995)) ([15236#issuecomment-1008320995](https://github.com/phpmyadmin/phpmyadmin/issues/15236#issuecomment-1491648242))
-- [Ubuntu PPA](https://launchpad.net/~phpmyadmin/+archive/ubuntu/ppa) on Debian ([16065#issuecomment-609035410](https://github.com/phpmyadmin/phpmyadmin/issues/16065#issuecomment-609035410))
-- [Ubuntu PPA](https://launchpad.net/~phpmyadmin/+archive/ubuntu/ppa) ([15515#issuecomment-552211446](https://github.com/phpmyadmin/phpmyadmin/issues/15515#issuecomment-552211446))
-- [Ubuntu PPA](https://launchpad.net/~phpmyadmin/+archive/ubuntu/ppa) on old Ubuntu versions (current supported versions: focal, impish) ([16065#issuecomment-609035410](https://github.com/phpmyadmin/phpmyadmin/issues/16065#issuecomment-609035410))
+- Ubuntu PPA on Debian -> scroll down to [On Debian or without `add-apt-repository`](#on-a-non-lts-ubuntu-version-or-on-debian-or-without-add-apt-repository)
+- Ubuntu PPA on Ubuntu LTS (current supported versions: focal, jammy) -> scroll down to [How to install](#how-to-install)
+- Ubuntu PPA on other/old/non LTS Ubuntu versions (current supported versions: focal, jammy) -> scroll down to [On non LTS Ubuntu](#on-a-non-lts-ubuntu-version-or-on-debian-or-without-add-apt-repository)
 
-## Ubuntu PPA support
+## [Ubuntu PPA](https://launchpad.net/~phpmyadmin/+archive/ubuntu/ppa) support
 
 5.2 is supported since recently: https://tracker.debian.org/news/1414560/accepted-phpmyadmin-4520dfsg1-2-source-into-unstable/
 
@@ -100,6 +100,8 @@ That's a lot of nonsense (@williamdes's own point of view, think on your own). T
 
 #### On a non LTS Ubuntu version or on Debian or without `add-apt-repository`
 
+Ref: ([16065#issuecomment-609035410](https://github.com/phpmyadmin/phpmyadmin/issues/16065#issuecomment-609035410))
+
 Example for: `jammy` (LTS supported until 04/2025)
 
 ```sh
@@ -121,6 +123,8 @@ apt install phpmyadmin
 
 ### With `add-apt-repository` (you should be using a LTS Ubuntu version !)
 
+Ref: ([15515#issuecomment-552211446](https://github.com/phpmyadmin/phpmyadmin/issues/15515#issuecomment-552211446))
+
 ```sh
 # Install the "add-apt-repository" command
 sudo apt-get install software-properties-common -y
@@ -128,7 +132,7 @@ sudo apt-get install software-properties-common -y
 sudo add-apt-repository ppa:phpmyadmin/ppa
 # Update
 apt update
-# Check ("Version:" should contain "+jammy" or another name related to your ubuntu version)
+# Check ("Version:" should contain "+jammy" or another name related to your Ubuntu version)
 apt info phpmyadmin
 # Install
 apt install phpmyadmin
