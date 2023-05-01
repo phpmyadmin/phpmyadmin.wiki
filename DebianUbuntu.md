@@ -123,7 +123,7 @@ apt install phpmyadmin
 
 ### With `add-apt-repository` (you should be using a LTS Ubuntu version !)
 
-<a name="ubuntu-lts">
+<a id="ubuntu-lts"></a>
 
 Ref: ([15515#issuecomment-552211446](https://github.com/phpmyadmin/phpmyadmin/issues/15515#issuecomment-552211446))
 
