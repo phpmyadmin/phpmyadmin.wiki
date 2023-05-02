@@ -16,6 +16,8 @@ This are comments and issues related to installing phpMyAdmin from different sou
 - Ubuntu PPA on Ubuntu LTS (current supported versions: focal, jammy) -> scroll down to [How to install/Ubuntu LTS](#ubuntu-lts)
 - Ubuntu PPA on other/old/non LTS Ubuntu versions (current supported versions: focal, jammy) -> scroll down to [On non LTS Ubuntu](#on-a-non-lts-ubuntu-version-or-on-debian-or-without-add-apt-repository)
 
+Ref: https://www.ubuntuupdates.org/package_metas?exact_match=1&q=phpmyadmin
+
 ## [Ubuntu PPA](https://launchpad.net/~phpmyadmin/+archive/ubuntu/ppa) support
 
 5.2 is supported since recently: https://tracker.debian.org/news/1414560/accepted-phpmyadmin-4520dfsg1-2-source-into-unstable/
