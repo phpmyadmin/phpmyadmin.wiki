@@ -61,6 +61,10 @@ Rejected: eoan is obsolete and will not accept new uploads.
   - One solution is: https://github.com/phpmyadmin/phpmyadmin/issues/16516#issuecomment-1527266762
   - Or use the test script below at `/var/www/html/test.php` and delete it after testing !
 
+- Displays broken HTML code: https://github.com/phpmyadmin/phpmyadmin/issues/18306#issuecomment-1492695708
+
+TODO by @williamdes, add this to FAQ: https://github.com/phpmyadmin/phpmyadmin/issues/18306#issuecomment-1492710905
+
 <details><summary>test script</summary>
 <p>
 
