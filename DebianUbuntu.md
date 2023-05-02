@@ -7,6 +7,8 @@ a newer version, you have several alternatives available.
 
 Tagged issues for packaging are: [there](https://github.com/phpmyadmin/phpmyadmin/issues?q=label%3Apackaging)
 
+<a id="install"></a>
+
 # Related issues and comments on install methods
 
 This are comments and issues related to installing phpMyAdmin from different sources:
@@ -16,7 +18,7 @@ This are comments and issues related to installing phpMyAdmin from different sou
 - Ubuntu PPA on Ubuntu LTS (current supported versions: focal, jammy) -> scroll down to [How to install/Ubuntu LTS](#ubuntu-lts)
 - Ubuntu PPA on other/old/non LTS Ubuntu versions (current supported versions: focal, jammy) -> scroll down to [On non LTS Ubuntu](#on-a-non-lts-ubuntu-version-or-on-debian-or-without-add-apt-repository)
 
-Ref: https://www.ubuntuupdates.org/package_metas?exact_match=1&q=phpmyadmin
+Ref: [Ubuntu Updates RSS](https://www.ubuntuupdates.org/package_metas?exact_match=1&q=phpmyadmin)
 
 ## [Ubuntu PPA](https://launchpad.net/~phpmyadmin/+archive/ubuntu/ppa) support
 
