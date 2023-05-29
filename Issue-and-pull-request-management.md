@@ -50,6 +50,10 @@ is:open is:pr review-requested:williamdes archived:false org:phpmyadmin draft:fa
 ```
 [@williamdes PR review requests](https://github.com/pulls?q=is%3Aopen+is%3Apr+review-requested%3Awilliamdes+archived%3Afalse+org%3Aphpmyadmin+draft%3Afalse)
 
+##### Needing review for 5.2
+
+[base: QA_5_2](https://github.com/phpmyadmin/phpmyadmin/pulls?q=is%3Apr+is%3Aopen+base%3AQA_5_2+)
+
 ##### Needing review by @mauriciofauth
 
 ```
