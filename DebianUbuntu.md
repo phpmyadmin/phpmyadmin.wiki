@@ -51,6 +51,8 @@ Rejected: eoan is obsolete and will not accept new uploads.
 
 ### Known issues
 
+- On Ubuntu focal with PHP 8: `Error: Unknown named parameter $$dbi`, apply the fix: https://github.com/phpmyadmin/phpmyadmin/issues/18498#issuecomment-1592981344 
+
 - no 2FA (U2F now is supported) on the APT version due to missing packages into Debian, see https://github.com/phpmyadmin/phpmyadmin/issues/16779#issuecomment-1355352295
 
 - White screen error on some Ubuntu versions due to a symfony package missing PHP 8 support, see https://github.com/phpmyadmin/phpmyadmin/issues/17585#issuecomment-1196750348 to fix it. More about this in https://github.com/phpmyadmin/phpmyadmin/issues/17523
