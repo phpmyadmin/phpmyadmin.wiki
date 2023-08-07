@@ -61,3 +61,25 @@ is:open is:pr review-requested:mauriciofauth archived:false org:phpmyadmin draft
 ```
 [@mauriciofauth PR review requests](https://github.com/pulls?q=is%3Aopen+is%3Apr+review-requested%3Awilliamdes+archived%3Afalse+org%3Aphpmyadmin+)
 
+##### Branch model
+
+See: https://mermaid.js.org/syntax/gitgraph.html
+
+TODO: finish this graph
+
+```mermaid
+%%{init: { 'logLevel': 'debug', 'theme': 'base', 'gitGraph': {'rotateCommitLabel': true}} }%%
+gitGraph
+    branch master
+    checkout master
+    commit
+    commit
+    branch QA_5_2
+    checkout QA_5_2
+    commit
+    commit
+    checkout master
+    merge QA_5_2
+    commit
+    commit
+```
