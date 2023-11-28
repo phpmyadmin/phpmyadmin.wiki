@@ -64,6 +64,7 @@ Rejected: eoan is obsolete and will not accept new uploads.
   - Or use the test script below at `/var/www/html/test.php` and delete it after testing !
 
 - Displays broken HTML code: https://github.com/phpmyadmin/phpmyadmin/issues/18306#issuecomment-1492695708
+- Displays PHP code: you are probably missing [libapache2-mod-php](https://packages.debian.org/sid/libapache2-mod-php) or  [libapache2-mod-php8.2](https://packages.debian.org/sid/libapache2-mod-php8.2) to target a specific version
 
 TODO by @williamdes, add this to FAQ: https://github.com/phpmyadmin/phpmyadmin/issues/18306#issuecomment-1492710905
 
