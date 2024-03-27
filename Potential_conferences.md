@@ -16,4 +16,4 @@ Please mark your availability for the conference with marks: ✔ ✘
 | FOSDEM 25      | | | | | |✔| |
 | DebConf 24     | | | | | |✘| |
 | DebConf 25     | | | | | |?| |
-| FOSSY 25       | | | | | |?| |
+| FOSSY 24       | | | | | |✘| |
