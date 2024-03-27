@@ -13,7 +13,7 @@ Please mark your availability for the conference with marks: ✔ ✘
 
 | Name           | Michal | Isaac | Madhura | Dan | Deven | Maurício | William |
 |----------------|-|-|-|-|-|-|-|
-| FOSDEM 25      | | | | | |✔| |
-| DebConf 24     | | | | | |✘| |
-| DebConf 25     | | | | | |?| |
-| FOSSY 24       | | | | | |✘| |
+| FOSDEM 25      | | | | | |✔|?|
+| DebConf 24     | | | | | |✘|✘|
+| DebConf 25     | | | | | |?|✔|
+| FOSSY 24       | | | | | |✘|?|
