@@ -2,8 +2,10 @@ A list of upcoming conferences and their dates that we may attend
 
 | Name           | Location     | Dates           | Notes |
 |----------------|--------------|-----------------|-|
-| FOSDEM         | Belgium      | 2-3 Feb 2019    | |
-| DebConf        | Brazil       | 21-28 July 2019 | |
+| FOSDEM 25      | Belgium      | 1-2 Feb 2025 | https://fosdem.org/ |
+| DebConf 24     | South Korea  | 28 Jul - 4 Aug 2024 | https://wiki.debian.org/DebConf/24 |
+| DebConf 25     | France       | Jul/Aug 2025 | https://wiki.debian.org/DebConf/25 |
+| FOSSY 24       | USA          | 1-4 Aug 2024 | https://2024.fossy.us/ |
 
 ## Availability
 
@@ -11,5 +13,7 @@ Please mark your availability for the conference with marks: ✔ ✘
 
 | Name           | Michal | Isaac | Madhura | Dan | Deven | Maurício | William |
 |----------------|-|-|-|-|-|-|-|
-| FOSDEM         | ✔ | ✘  | ✔ |   | ✔ | ✔ | ✔ |
-| DebConf        | ✔ | ?  | ✔ |   |   | ✔ | ✘ |
+| FOSDEM 25      | | | | | |✔| |
+| DebConf 24     | | | | | |✘| |
+| DebConf 25     | | | | | |?| |
+| FOSSY 25       | | | | | |?| |
