@@ -90,22 +90,57 @@ echo "Connected successfully";
 </p>
 </details>
 
+<a id="why-does-the-ppa-only-support-php-80"></a>
 
-## Why does the PPA only support PHP 8.0+
+## Why is PHP 8.2 required ?
 
-TLDR: Because there is weird issues in Ubuntu with symfony packages.
+```
+phpmyadmin (4:5.2.1+dfsg-3) UNRELEASED; urgency=medium
 
-Because Ubuntu developers decided to patch the symfony packages for PHP 8.0 support ahead of upstream symfony.
+  The phpMyAdmin package now requires PHP 8.2 to run,
+  this is the reflection of packaging complexities.
+  This will affect Debian packages and Ubuntu packages.
+  In 05/2023 the requirement for PHP 8.0+ was added to Ubuntu Jammy.
+  As of 04/2024, PHP 8.2 is now required.
 
-Ref: https://git.launchpad.net/ubuntu/+source/symfony/commit/?id=17c9b948dbb832d87573e3e67703982675f03ed9
+  Let me explain this to you:
 
-That makes the original require PHP 8.0 instead of [7.2](https://github.com/symfony/dependency-injection/blob/5.2/composer.json#L19) (because the PHP 8 syntax is not PHP 7 compatible).
-They did think it would not be a problem because they shipped PHP 8 in the Ubuntu version. But people tend to use different versions of PHP than the one shipped with Ubuntu. For example by using [packages.sury.org](https://packages.sury.org/php/README.txt).
+    Packages out of the scope of phpMyAdmin ship versions only compatible
+    with newer PHP versions and drop polyfills for older ones.
 
-You need to know that actually there is no way for a PHP library to limit it's usage to a certain PHP version. It depends on PHP and that's all. Knowing that you can install the symfony libraries on PHP 5 for example and it will (probably) not work !
-So phpMyAdmin supports PHP 7.2 but if a library has been twisted (on Ubuntu only !) the phpMyAdmin package ends up being affected by this twist. And has to require another minimal version of PHP (on Ubuntu only !).
+    In a Debian version, the code of vendors is split into sub-packages
+    that each packaging team manages.
+    As a mater of fact security fixing is easier and you receive updates
+    from Debian security. Rather than waiting for phpMyAdmin to make
+    a new version that would include the vendor security fixed code.
 
-That's a lot of nonsense (@williamdes's own point of view, think on your own). The way that things are packaged on Ubuntu/Debian is that each dependency of a certain project is contains in another **separate** package. Making us (the phpMyAdmin team) unable to patch the code of our vendors. Anyway it's bad to patch vendors. You will find them in `/usr/share/php/` in separate folders.
+    Because of this packaging method the reality is split.
+    There is a Debian/Ubuntu reality with patches for Debian/Ubuntu
+    and the one from pure composer source code without any patch
+    that phpMyAdmin provides on it's website.
+
+    If you download the phpMyAdmin version from the website the PHP
+    version requirement will be different (the vendors are in the ZIP).
+
+  I hope you better understand why PHP 8.2 is required, to match the
+  version shipped by Debian.
+  The officially required PHP version for all packages in Debian.
+
+  If you have to maintain a legacy PHP version that is different from
+  the version shipped with Debian, the solutions are the following:
+
+   - Install multiple PHP-FPM versions
+   - Upgrade your existing code to a newer PHP version
+   - apt-get remove this package and install from the phpMyAdmin website
+
+  References:
+    - https://bugs.launchpad.net/bugs/2016016
+    - https://github.com/phpmyadmin/phpmyadmin/issues/17503
+    - https://github.com/phpmyadmin/phpmyadmin/issues/19092
+
+ -- William Desportes <williamdes@wdes.fr>  Thu, 18 Apr 2024 00:41:31 +0200
+
+```
 
 ### How to install
 
