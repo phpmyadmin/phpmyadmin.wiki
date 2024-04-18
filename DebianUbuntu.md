@@ -95,7 +95,7 @@ echo "Connected successfully";
 ## Why is PHP 8.2 required ?
 
 ```
-phpmyadmin (4:5.2.1+dfsg-3) UNRELEASED; urgency=medium
+phpmyadmin (4:5.2.1+dfsg-3) unstable; urgency=medium
 
   The phpMyAdmin package now requires PHP 8.2 to run,
   this is the reflection of packaging complexities.
