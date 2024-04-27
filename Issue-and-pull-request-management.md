@@ -31,7 +31,11 @@ is:issue is:closed no:milestone -label:question -label:invalid -label:duplicate 
 
 ##### Needing triage
 
-The following issues: [need triage](https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Aopen+no%3Alabel+is%3Aissue)
+- The following issues: [need triage](https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Aopen+no%3Alabel+is%3Aissue)
+- The following PRs for master: [need triage](
+https://github.com/phpmyadmin/phpmyadmin/pulls?q=is%3Apr+is%3Aopen+base%3Amaster+draft%3Afalse)
+- The following PRs for QA_5_2: [need triage](
+https://github.com/phpmyadmin/phpmyadmin/pulls?q=is%3Apr+is%3Aopen+base%3AQA_5_2+draft%3Afalse)
 
 #### Pull-requests
 
