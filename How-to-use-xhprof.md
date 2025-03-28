@@ -1,5 +1,32 @@
 # How to use xhprof to send samples to the phpMyAdmin team
 
+## Using phpMyAdmin docker image
+
+> [!NOTE]
+> Last tested on: 28/03/2025
+
+> [!WARNING]
+> You must have a volume mounted to be able to get the profiles on your host file system
+>
+> And depending on how the container runs you might also need to run: `chmod 777 build/profiles/`
+
+Enter the container: `docker exec -u root -it containerName bash`
+
+```sh
+# See (below): Install the `xhprof` extension using pecl
+# Setup the built extension
+echo 'extension=xhprof.so' > /usr/local/etc/php/conf.d/docker-php-ext-xhprof.ini
+# Install nano (or any other editor)
+apt update && apt install nano -y
+# Edit the index file
+nano index.php
+# Apply (below): Patch your `index.php` file
+exit
+```
+
+- The restart the container: `docker restart containerName`
+- Browse and test phpMyAdmin, each request should build a profile
+
 ## Install the `xhprof` extension using pecl
 
 ```sh
@@ -24,9 +51,9 @@ Run `php --ini` and it will say `Scan for additional .ini files in`
 Example:
 ```sh
 php --ini
-Configuration File (php.ini) Path: /etc/php/7.4/cli
-Loaded Configuration File:         /etc/php/7.4/cli/php.ini
-Scan for additional .ini files in: /etc/php/7.4/cli/conf.d
+Configuration File (php.ini) Path: /etc/php/8.4/cli
+Loaded Configuration File:         /etc/php/8.4/cli/php.ini
+Scan for additional .ini files in: /etc/php/8.4/cli/conf.d
 ```
 
 ## Activate the extension (for the CLI)
@@ -34,7 +61,7 @@ Scan for additional .ini files in: /etc/php/7.4/cli/conf.d
 Run `echo 'extension=xhprof.so' > /etc/php/7.4/cli/conf.d/docker-php-ext-xhprof.ini` to activate the extension.
 Note: `/etc/php/7.4/cli/conf.d` is a path given by `php --ini`
 
-## Activate the extension (for the php-pfm)
+## Activate the extension (for php-fpm)
 
 Run `echo 'extension=xhprof.so' > /etc/php/7.4/fpm/conf.d/docker-php-ext-xhprof.ini` to activate the extension.
 Note: `/etc/php/7.4/fpm/conf.d` is a path given by `phpinfo();` on a web page in the "Scan this dir for additional .ini files" line
