@@ -176,3 +176,31 @@ Please check that the metadata files have nothing private
 *They normally contain no private data* (only the queries could be in the files)
 
 They are in `{phpMyAdmin}/build/profiles/`
+
+# How to browse the profiling files
+
+## Download xhprof UI
+
+- From: https://github.com/longxinH/xhprof/releases
+- Download the last release (See: Assets)
+- Extract it in your webserver root
+
+> [!NOTE]
+> Last tested version of xhprof UI: 2.3.10
+>
+> Only the folder `xhprof_lib` and `xhprof_html` are needed
+>
+> `xhprof_html/docs` can be deleted to save disk space
+
+## Change the folder
+
+You need to edit `xhprof_html/index.php` to change the profiles path
+
+```diff
+- $xhprof_runs_impl = new XHProfRuns_Default();
++ $xhprof_runs_impl = new XHProfRuns_Default('/var/www/html/build/profiles');
+```
+
+## Browse
+
+Open your webserver URL, for example: `xhprof-2.3.10/xhprof_html/index.php`
