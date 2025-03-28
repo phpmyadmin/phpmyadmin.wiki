@@ -194,7 +194,9 @@ They are in `{phpMyAdmin}/build/profiles/`
 
 ## Change the folder
 
-You need to edit `xhprof_html/index.php` to change the profiles path
+You need to edit `xhprof_html/index.php`, `xhprof_html/typeahead.php`, `xhprof_html/callgraph.php` to change the profiles path.
+
+Or set `XHPROF_OUTPUT_DIR` as an ENV variable of the webserver/docker container. Or set the ini value `xhprof.output_dir`.
 
 ```diff
 - $xhprof_runs_impl = new XHProfRuns_Default();
