@@ -21,6 +21,8 @@ apt update && apt install nano -y
 # Edit the index file
 nano index.php
 # Apply (below): Patch your `index.php` file
+# Install graphviz (if you host xhprof web UI in the container build folder)
+# apt update && apt install graphviz -y
 exit
 ```
 
@@ -206,3 +208,12 @@ Or set `XHPROF_OUTPUT_DIR` as an ENV variable of the webserver/docker container.
 ## Browse
 
 Open your webserver URL, for example: `xhprof-2.3.10/xhprof_html/index.php`
+
+## Display graphs
+
+Xhprof graphs need graphviz to display.
+
+```sh
+# Install graphviz
+apt update && apt install graphviz -y
+```
