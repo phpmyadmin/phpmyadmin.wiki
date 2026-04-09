@@ -29,6 +29,8 @@ The [following issues](https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Ais
 is:issue is:closed no:milestone -label:question -label:invalid -label:duplicate -label:"waiting on upstream" -label:infrastructure -label:packaging -label:documentation -label:undecided sort:updated-desc  updated:>=2021-12-31 created:>=2021-01-01 
 ```
 
+The [following unassigned issues](https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Aissue%20is%3Aclosed%20no%3Amilestone%20-label%3Aquestion%20-label%3Ainvalid%20-label%3Aduplicate%20-label%3A%22waiting%20on%20upstream%22%20-label%3Ainfrastructure%20-label%3Apackaging%20-label%3Adocumentation%20-label%3Aundecided%20sort%3Aupdated-desc%20updated%3A%3E%3D2021-12-31%20created%3A%3E%3D2021-01-01%20no%3Aassignee) should have a milestone.
+
 ##### Needing triage
 
 - The following issues: [need triage](https://github.com/phpmyadmin/phpmyadmin/issues?q=is%3Aopen+no%3Alabel+is%3Aissue)
