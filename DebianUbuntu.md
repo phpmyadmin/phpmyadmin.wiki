@@ -40,6 +40,7 @@ More informations about versions: https://endoflife.date/ubuntu
 - 23.04 - ⬆️ `Lunar Lobster` not a LTS, use the PPA for jammy.
 - 23.10 - ⬆️ `Mantic` not a LTS, use the PPA for jammy.
 - 24.04 - ✅ LTS `noble` (last update: TODO) - closes XX/YY
+- 26.04 - ✅ LTS `resolute` (last update: TODO) - closes XX/YY
 
 ### Old distros
 
