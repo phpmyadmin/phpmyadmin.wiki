@@ -35,12 +35,16 @@ More informations about versions: https://endoflife.date/ubuntu
 - ~~19.10 - ❌⬇️ `eoan` (blocked at 4.9.5, last upload: 2020-03-26), closed: 07/2020~~ (deleted all packages from the PPA on 17/12/2022)
 - ~~20.04 - ❌⬇️ LTS - `focal` (last update: 5.2.1 - 2023-04-27) - closed 07/2023~~ (outdated packages still available)
 - ~~21.10 - ❌⬇️ LTS `impish` (last update: 5.1.4 - 2022-05-25) - closed 07/2022~~ (outdated packages still available)
-- 22.04 - ✅ LTS `jammy` (last update: 5.2.1 - 2023-02-09) - closes 04/2025
+- 22.04 - ✅ LTS `jammy` (last update: 5.2.1 - 2023-02-09) - not closed 22/11/2026
 - 22.10 - ⬆️ `kinetic` not a LTS, use the PPA for jammy.
 - 23.04 - ⬆️ `Lunar Lobster` not a LTS, use the PPA for jammy.
 - 23.10 - ⬆️ `Mantic` not a LTS, use the PPA for jammy.
-- 24.04 - ✅ LTS `noble` (last update: TODO) - closes XX/YY
-- 26.04 - ✅ LTS `resolute` (last update: TODO) - closes XX/YY
+- 24.04 - ✅ LTS `noble` (last update: 11/2026) - closes XX/YY
+- 24.10 - ⬆️ `Oracular Oriole` not a LTS, use the PPA for noble.
+- 25.04 - ⬆️ `Plucky Puffin` not a LTS, use the PPA for noble.
+- 25.10 - ⬆️ `Questing Quokka` not a LTS, use the PPA for noble.
+- 26.04 - ✅ LTS `resolute` (last update: 11/2026) - closes XX/YY
+- 26.10 - ⬆️ `Stonking Stingray` not a LTS, use the PPA for resolute.
 
 ### Old distros
 
